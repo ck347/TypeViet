@@ -1,0 +1,2619 @@
+(15290) 1991 TF1 là một tiểu hành tinh vành đai chính. Nó được phát hiện bởi Robert H. McNaught ở Đài thiên văn Siding Spring ở Coonabarabran, New South Wales, Australia, ngày 12 tháng 10 năm 1991.
+
+
+== Xem thêm ==
+Danh sách các tiểu hành tinh: 15001–16000
+
+
+== Tham khảo ==
+
+(9976) 1993 TQ là một tiểu hành tinh vành đai chính. Nó bay quanh Mặt Trời theo chu kỳ 4.42 năm.
+Được phát hiện ngày 9 tháng 10 năm 1993 bởi S. Shirai và S. Hayakawa, Tên chỉ định của nó là 1993 TQ.
+
+
+== Tham khảo ==
+
+.Bd là tên miền Internet quốc gia (ccTLD) dành cho Bangladesh. Nó được quản lý bởi Bộ Bưu điện & Viễn thông Bangladesh. Phải đăng ký ở cấp 3 dưới vài tên miền cấp 2 (.com.bd, .edu.bd, .net.bd, .gov.bd, .org.bd, và .mil.bd), theo các gTLD đầu tiên; có thể đăng ký dưới bất kỳ tên miền nào trừ.gov.bd và.mil.bd, hai tên miền đó dành cho các tổ chức trong chính phủ và quân đội Bangladesh.
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+Thông tin whois của.bd từ IANA (tiếng Anh)
+
+.cn là tên miền Internet cấp quốc gia (CcTLD) của Cộng hòa Nhân dân Trung Hoa do CNNIC quản lý.
+
+
+== Tham khảo ==
+
+.cr là tên miền Internet cấp cao nhất dành cho quốc gia (ccTLD) của Costa Rica.
+
+
+== Tên miền cấp 2 ==
+ac.cr: Học viện: Đại học
+co.cr: Thương mại
+ed.cr: Giáo dục: Đại học, Trung học,...
+fi.cr: Cơ quan tài chính như ngân hàng
+go.cr: Chính phủ
+or.cr: Tổ chức phi chính phủ
+sa.cr: Cơ quan y tế
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+NIC-CR Nhà đăng ký tên miền
+IANA .cr whois information
+
+.edu (education - giáo dục) là một tên miền cấp cao nhất dùng chung dùng cho các tổ chức giáo dục, đào tạo, được sử dụng ban đầu tại Hoa Kỳ.
+
+
+== Lịch sử ==
+Ra đời vào tháng 1, năm 1985, .edu là một trong những tên miền cấp cao nhất ra đời sớm nhất, nguyên với mục đích làm tên miền cho các tổ chức, cơ sở giáo dục - đào tạo bất kỳ đâu trên thế giới. Ngày 24 tháng 4, năm 1985, những tên miền: cmu.edu, berkeley.edu, columbia.edu, purdue.edu, rice.edu, và ucla.edu trở thành 6 tên miền đầu tiên được đăng ký sử dụng .edu. Ngoại trừ một số ít ngoại lệ, chỉ có các tổ chức giáo dục tại Hoa Kỳ mới đăng ký các tên miền như vậy; những tổ chức giáo dục ở các nước khác thường sử dụng tên miền .edu đi liền với tên miền quốc gia cấp cao nhất tương ứng với quốc gia đó (Ví dụ: edu.vn ở Việt Nam, edu.cn ở Trung Quốc...). Một số quốc gia sử dụng tên miền cấp 2 để làm tên miền cho các tổ chức giáo dục (Ví dụ như: .edu.mx tại México, .edu.au tại Úc, .ac.uk và .sch.uk và .ed.uk tại Anh) và một số quốc gia khác thậm chí chỉ sử dụng tên miền quốc gia (Ví dụ như: Canada, Đức, Pháp). Tại Đức, tên miền cấp 2 thường được gán thêm một tiền tố ở trước cho biết tính chất của tổ chức (Ví dụ: uni chỉ Universität, fh chỉ Fachhochschule, do đó các tên miền có dạng www.uni-erfurt.de hay www.fh-erfurt.de...)
+Một số tên miền .edu không thuộc Mỹ ví dụ như polytechnique.edu của Pháp, tên miền solvay.edu của Bỉ, tên miền kit.edu của Đức, marianopolis của Canada, korteboskolan.edu của Thụy Điển, tên miền của Đại học Công Catalan upc.edu, uni-pr.edu của Kosovo, au.edu của Thái Lan.... Nhiều tổ chức giáo dục có tên miền gốc là một tên miền cấp 2 nhưng có một trang nhân bản có tên miền .edu, ví dụ như tên miền oxford.edu liên kết đến ox.ac.uk, open.edu liên kết đến open.ac.uk,...
+
+
+== Xem thêm ==
+Tên miền cấp cao nhất.
+Tên miền quốc gia cấp cao nhất.
+.com
+.net
+.org
+.vn - tên miền quốc gia Việt Nam.
+
+
+== Tham khảo ==
+
+.gb là tên miền quốc gia cấp cao nhất (ccTLD) để dành cho Liên hiệp Vương quốc Anh và Bắc Ireland. Được giới thiệu cùng lúc với tên miền cao nhất khác của Anh (.uk), nó chưa bao giờ được dùng rộng rãi, và nó không còn đăng ký được với tên miền này, và bị liệt vào không sử dụng nữa.
+Quy định trong Hệ thống tên miền là tên miền quốc gia cấp cao nhất được dẫn xuất từ mã 2 ký tự tương ứng trong danh sách ISO 3166-1. Theo như mã đúng dành cho Liên hiệp Vương quốc Anh và Bắc Ireland là GB, và tên miền.gb do đó được ủy quyền.
+Mô hình Đăng ký tên JANET trước đây đã dùng "UK" làm mã quốc gia, do đó UK cũng áp dụng cho Jon Postel của IANA cho tên miền.uk. Nó được đảm bảo, và tất cả các tên miền UK hiện được phân phát là.uk, chứ không phải.gb.
+.gb được dùng trong một số năm, chủ yếu bởi tổ chức, chính phủ và dịch vụ e-mail thương mại sử dụng hạ tầng email dựa trên X.400. Điều này đơn giản hóa việc dịch giữa tên miền DNS và địa chỉ X.400, sử dụng "GB" làm mã quốc gia.[1].
+Với cái chết của email X.400 và mục tiêu chung của IANA là một tên miền một quốc gia, việc sử dụng.gb do đó đã bị phủ nhận; tên miền vẫn tồn tại, nhưng nó không cho đăng ký tên miền con nữa.
+Một tên miền con.gb vẫn tồn tại trong DNS (đến năm 2007): dra.hmg.gb, thuộc về Cơ quan Nghiên cứu Phòng vệ trước đây của Chính quyền của Nữ hoàng. Tuy nhiên, tên miền không được dùng nữa.
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+IANA .gb whois information
+JANET(UK) website
+www.dra.hmg.gb Last accessible copy of www.dra.hmg.gb in the Internet Archive
+
+.gh là tên miền Internet cấp cao nhất dành cho quốc gia (ccTLD) của Ghana.
+
+
+== Các tên miền cấp 2 ==
+com.gh cho công ty
+edu.gh cho trường học
+gov.gh cho chính quyền
+org.gh cho tổ chức
+mil.gh cho quân đội
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+IANA .gh whois information
+.gh domain registration website
+
+.gov (government - chính quyền) là một tên miền cấp cao nhất dùng chung, thường chỉ được cấp cho các cơ quan, tổ chức nhà nước.
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+Quy định chặt chẽ hơn khi đăng ký tên miền gov.vn
+Tên miền gov bị động trước hacker
+
+.jp là tên miền quốc gia cấp cao nhất (ccTLD) của Nhật Bản. Quản lý bởi Dịch vụ đăng ký Nhật Bản.
+Khi mới thành lập, tên miền.jp được quản lý bởi JPNIC, một phần vai trò trong các cơ quan Internet hải ngoại ở Nhật. Tuy nhiên, do vai trò ngày càng quan trọng và lớn của việc đăng ký.jp, Cuộc họp chung lần thứ 11 của JPNIC vào tháng 12 năm 2000 đã quyết định tạo ra một công ty mới quản lý tên miền.jp. Do đó, Dịch vụ Đăng ký Nhật Bản đã ra đời, và vào ngày 30 tháng 6, năm 2003, chính thức làm nhiệm vụ của.jp registry.
+Việc đăng ký được thực hiện thông qua cơ quan ủy quyền và tên miền với ký tự tiếng Nhật (kanji, hiragana hay katakana) có thể được đăng ký ở cấp 2.
+
+
+== Các tên miền cấp 2 ==
+Trong khi bất kỳ ai có địa chỉ thư ở Nhật Bản có thể lấy tên miền cấp 2 (ví_dụ.jp) có một vài hạn chế dùng ở tên miền cấp 2, như ở dưới.
+ac.jp - cơ quan học thuật cao cấp, như đại học
+ad.jp - thành viên JPNIC
+co.jp - đa số dạng công ty, bao gồm các công ty nước ngoài đăng ký ở Nhật.
+ed.jp - cơ quan giáo dục cho cá nhân dưới 18 tuổi
+go.jp - Các bộ của chính phủ Nhật và các cơ quan pháo luật
+gr.jp - nhóm 2 người trở lên, hoặc nhóm các công ty đăng ký
+lg.jp - cơ quan chính phủ địa phương
+ne.jp - nhà cung cấp mạng
+or.jp - tổ chức đăng ký và phi chính phủ
+
+
+== Xem thêm ==
+Hệ thống tên miền
+Tên miền quốc gia cấp cao nhất
+Tên miền quốc tế hóa
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+IANA .jp whois information
+JPRS website
+JPNIC website
+.jp accredited registrars (in Japanese only)
+JP-Domains (.jp domain registration in English)
+domains-japan.com (.jp registration in English)
+Requirements for .jp domain registration (in English)
+
+Tên miền mil là tên miền cấp cao nhất có tài trợ (sTLD) trong Hệ thống Tên Miền của Internet cho Bộ quốc Phòng Hoa Kỳ và các thành viên con hoặc các tổ chức có liên quan. Tên miền này là có nguồn gốc từ từ quân đội (military trong tiếng Anh). Nó là một trong những tên miền TLDs (tên miền cấp cao nhất, top-level domains trong tiếng Anh) đầu tiên được tạo ra vào tháng 1 năm 1985.
+Hoa Kỳ là một nước duy nhất có một tên miền TLD cấp cho quân đội của mình, được xem là một di sản của quân đội Hoa Kỳ trong vai trò tạo ra Internet. Các nước khác thường sử dụng SLD (tên miền cấp hai, Second-level domain) cho mục đích này, ví dụ như, mod.uk cho Bộ quốc Phòng của Vương quốc Anh. Canada, sử dụng norad.mil (tên miền cấp hai) của Hoa Kỳ (.mil là tên miền thuộc sở hữu của Hoa Kỳ), như việc họ cùng nhau hoạt động trong Bộ Chỉ huy Phòng không Bắc Mỹ.
+Mặc dù có một tên miền sTLD, nhưng quân đội Mỹ cũng sử dụng tên miền.com cho một số trang web tuyển dụng, như goarmy.com cũng như cho trang web của Defense Commissary Agency: www.commissassaries.com của và hầu hết không chiếm đoạt quỹ instrumentalities như quân sự khai với tiểu các tổ chức và quân sự trao đổi. Ngoài ra, quân đội Mỹ còn sử dụng tên miền .edu cho các học viện của mình: Học viện quân sự West Point Hoa Kỳ , Học viện bảo vệ bờ biển Hoa Kỳ, Học viện hải quân Hoa Kỳ, và  Học viện không quân Hoa Kỳ. Trang chủ của Bộ quốc Phòng Hoa Kỳ sử dụng tên miền .gov: www.defense.gov và sử dụng ít nhất ba tên miền SLD (tên miền cấp hai) thuộc mil (quốc phòng, bộ quốc phòng, và lầu năm góc) chuyển hướng về tên miền chính: www.defense.gov.
+Tuần duyên Hoa Kỳ sử dụng tên miền .mil giống như các phục vụ quân sự khác, mặc dù trong một số thời gian theo luật định thời bình thì Tuần Duyên Hoa Kỳ nằm dưới sự quản lý của Bộ An ninh Nội địa Hoa Kỳ.
+
+
+== Tham khảo ==
+
+
+== Xem thêm ==
+
+.NET Framework là một nền tảng lập trình và cũng là một nền tảng thực thi ứng dụng chủ yếu trên hệ điều hành Microsoft Windows được phát triển bởi Microsoft. Các chương trình được viết trên nền.NET Framework sẽ được triển khai trong môi trường phần mềm (ngược lại với môi trường phần cứng) được biết đến với tên Common Language Runtime (CLR). Môi trường phần mềm này là một máy ảo trong đó cung cấp các dịch vụ như an ninh phần mềm (security), quản lý bộ nhớ (memory management), và các xử lý lỗi ngoại lệ (exception handling).
+.NET framework bao gồm tập các thư viện lập trình lớn, và những thư viện này hỗ trợ việc xây dựng các chương trình phần mềm như lập trình giao diện; truy cập, kết nối cơ sở dữ liệu; ứng dụng web; các giải thuật, cấu trúc dữ liệu; giao tiếp mạng... CLR cùng với bộ thư viện này là 2 thành phần chính của.NET framework.
+.NET framework đơn giản hóa việc viết ứng dụng bằng cách cung cấp nhiều thành phần được thiết kế sẵn, người lập trình chỉ cần học cách sử dụng và tùy theo sự sáng tạo mà gắn kết các thành phần đó lại với nhau. Nhiều công cụ được tạo ra để hỗ trợ xây dựng ứng dụng.NET, và IDE (Integrated Developement Environment) được phát triển và hỗ trợ bởi chính Microsoft là Visual Studio.
+
+
+== Lịch sử phát triển ==
+
+
+=== .NET Framework 1.0 ===
+Đây là phiên bản đầu tiên của.NET framework, nó được phát hành vào năm 2002 cho các hệ điều hành Windows 98, NT 4.0, 2000 và XP. Việc hỗ trợ chính thức từ Microsoft cho phiên bản này kết thúc vào 10/7/2007, tuy nhiên thời gian hỗ trợ mở rộng được kéo dài đến 14/7/2009.
+
+
+=== .NET Framework 1.1 ===
+Phiên bản nâng cấp đầu tiên được phát hành vào 4/2003. Sự hỗ trợ của Microsoft kết thúc vào 14/10/2008, và hỗ trợ mở rộng được định đến 8/10/2013.
+Những thay đổi so với phiên bản 1.0:
+Tích hợp hỗ trợ mobile ASP.NET (trước đây chỉ là phần mở rộng tùy chọn)
+Thay đổi về kiến trúc an ninh - sử dụng sandbox khi thực thi các ứng dụng từ Internet.
+Tích hợp hỗ trợ ODBC và cơ sở dữ liệu Oracle
+.NET Compact Framework
+Hỗ trợ IPv6 (Internet Protocol version 6)
+Vài thay đổi khác trong API
+
+
+=== .NET Framework 2.0 ===
+Kể từ phiên bản này,.NET framework hỗ trợ đầy đủ nền tảng 64-bit. Ngoài ra, cũng có một số thay đổi trong API; hỗ trợ các kiểu "generic"; bổ sung sự hỗ trợ cho ASP.NET; .NET Micro Framework - một phiên bản.NET framwork có quan hệ với Smart Personal Objects Technology.
+
+
+=== .NET Framework 3.0 ===
+Đây không phải là một phiên bản mới hoàn toàn, thực tế chỉ là một bản nâng cấp của.NET 2.0. Phiên bản 3.0 này còn có tên gọi khác là WinFX, nó bao gồm nhiều sự thay đổi nhằm hỗ trợ việc phát triển và chuyển đổi (porting) các ứng dụng trên Windows Vista. Tuy nhiên, không có sự xuất hiện của.NET Compact Framework 3.0 trong lần phát hành này.
+Bốn thành phần chính trong phiên bản 3.0:
+Windows Presentation Foundation (WPF - tên mã là Avalon): Đây là một công nghệ mới, và là một nỗ lực của Microsoft nhằm thay đổi phương pháp hay cách tiếp cận việc lập trình một ứng dụng sử dụng giao diện đồ họa trên Windows với sự hỗ trợ của ngôn ngữ XAML.
+Windows Communication Foundation (WCF - tên mã là Indigo): Một nền tảng mới cho phép xây dựng các ứng dụng hướng dịch vụ (service-oriented).
+Windows Workflow Foundation (WF): Một kiến trúc hỗ trợ xây dựng các ứng dụng workflow (luồng công việc) một cách dễ dàng hơn. WF cho phép định nghĩa, thực thi và quản lý các workflow từ cả cách nhìn theo hướng kĩ thuật và hướng thương mại.
+Windows CardSpace (tên mã là InfoCard): một kiến trúc để quản lý định danh (identity management) cho các ứng dụng được phân phối.
+Ngoài ra Silverlight (hay WPF / E), một phiên bản nhánh.NET Framework hỗ trợ các ứng dụng trên nền web, được Microsoft tạo ra để cạnh tranh với Flash.
+Có thể minh học.NET 3.0 bằng một công thức đơn giản:
+.NET 3.0 =.NET 2.0 + WPF + WCF + WF + WCS 
+
+
+=== .NET Framework 3.5 ===
+Được phát hành vào 11/2007, phiên bản này sử dụng CLR 2.0. Đây có thể được xem là tương đương với phiên bản .NET Framework 2.0 SP1 và .NET Framework 3.0 SP1 cộng lại. .NET Compact Framework 3.5 được ra đời cùng với phiên bản.NET framework này.
+Các thay đổi kể từ phiên bản 3.0:
+Các tính năng mới cho ngôn ngữ C# 3.0 và VB.NET 9.0
+Hỗ trợ Expression Tree và Lambda
+Các phương thức mở rộng (Extension methods)
+Các kiểu ẩn danh (Anonymous types)
+LINQ
+Phân trang (paging) cho ADO.NET
+API cho nhập xuất mạng không đồng bộ (asynchronous network I/O)
+Peer Name Resolution Protocol resolver
+Cải thiện WCF và WF
+Tích hợp ASP.NET AJAX
+Namespace mới System.CodeDom
+Microsoft ADO.NET Entity Framework 1.0
+Cũng như phiên bản 3.0, có thể minh họa sự thay đổi của.NET 3.5 bằng công thức:
+.NET 3.5 =.NET 3.0 + LINQ + ASP.NET 3.5 + REST 
+
+
+=== .NET Framework 4.0 ===
+Phiên bản beta đầu tiên của.NET 4 xuất hiện vào 5/2009 và phiên bản RC (Release Candidate) được ra mắt vào 2/2010. Bản chính thức của.NET 4 được công bố và phát hành cùng với Visual Studio 2010 vào 12/4/2010.
+Các tính năng mới được Microsoft bổ sung trong.NET 4:
+Dynamic Language Runtime
+Code Contracts
+Managed Extensibility Framework
+Hỗ trợ các tập tin ánh xạ bộ nhớ (memory-mapped files)
+Mô hình lập trình mới cho các ứng dụng đa luồng (multithreaded) và bất đồng bộ (asynchronous)
+Cải thiện hiệu năng, các mô hình workflow.
+
+
+=== .NET Framework 4.5 ===
+Những thông tin đầu tiên của.NET 4.5 được Microsoft công bố vào 14/9/2011 tại BUILD Windows Conference, và nó chính thức được ra mắt vào 15/8/2012 .
+Kể từ phiên bản này, Microsoft bắt đầu cung cấp 2 gói cài đặt riêng biệt, gói đầy đủ và gói giản chức năng client profiles .
+
+
+== Xem thêm ==
+ASP.NET
+C Sharp
+CodePlex
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+Cổng thông tin.Net Framework dành cho cộng đồng lập trình viên
+Những tính năng mới có trong.Net Framework 4.0
+Khái niệm căn bản về.Net Framework
+Trung tâm phát triển khung lập trình.NET
+Trang blog của đội BCL (Base Class Library)
+
+.ng là tên miền quốc gia cấp cao nhất (ccTLD) của Nigeria.
+
+
+== Các tên miền cấp 2 ==
+com.ng – thực thể thương mại và kinh doanh
+org.ng – tổ chức phi lợi nhuận
+gov.ng – tổ chức chính phủ
+edu.ng – cơ quan cấp bằng
+net.ng – cơ sở hạ tầng ISP
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+IANA.ng whois information
+Official.ng Registry site
+.ng domain registration website
+.ng domain registration website
+.ng domain registration website
+.ng domain registration website
+
+.uk là tên miền quốc gia cấp cao nhất (ccTLD) của Vương quốc Anh. Vào cuối năm 2006 nó là tên miền cấp cao nhất phổ biến thứ tư trên toàn thế giới (sau .com, .de và .net), với hơn 5 triệu người đăng ký [2].
+Việc sử dụng.uk thay vì .gb là do việc sử dụng trước đây trong Mô hình Đăng ký tên JANET (nay không cần) trong đó thứ tự các thành phần địa chỉ được bảo quản..uk bắt đầu được sử dụng trong DNS để đơn giản hóa việc dịch những địa chỉ này. Đã có kế hoạch chuyển dần sang tên miền.gb để phù hợp với cách sử dụng, nhưng điều này chưa bao giờ xảy ra; việc sử dụng.uk hiện vẫn được giữa lại vì việc đăng ký tên miền .gb là không được phép.
+Như những ccTLD khác trong những ngày đầu tiên, nó được ủy quyền cho do cá nhân Jon Postel. Sau một thời gian, nó được chuyển cho Dr Willie Black tại Hiệp hội Mạng nghiên cứu và giáo dục Liên hiệp Anh (UKERNA). Việc yêu cầu tên miền được gửi tới - và được lọc ra bởi - Hội đồng Tên miền UK trước khi qua UKERNA xử lý. Hội đồng này được thực hiện trên thực tế thông qua danh sách thư các đại diện của tất cả các tổ chức liên quan đến hệ thống Internet UK trong thời gian đó.
+Trước sự bùng nổ của Internet vào giữa thập niên 1990, và đặc biệt là sự khai sinh của World Wide Web đã đưa tới nhiều yêu cầu đăng ký tên miền lên tới một mức độ khiến cho một nhóm các quản lý tình nguyện làm bán thời gian không thể quản lý được nữa. Oliver Smith của Demon Internet đã đẩy vấn đề lên cao bằng cách cung cấp cho hội đồng một loạt các công cụ tự động, gọi là "automaton", sẽ hình thức và tự động hóa quy trình đặt tên từ đầu đến cuối. Điều này cho phép nhiều đăng ký được xử lý nhanh hơn và đáng tin cậy hơn.
+Nhiều kế hoạch đã được đề nghị để quản lý tên miền dễ dàng hơn, đa số nhà cung cấp dịch vụ Internet giành quyền quản lý, nhưng họ đều bị từ chối bởi các thành viên còn lại trong hội đồng. Để đáp lại cho điều này, Dr Black, với tên.uk, đã đi đến một đề nghị táo bạo là thành lập một cơ quan thương mại phi lợi nhuận để quản lý tên miền.uk. Những lợi nhuận thương mại ban đầu đã cản trở nó, nhưng với sự hỗ trợ rộng rãi Nominet UK đã được chuyển thành Trung tâm Thông tin mạng.uk, một vai trò nó vẫn nắm giữ đến ngày nay.
+Dạng chung của quy định (có nghĩa là tên miền này được đăng ký và có cho đăng ký ở cấp 2 hay không) được thiết lập bởi Hội đồng Tên miền. Nominet đã không sửa đổi luật gì lớn, mặc dù nó đã giới thiệu tên miền cấp 2.me.uk cho các cá nhân.
+Bị cấm đăng ký tên miền trực tiếp dưới.uk (như internet.uk) và phải dùng tên miền cấp hai (như internet.co.uk).
+Tuy nhiên, có một số tên miền tồn tại trước khi tạo ra các quy định của Nominet UK. Những cái đó bao gồm parliament.uk (Nghị viện), bl.uk và british-library.uk (Thư viện Anh), nls.uk (Thư viện Quốc gia Scotland), nhs.uk (Dịch vụ Y tế Quốc gia), và jet.uk (UKAEA). Không được đăng ký 'bình thường' mới tại cấp 2 được nữa mặc dù có hệ thống phân chia tên miền cấp 2 để mở rộng dung lượng hệ thống. Sự phân phát như vậy hiếm khi được thực hiện.
+Có thể đăng ký trực tiếp tên miền với Nominet UK nhưng sẽ nhanh và rẻ hơn khi thông qua cơ quan ủy quyền.
+
+
+== Tên miền cấp 2 ==
+.ac.uk - học thuật
+.co.uk - thương mại/tổng quát
+.gov.uk - chính phủ (trung ương và địa phương)
+.ltd.uk - Công ty trách nhiệm hữu hạn
+.me.uk - cá nhân
+.mod.uk - Bộ Quốc phòng và các trang Lực lượng HM công cộng
+.net.uk - ISP và công ty mạng
+.nic.uk - chỉ dùng cho mạng
+.nhs.uk - Cơ quan Dịch vụ Y tế Quốc gia
+.org.uk - tổ chức phi lợi nhuận
+.plc.uk - công ty trách nhiệm hữu hạn công cộng
+.police.uk - Lực lượng cảnh sát
+.sch.uk - trường học, giáo dục cấp 1 và cấp 2
+
+
+== Xem thêm ==
+.gb
+.sco
+
+
+== Liên kết ngoài ==
+IANA .uk whois information
+.uk registry website
+List of Nominet UK Tags / Registrars
+
+
+== Tham khảo ==
+
+.us là tên miền quốc gia cấp cao nhất (ccTLD) của Hoa Kỳ, được thành lập năm 1985. Những người đăng ký tên miền.us phải là công dân, tổ chức Hoa Kỳ, hoặc cơ quan nước ngoài có mặt ở Hoa Kỳ. Phần lớn người đăng ký trong nước đã đăng ký .com, .net, .org và những gTLD khác, ngoài.us, tên miền mà theo truyền thống chủ yếu được dùng bởi nhiều chính phủ liên bang và tiểu bang (mặc dù bất kỳ cơ quan nào cũng có quyền lựa chọn đăng ký tên miền.us). Cụ thể hơn, tên miền .gov và .mil đã được dùng riêng cho Mỹ.
+Những người quản lý ban đầu của.us là Jon Postel của Viện Khoa học Thông tin tại Đại học Nam California. Ông quản lý.us theo hợp đồng con USC/ISI ký với SRI Quốc tế (người giữ hợp đồng.us và Tên miền cấp cao nhất dùng chung với Bộ Quốc phòng Hoa Kỳ) và sau đó là Giải pháp Mạng (người giữ hợp đồng.us và tên miền cấp cao nhất dùng chung với Tổ chức Khoa học Quốc gia). Người đăng ký chỉ có thể đăng ký tên miền cấp 3 hoặc cao hơn theo nhánh địa lý và tổ chức. Đại đa số tên miền con địa lý ở.us được ủy quyền cho nhiều cơ quan tư nhân khác nhau và người đăng ký.us sẽ đăng ký với cơ quan ủy quyền tại cấp mà họ muốn đăng ký, chứ không trực tiếp với cơ quan quản lý.us. Tuy nhiên, từ tháng 4 năm 2002, tên miền cấp 2 đã được mở để đăng ký. Tên miền.us hiện được quản lý bởi NeuStar Inc. dưới hợp đồng với Bộ Thương mại Hoa Kỳ.
+Từ khi ban hành chính thức tên miền.us là tên cấp 2, nó đã được sử dụng và phát triển bởi một số công ty tư nhân và cư dân địa phương. Mã quốc gia.us không còn dành riêng cho các cơ quan chính phủ.
+
+
+== Tên miền cấp hai quản lý bởi tiểu bang ==
+Những tên sau là lấy từ tên viết tắt bưu chính dành cho tiểu bang:
+.ak.us: Alaska
+.al.us: Alabama
+.ar.us: Arkansas
+.az.us: Arizona
+.ca.us: California
+.co.us: Colorado
+.ct.us: Connecticut
+.dc.us: Đặc khu Columbia
+.de.us: Delaware
+.fl.us: Florida
+.ga.us: Georgia
+.hi.us: Hawaii
+.ia.us: Iowa
+.id.us: Idaho
+.il.us: Illinois
+.in.us: Indiana
+.ks.us: Kansas
+.ky.us: Kentucky
+.la.us: Louisiana
+.ma.us: Massachusetts
+.md.us: Maryland
+.me.us: Maine
+.mi.us: Michigan
+.mn.us: Minnesota
+.mo.us: Missouri
+.ms.us: Mississippi
+.mt.us: Montana
+.nc.us: Bắc Carolina
+.nd.us: Bắc Dakota
+.ne.us: Nebraska
+.nh.us: New Hampshire
+.nj.us: New Jersey
+.nm.us: New Mexico
+.nv.us: Nevada
+.ny.us: New York
+.oh.us: Ohio
+.ok.us: Oklahoma
+.or.us: Oregon
+.pa.us: Pennsylvania
+.ri.us: Rhode Island
+.sc.us: Nam Carolina
+.sd.us: Nam Dakota
+.tn.us: Tennessee
+.tx.us: Texas
+.ut.us: Utah
+.va.us: Virginia
+.vt.us: Vermont
+.wa.us: Washington
+.wi.us: Wisconsin
+.wv.us: Tây Virginia
+.wy.us: Wyoming
+
+
+=== Lãnh thổ phụ thuộc ===
+.as.us: American Samoa (cũng có mã quốc gia .as)
+.gu.us: Guam (cũng có mã quốc gia .gu)
+.pr.us: Puerto Rico (cũng có mã quốc gia .pr)
+.vi.us: U.S. Virgin Islands (cũng có mã quốc gia .vi)
+
+
+== Những tên miền cấp 2 khác ==
+.dni.us: học viện quốc gia phân bố
+.fed.us: cơ quan chính phủ liên bang (thay thế khác cho .gov)
+.isa.us: interstate agency (only used for the Interstate Mining Compact Commission, www.imcc.isa.us)
+.kids.us: content suitable for children under 13
+.nsn.us: Native sovereign nations (federally recognized Native American tribes)
+
+
+== Xem thêm ==
+Tên miền quốc gia cấp cao nhất
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+Domain Registry
+Expiring Lists and Information
+IANA.us whois information
+Management of.us Domain Name (U.S. Department of Commerce)
+usTLD Nexus Requirements - Requirements for registrants of.us domains, Portable Document Format
+Kids.us Content Policies
+RFC 1480: The US Domain (tháng 6 năm 1993)
+locality-based namespaces
+
+.vn là tên miền quốc gia cấp cao nhất (ccTLD) và là tên miền cấp 2 của Việt Nam.
+Trước năm 2007, tên miền.vn được cung cấp chủ yếu bởi VNNIC (VNNIC). Từ đầu năm 2007, VNNIC đã chuyển giao việc đăng ký tên miền.vn cho một số nhà cung cấp dịch vụ khác để tập trung vào công tác quản lý. Từ ngày 30 tháng 9 năm 2007 trở đi các tên miền.vn sẽ được duy trì qua các nhà cung cấp này. Danh sách các nhà đăng ký được đăng trên trang chủ của VNNIC.
+Các tên miền dùng chung dưới tên miền cấp 2 được gọi là tên miền cấp 3 và được phân loại như dưới đây:
+
+
+== Các tên miền cấp 3 phổ biến ==
+Tên miền cấp 3 là tên miền dưới ".vn" bao gồm tên miền cấp 3 không phân theo lĩnh vực và tên miền cấp 3 dùng chung (gSLD) phân theo lĩnh vực, những tên miền khác do Bộ Thông tin và Truyền thông quy định:
+com.vn Dành cho tổ chức, cá nhân hoạt động thương mại.
+biz.vn Dành cho các tổ chức, cá nhân hoạt động kinh doanh, tương đương với tên miền COM.VN.
+edu.vn Dành cho các tổ chức, cá nhân hoạt động trong lĩnh vực giáo dục, đào tạo.
+gov.vn Dành cho các cơ quan, tổ chức nhà nước ở trung ương và địa phương.
+net.vn Dành cho các tổ chức, cá nhân hoạt động trong lĩnh vực thiết lập và cung cấp các dịch vụ trên mạng.
+org.vn Dành cho các tổ chức hoạt động trong lĩnh vực chính trị, văn hoá, xã hội.
+int.vn Dành cho các tổ chức quốc tế tại Việt Nam.
+ac.vn Dành cho các tổ chức, cá nhân hoạt động trong lĩnh vực nghiên cứu.
+pro.vn Dành cho các tổ chức, cá nhân hoạt động trong những lĩnh vực có tính chuyên ngành cao.
+info.vn Dành cho các tổ chức, cá nhân hoạt động trong lĩnh vực sản xuất, phân phối, cung cấp thông tin.
+health.vn Dành cho các tổ chức, cá nhân hoạt động trong lĩnh vực dược, y tế.
+name.vn Dành cho tên riêng của cá nhân tham gia hoạt động Internet.
+mil.vn Dành cho các tổ chức quân đội và quốc phòng.
+
+
+== Các tên miền cấp 3 dưới tên miền cấp 2 dùng riêng ==
+Là các tên miền cấp 3 do Nhà đăng ký quản lý và cung cấp ra cộng đồng hoặc sử dụng cho các mục đích riêng. VD:
+idn.vn Internationalized domain name.
+Theo quy định tại điểm 2.2,e) Khoản 2, Mục II Thông tư số 09/2008/TT-BTTTT ngày 24 tháng 12 năm 2008 của Bộ Thông tin và Truyền thông, chỉ có Nhà đăng ký tên miền ".vn" mới được cấp tên miền cấp 3 dưới tên miền cấp 2 ".vn" dùng riêng của mình cho các tổ chức, cá nhân khác.
+1/ Nhà đăng ký tên miền ".vn" muốn cung cấp tên miền cấp 3 dưới tên miền cấp 2 dùng riêng của mình ra cộng đồng phải đăng ký danh sách tên miền cấp 2 cụ thể với VNNIC và chuẩn bị sẵn sàng cơ sở hạ tầng DNS, hệ thống cơ sở dữ liệu quản lý thông tin chủ thể đăng ký tên miền theo quy định tại Điểm 4.2, Khoản 4, Mục II của Thông tư. Việc cấp phát tên miền cấp 3 dưới tên cấp 2 ".vn" dùng riêng chỉ được phép triển khai sau khi VNNIC đã thẩm định, phê duyệt.
+2/ Các Tổ chức muốn cung cấp tên miền cấp 3 dưới tên miền cấp 2 ".vn" dùng riêng của mình ra cộng đồng, phải đăng ký với VNNIC để trở thành Nhà đăng ký tên miền ".vn".
+
+
+== Tên miền tiếng Việt ==
+
+Tên miền tiếng Việt là tên miền.vn có sử dụng ký tự tiếng Việt Unicode. Cho đến trước thời điểm được cấp tự do miễn phí, Tên miền tiếng Việt không có chức năng đầy đủ của tên miền, chỉ có chức năng duy nhất là redirect đến tên miền Việt Nam chính thức. Tên miền tiếng Việt được cấp lần đầu tiên vào tháng 3 năm 2007, cho đến hết năm 2010 mới có 3534 tên miền được cấp phát.
+Kể từ ngày 01/01/2011 Trung tâm Internet Việt Nam (VNNIC) ngừng tiếp nhận các yêu cầu đăng ký tên miền tiếng Việt kèm theo tên miền truyền thống ".vn" để chuẩn bị triển khai cấp tự do, miễn phí tên miền tiếng Việt theo quy định về phí, lệ phí tên miền tại Thông tư số 189/2010/TT-BTC ngày 24/11/2010 của Bộ Tài chính:
+Lộ trình cấp miễn phí tên miền tiếng Việt được thực hiện qua 02 giai đoạn:
+Giai đoạn ưu tiên (sunrise period): Triển khai từ ngày 10 tháng 1 năm 2011 đến hết ngày 27 tháng 4 năm 2011.
+Giai đoạn tự do: Triển khai từ ngày 28 tháng 4 năm 2011.
+Thông tin chi tiết được cung cấp tại Website http://tenmientiengviet.vn, hoặc http://tênmiềntiếngviệt.vn
+Kể từ khi được tách khỏi tên miền truyền thống, tên miền tiếng Việt đã được chú ý và có chỗ đứng riêng, chỉ trong 3 ngày 10, 11, 12 tháng 1 năm 2011, đã có hơn 1000 đơn đăng ký tên miền tiếng Việt được nộp lên VNNIC
+
+
+== Ưu điểm ==
+Theo quy định của Luật Công nghệ thông tin Việt Nam: Tên miền là tài sản quốc gia. Sử dụng tên miền được pháp luật Việt Nam bảo hộ. Chỉ cần cung cấp đầy đủ giấy tờ đăng ký là chủ thể có thể toàn quyền quản lý, hoàn toàn không có chuyện bị đánh cắp tên miền.
+
+
+== Giới hạn ==
+Việc đăng ký tên miền sử dụng mẫu khai, bắt buộc phải có chứng minh thư hoặc hộ chiếu.
+Việc thay đổi thông tin tên miền phải khai báo qua biểu mẫu hoặc thực hiện online.
+
+
+== Xử lý tranh chấp ==
+Luật Công nghệ Thông tin số 67/2006/QH11 ngày 29 tháng 6 năm 2006 của Quốc hội đã quy định về các hình thức giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam ".vn" như sau:
+Thông qua thương lượng, hòa giải
+Thông qua Trọng tài thương mại
+Khởi kiện tại Tòa án
+
+
+== Tham khảo thêm ==
+Trung tâm Internet Việt Nam
+Internet tại Việt Nam
+Tên miền tiếng Việt
+
+
+== Chú thích ==
+
+
+== Liên kết ngoài ==
+whois của IANA về.vn
+Trung tâm Internet Việt Nam (VNNIC)
+
+1 (một) là một số tự nhiên ngay sau 0 và ngay trước 2. 1 lá số đầu tiên trong tập hợp N*.
+
+
+== Trong toán học ==
+Số 1 có một số tính chất số học đặc biệt:
+Số 1 nhân với bất cứ số nào cũng cho kết quả bằng chính số đó: 
+  
+    
+      
+        ∀
+      
+    
+    {\displaystyle \forall }
+  x, x.1 = 1.x = x
+Mọi số đều viết được dưới dạng phân số với tử số là số đó còn mẫu số là 1.
+Một số bất kì viết được dưới dạng số đó mũ 1.
+
+  
+    
+      
+        
+          a
+          
+            0
+          
+        
+        =
+        1
+      
+    
+    {\displaystyle a^{0}=1}
+   với mọi 
+  
+    
+      
+        a
+        ≠
+         
+        0
+      
+    
+    {\displaystyle a\not =\ 0}
+  .
+
+  
+    
+      
+        
+          
+            a
+            a
+          
+        
+        =
+        1
+      
+    
+    {\displaystyle {a \over a}=1}
+   với mọi 
+  
+    
+      
+        a
+        ≠
+         
+        0
+      
+    
+    {\displaystyle a\not =\ 0}
+  .
+
+  
+    
+      
+        
+          
+            1
+            
+              a
+            
+          
+        
+        =
+        1
+      
+    
+    {\displaystyle {\sqrt[{a}]{1}}=1}
+   với mọi 
+  
+    
+      
+        a
+        ≠
+         
+        0
+      
+    
+    {\displaystyle a\not =\ 0}
+  
+
+  
+    
+      
+        
+          1
+          
+            a
+          
+        
+        =
+        1
+      
+    
+    {\displaystyle 1^{a}=1}
+   với mọi 
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  .
+
+
+== Trong hóa học ==
+1 là số hiệu nguyên tử của nguyên tố Hiđrô (H).
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 1 là ngày thứ nhất trong lịch Gregory. Còn 364 ngày trong năm (365 ngày trong năm nhuận). Đây là ngày đầu tiên trong năm
+
+
+== Sự kiện ==
+153 TCN – Các quan chấp chính La Mã bắt đầu năm đảm nhiệm chức vụ của họ.
+45 TCN – Lịch Julius lần đầu tiên có hiệu lực.
+42 TCN – Viện nguyên lão Lã Mã truy thần hóa cho Julius Caesar.
+69 – Lê dương La Mã tại Thượng Germania khước từ lời thề trung thành với Galba. Họ nổi dậy và tuyên bố Vitellius là hoàng đế.
+193 – Viện nguyên lão chọn Pertinax làm Hoàng đế La Mã.
+404 – Sau khi buộc Tấn An Đế phải thiện vị, Sở vương Hoàn Huyền lên ngôi hoàng đế, tức ngày Nhâm Thìn (3) tháng 12 năm Quý Mão.
+896 – Đường Chiêu Tông ban cho quân phiệt người Sa Đà Lý Khắc Dụng tước Tấn vương, tức ngày Ất Mùi (13) tháng 12 năm Ất Mão.
+976 – Quân Tống đánh chiếm kinh thành Kim Lăng của nước Nam Đường, Nam Đường Hậu Chủ Lý Dục phụng biểu nạp hàng, tức ngày Ất Mùi (27) tháng 11 năm Ất Hợi.
+1001 – Giáo hoàng Silvestrô II phong Đại công tước István I là quốc vương đầu tiên của Hungary.
+1259 – Mikhael VIII Palaiologos được tuyên bố là đồng hoàng đế của Đế quốc Nicaea cùng với người bảo trợ của ông là John IV Laskaris.
+1502 – Người Bồ Đào Nha lần đầu thám hiểm khu vực nay là thành phố Rio de Janeiro, Brasil.
+1515 – Quốc vương François I bắt đầu cai trị Pháp.
+1527 – Các quý tộc Croatia bầu Ferdinand I của Áo làm quốc vương của Croatia.
+1600 – Scotland bắt đầu năm mới tứ 1 tháng 1 thay vì 25 tháng 3.
+1651 – Charles II đăng quang quốc vương của Scotland.
+1700 – Đế quốc Nga bắt đầu sử dụng kỷ nguyên Công Nguyên và không còn sử dụng Kỷ nguyên Thế giới của Đế quốc Đông La Mã.
+1739 – Nhà thám hiểm người Pháp Jean-Baptiste Charles Bouvet de Lozier phát hiện ra đảo Bouvet gần Vùng Nam Cực.
+1773 – Bài thánh ca mà sau được gọi là "Ân điển diệu kỳ", khi đó có tên "1 Chronicles 17:16–17" được sử dụng lần đầu để đệm cho một bài giảng đạo của mục sư John Newton tại thị trấn Olney, Buckinghamshire, Anh.
+1788 – Ấn bản đầu tiên của The Times tại Luân Đôn được phát hành, khi đó mang tên The Daily Universal Register.
+1800 – Công ty Đông Ấn Hà Lan bị giải thể.
+1801 – Việc hợp nhất về pháp lý giữa Vương quốc Anh và Vương quốc Ireland hoàn thành, hình thành nên Vương quốc Liên hiệp Anh và Ireland.
+1801 – Nhà thiên văn học người Ý Giuseppe Piazzi phát hiện ra hành tin lùn Ceres.
+1804 – Haiti giành độc lập từ Pháp và trở thành nước cộng hòa đầu tiên của người da đen, là cuộc cách mạng nô lệ thành công duy nhất đến thời điểm đó.
+1806 – Lịch cộng hòa tại Pháp bị bãi bỏ.
+1806 – Vương quốc Bayern được thành lập.
+1808 – Việc nhập khẩu nô lệ vào Hoa Kỳ bị cấm.
+1833 – Anh Quốc tuyên bố chủ quyền đối với Quần đảo Falkland ở Nam Đại Tây Dương.
+1861 – Porfirio Díaz chinh phục Thành phố México.
+1863 – Nội chiến Hoa Kỳ: Tuyên ngôn giải phóng nô lệ có hiệu lực tại lãnh thổ Liên minh miền Nam.
+1870 – Người đồng sáng lập nên kiến trúc hiện đại là Adolf Loos được rửa tội tại nhà thờ Thánh Tôma ở Brno, Đế quốc Áo-Hung.
+1873 – Nhật Bản bắt đầu sử dụng Lịch Gregory.
+1877 – Nữ vương Victoria của Anh Quốc được tuyên bố là hoàng đế của Ấn Độ.
+1880 – Ferdinand de Lesseps bắt đầu công việc xây dựng Kênh đào Panama của người Pháp.
+1890 – Chính phủ Ý hợp nhất Eritrea thành một thuộc địa.
+1892 – Đảo Ellis được mở cửa để bắt đầu đón nhận người nhập cư vào Hoa Kỳ.
+1899 – Sự cai trị của Tây Ban Nha đối với Cuba chấm dứt theo Hiệp định với Hoa Kỳ.
+1901 – Nigeria trở thành một lãnh thổ bảo hộ của Anh Quốc.
+1901 – Các thuộc địa New South Wales, Queensland, Victoria, Nam Úc, Tasmania và Tây Úc liên bang hóa thành Thịnh vượng chung Úc; Edmund Barton được bổ nhiệm làm Thủ tướng Úc đầu tiên.
+1911 – Lãnh thổ Bắc Úc được tách khỏi bang Nam Úc và được chuyển cho chính phủ Thịnh vương chung Úc quản lý.
+1912 – Trung Hoa Dân Quốc chính thức được thành lập, Tôn Trung Sơn tuyên thệ nhậm chức Đại tổng thống lâm thời tại Tổng thống phủ ở Nam Kinh.
+1916 – Quân đội đức Đức từ bỏ Jaunde và thuộc địa Cameroon cho quân Anh Quốc và bắt đầu cuộc hành quân kéo dài đến Guinea thuộc Tây Ban Nha.
+1927 – Thổ Nhĩ Kỳ chấp thuận lịch Gregory: ngay sau ngày 18 tháng 12 năm 1926 (lịch Julius) là ngày 1 tháng 1 năm 1927 (lịch Gregory).
+1934 – Đảo Alcatraz trở thành một nhà tù liên bang của Hoa Kỳ.
+1946 – Thiên hoàng Chiêu Hòa của Nhật Bản ban bố Tuyên ngôn nhân gian, tuyên bố rằng Thiên hoàng không phải là thần thánh.
+1947 – Các khu vực chiếm đóng của Anh Quốc và Hoa Kỳ tại Đức được hợp nhất để hình thành Bizone.
+1948 – Ủy ban cách mạng Quốc dân đảng Trung Quốc được thành lập tại Hồng Kông.
+1956 – Sudan giành được độc lập từ Ai Cập và Anh Quốc.
+1957 – Chính thức kết thúc sự bảo hộ của Pháp đối với Saarland, lãnh thổ này hợp nhất vào Tây Đức.
+1958 – Cộng đồng Kinh tế châu Âu được thành lập.
+1959 – Nhà độc tài Cuba Fulgencio Batista bị lật đổ trong Cách mạng Cuba.
+1960 – Cameroon giành được độc lập từ Pháp và Anh Quốc.
+1962 – Samoa giành được độc lập từ New Zealand; đổi tên thành Nhà nước Độc lập Tây Samoa.
+1966 – Sau một cuộc đảo chính, Đại tá Jean-Bédel Bokassa trở thành tổng thống của Cộng hòa Trung Phi.
+1973 – Đan Mạch, Anh Quốc, và Ireland dược nhận vào Cộng đồng Kinh tế châu Âu.
+1979 – Chính thức thiết lập quan hệ ngoại giao giữa Cộng hòa Nhân dân Trung Hoa và Hợp chúng quốc Hoa Kỳ.
+1981 – Hy Lạp được nhận vào Cộng đồng châu Âu.
+1981 – Palau giành được quyền tự trị từ Hoa Kỳ.
+1982 – Javier Pérez de Cuéllar trở thành người Mỹ Latinh đầu tiên nắm giữ cương vị Tổng Thư ký Liên Hiệp Quốc.
+1983 – ARPANET chính thức chuyển sang dùng IP, hình thành nên Internet.
+1984 – Brunei giành được độc lập từ Anh Quốc.
+1985 – DNS của Internet được hình thành.
+1986 – Aruba độc lập từ Antille thuộc Hà Lan, song vẫn duy trì liên kết tự do với Hà Lan.
+1986 – Tây Ban Nha và Bồ Đào Nha được nhận và Cộng đồng châu Âu.
+1989 – Nghị định thư Montreal về các chất gây suy giảm tầng ôzôn có hiệu lực.
+1992 – Liên bang Nga chính thức được thành lập sau khi Liên Xô giải thể.
+1993 – Tiệp Khắc chia thành 2 nước Cộng Hòa Séc và Slovakia.
+1994 – Hiệp định Thương mại Tự do Bắc Mỹ có hiệu lực.
+1995 – Tổ chức Thương mại Thế giới bắt đầu hoạt động.
+1995 – Phần Lan, Áo và Thụy Điển gia nhập Liên minh châu Âu.
+1995 – Hội nghị An ninh và Hợp tác châu Âu trở thành Tổ chức An ninh và Hợp tác châu Âu.
+1995 – Phát hiện ra sóng Draupner trên vùng Biển Bắc thuộc Na Uy, xác nhận sự tồn tại của Sóng độc.
+1997 – Nhà ngoại giao người Ghana Kofi Annan được bổ nhiệm làm Tổng thư ký Liên Hiệp Quốc.
+1998 – Nga bắt đầu lưu thông đồng Rúp mới nhằm kiềm chế lạm phát và thúc đẩy lòng tin.
+1998 – Ngân hàng Trung ương châu Âu được thành lập.
+1999 – Bắt đầu bước thứ ba của Liên minh tiền tệ châu Âu, đồng Euro được đưa vào trong thanh toán chuyển khoản tại 11 quốc gia.
+2002 – Đồng Euro trở thành tiền tệ hợp pháp tại 12 quốc gia thành viên Liên minh châu Âu.
+2002 – Trung Hoa Dân Quốc chính thức gia nhập vào Tổ chức Thương mại Thế giới với tên gọi Lĩnh vực thuế quan cá biệt Đài-Bành-Kim-Mã, gọi tắt là Trung Hoa Đài Bắc.
+2004 – Ba Lan, Estonia, Latvia, Litva, Slovenia, Slovakia, Síp, Malta và Séc gia nhập Liên minh châu Âu.
+2007 – România và Bulgaria gia nhập Liên minh châu Âu, Slovenia gia nhập khu vực đồng Euro.
+2008 – Síp và Malta gia nhập Eurozone.
+2010 – Khu vực mậu dịch tự do ASEAN - Trung Quốc chính thức có hiệu lực.
+2010 – Một vụ đánh bom xe tự sát xảy ra tại Lakki Marwat, Pakistan, khiến 105 người thiệt mạng và hơn 100 người bị thương.
+
+
+== Sinh ==
+1430 – Giáo hoàng Alexanđê VI (m. 1503)
+1484 – Ulrich Zwingli, mục sư và nhà thần học người Thụy Sĩ (m. 1531)
+1693 – Hiếu Thánh Hiến hoàng hậu, hoàng thái hậu của triều Thanh, tức 25 tháng 11 năm Nhâm Thân (m. 1777)
+1814 – Hồng Tú Toàn, thủ lĩnh nổi dậy người Trung Quốc, tức 10 tháng 12 năm Quý Dậu (m. 1864)
+1814 – Hermann von Lüderitz, tướng lĩnh và chính trị gia người Đức (m. 1889)
+1823 – Sándor Petöfi, nhà thơ và nhà hoạt động chính trị người Hungary (m. 1849)
+1853 – Karl von Einem, tướng lĩnh quân đội người Đức (m. 1934)
+1863 – Pierre de Coubertin, nhà sư phạm, nhà sử học người Pháp (d. 1937)
+1864 – Tề Bạch Thạch, họa sĩ người Trung Quốc, tức 22 tháng 11 năm Quý Hợi (d. 1957)
+1880 – Vajiravudh, quốc vương của Thái Lan (m. 1925)
+1895 – J. Edgar Hoover, viên chức người Mỹ, giám đốc đầu tiên của FBI (m. 1972)
+1897 – Phanxicô Trương Bửu Diệp, linh mục người Việt Nam (s. 1946)
+1900 – Sugihara Chiune, nhà ngoại giao người Nhật Bản (m. 1986)
+1910 – Nguyễn Thị Minh Khai, nhà hoạt động chính trị người Việt Nam (m. 1941)
+1912 – Khertek Anchimaa-Toka, chính trị gia người Tuva-Liên Xô (m. 2008)
+1914 – Nguyễn Chí Thanh, tướng lĩnh quân đội người Việt Nam (m. 1967).
+1917 – Đỗ Mậu, tướng lĩnh quân đội người Việt Nam (m. 2002)
+1919 – J. D. Salinger, tác gia người Mỹ (m. 2010)
+1920 – Trần Quỳnh, chính trị gia người Việt Nam (m. 2005)
+1923 – Nguyễn Đăng Bảy, nhà quay phim người Việt Nam (m. 2007)
+1924 – Lê Hạnh, chính trị gia người Việt Nam
+1927 – Vernon L. Smith, nhà kinh tế học người Mỹ, đoạt giải Nobel
+1937 – Trần Kim Thạch, nhà địa chất học người Việt Nam (m. 2009)
+1939 – Michèle Mercier, diễn viên người Pháp
+1940 – Nguyễn Ánh 9, nhạc sĩ, nhạc công người Việt Nam
+1941 – Martin Evans, nhà di truyền học người Anh, đoạt giải Nobel
+1941 – Nguyễn Đăng Hưng, nhà cơ học người Việt Nam
+1942 – Alassane Ouattara, chính trị gia người Bờ Biển Ngà, thủ tướng của Bờ Biển Ngà
+1944 – Omar al-Bashir, chính trị gia người Sudan, tổng thống của Sudan
+1946 – Roberto Rivelino, cầu thủ bóng đá Brasil
+1947 – Từ Tiểu Phụng, ca sĩ người Hồng Kông
+1951 – Takemiya Masaki, kỳ thủ cờ vây người Nhật Bản
+1952 – Hamad bin Khalifa al-Thani, quân chủ của Qatar
+1953 – Gary Johnson, chính trị gia người Mỹ
+1956 – Christine Lagarde, chính trị gia người Pháp, Tổng giám độc IMF
+1967 – Trần Cẩm Hồng, ca sĩ và diễn viên người Hồng Kông
+1968 – Davor Šuker, cầu thủ bóng đá người Croatia
+1972 – Lilian Thuram, cầu thủ bóng đá Pháp
+1975 – Oda Eiichiro, họa sĩ truyện tranh người Nhật Bản
+1977 – Hasan Salihamidžic, cầu thủ bóng đá người Bosnia
+1977 – Ngôn Thừa Húc, diễn viên và ca sĩ người Đài Loan
+1979 – Phạm Thanh Thảo, ca sĩ người Việt Nam
+1982 – Hòa Hiệp, diễn viên người Việt Nam
+1984 – Dương Triệu Vũ, ca sĩ người Việt Nam
+1984 – José Paolo Guerrero, cầu thủ bóng đá người Peru
+1986 – Lee Sungmin, ca sĩ, vũ công, và diễn viên người Hàn Quốc
+1992 – Jack Wilshere, cầu thủ bóng đá người Anh
+1992 – Nguyễn Ngọc Kiều Khanh, người đẹp Việt-Đức
+1992 – Mạc Hồng Quân, cầu thủ bóng đá người Việt Nam
+
+
+== Mất ==
+379 – Basil Cả, giám mục người Hy Lạp (s. 329)
+898 – Eudes I, quốc vương của Pháp (s. 860)
+1515 – Louis XII, quốc vương của Pháp (s. 1462)
+1560 – Joachim du Bellay, nhà thơ người Pháp (s. 1522)
+1748 – Johann Bernoulli, nhà toán học người Thụy Sĩ (s. 1667)
+1766 – James Francis Edward Stuart, người yêu cầu vương vị của Anh (s. 1688)
+1782 – Johann Christian Bach, nhà soạn nhạc người Đức (s. 1735)
+1894 – Heinrich Rudolf Hertz, nhà vật lý học người Đức (s. 1857)
+1931 – Martinus Beijerinck, nhà vi trùng học và thực vật học người Hà Lan (s. 1851)
+1992 – Grace Hopper, nhà khoa học máy tính và sĩ quan hải quân Hoa Kỳ (s. 1906)
+1995 – Eugene Wigner, nhà vật lý học và toán học người Hungaria-Mỹ, đoạt giải Nobel (s. 1902)
+2006 – Trần Xuân Bách, chính trị gia người Việt Nam (s. 1924)
+2009 – Helen Suzman, nhà hoạt động chống phân biệt chủng tộc người Nam Phi (s. 1917)
+2014 – Hà Thanh, ca sĩ người Việt Nam-Mỹ (s. 1937)
+
+
+== Ngày lễ và kỷ niệm ==
+
+
+=== Dương lịch ===
+Tết dương lịch
+
+
+==== Quốc khánh ====
+Brunei - 1984
+Sudan - 1956
+Cuba - 1959
+Cộng hòa Séc - 1993
+Haiti - 1804
+Samoa - 1962
+Slovakia - 1993
+Trung Hoa Dân Quốc - 1912
+
+
+=== Âm lịch ===
+Tết Nguyên Đán
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 10 là ngày thứ 274 (275 trong năm nhuận) trong lịch Gregory. Còn 91 ngày trong năm.
+
+
+== Sự kiện ==
+331 TCN – Alexandros Đại đế của Macedon đánh bại Darius III của Achaemenes tại trận Gaugamela, sau được tôn làm "Vua của châu Á".
+1367 – Tướng Từ Đạt của Chu Nguyên Chương chiếm được thành Bình Giang, bắt giữ Ngô vương Trương Sĩ Thành
+1553 – Mary I của Anh đăng quang quân chủ Anh.
+1843 – Báo lá cải News of the World bắt đầu được phát hành tại London.
+1847 – Nhà đầu tư và công nghiệp người Đức Werner von Siemens thành lập Siemens AG & Halske.
+1868 – Chulalongkorn trở thành vị quân chủ thứ năm của Vương triều Chakri, là một trong những quốc vương vĩ đại nhất của Xiêm.
+1890 – Quốc hội Hoa Kỳ thành lập Vườn quốc gia Yosemite ở California.
+1891 – Đại học Stanford mở cửa tại California, Hoa Kỳ.
+1936 – Francisco Franco được chỉ định làm người đứng đầu chính phủ quốc gia Tây Ban Nha.
+1938 – Đức sáp nhập Sudetenland.
+1942 – Thành lập Việt Nam Cách mệnh Đồng minh Hội.
+1949 – Nội chiến Trung Quốc: Nhà lãnh đạo Đảng Cộng sản Trung Quốc Mao Trạch Đông tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa tại Bắc Kinh.
+1955 – Khu tự trị Tân Cương tại Trung Quốc được thành lập.
+1957 – In God we trust xuất hiện lần đầu tiên trên giấy bạc Hoa Kỳ.
+1959 – Cộng hòa Dân chủ Đức đưa thêm thiết kế quốc huy của vào trong quốc kỳ, quốc kỳ hai nước Đức không còn đồng nhất.
+1960 – Nigeria giành độc lập từ Anh Quốc.
+1961 – Đông và Tây Cameroon hợp nhất thành Cameroon.
+1964 – Dịch vụ đường sắt cao tốc Shinkansen từ Tokyo đến Osaka tại Nhật Bản bắt đầu hoạt động.
+1979 – Hoa Kỳ chuyển giao chủ quyền Kênh đào Panama cho Panama.
+1989 – Đan Mạch hợp pháp hóa kết hợp dân sự đồng tính hiện đại đầu tiên trên thế giới
+1992 – Cartoon Network bắt đầu phát sóng trên các hệ thống truyền hình cáp tại Hoa Kỳ.
+1994 – Palau giành độc lập từ Liên Hiệp Quốc (lãnh thổ ủy trị do Hoa Kỳ Hoa Kỳ quản lý).
+2012 – Vụ đắm phà Nam Nha ở ngoài khơi Hồng Kông khiến 38 người thiệt mạng và 102 người khác bị thương.
+
+
+== Sinh ==
+1881 - William E. Boeing, kỹ sư người Mỹ (m. 1956)
+1893 - Diệp Vấn chuyên gia võ thuật người Trung Quốc (m. 1972)
+1913 - Học giả Hoàng Văn Chí (m. 1988)
+1914 - Lê Trọng Tấn, Đại tướng, Tổng tham mưu trưởng Quân đội Nhân dân Việt Nam (1978–1986)
+1908 - Lưỡng quốc tướng quân Nguyễn Sơn (m. 1956)
+1926 - Trần Bảng, Giáo sư, Nghệ sĩ nhân dân (Vĩnh Bảo, Hải Phòng) là đạo diễn, soạn giả và nhà nghiên cứu chèo
+1928 - Chu Dung Cơ, chính khách người Trung Quốc; Thủ tướng thứ năm của Quốc vụ viện nước Cộng hòa Nhân dân Trung Hoa từ năm 1998 đến 2003.
+1936 - Duncan Edwards, cầu thủ bóng đá người Anh (m. 1958)
+1937 - Trầm Tử Thiêng, nhạc sĩ người Việt (m. 2000)
+1966 - George Weah, chính khách và là cầu thủ bóng đá người Liberia
+1971 - Song Il Gook, diễn viên người Hàn Quốc
+1987 - Aiba Hiroki, diễn viên, ca sĩ người Nhật
+
+
+== Mất ==
+1499 - Marsilio Ficino, triết gia người Ý (s. 1433)
+1684 - Pierre Corneille, tác giả người Anh (s. 1606)
+1764 - Robert Simson, nhà toán học người Scotland (s. 1687)
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày Quân lực Hàn Quốc
+1949 – Quốc khánh Cộng hòa Nhân dân Trung Hoa
+1960 – Ngày Độc lập Cộng hòa Síp
+1991 – Ngày quốc tế người cao tuổi
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 2 là ngày thứ 32 trong lịch Gregory. Còn 333 ngày trong năm (334 ngày trong năm nhuận).
+
+
+== Sự kiện ==
+772 – Giáo hoàng Ađrianô I tựu nhiệm.
+1327 – Edward III đăng quang quốc vương Anh ở độ tuổi thiếu niên, song quốc gia trên thực tế nắm dưới quyền cai trị của mẹ Isabella và tình nhân Roger Mortimer của ông.
+1662 – Trưởng quan Formosa của Công ty Đông Ấn Hà Lan là Frederick Coyett ký vào thư đầu hàng tướng phản Thanh phục Minh Trịnh Thành Công, kết thúc cuộc bao vây pháo đài Zeelandia kéo dài trong chín tháng và đặt dấu chấm hết cho Formosa thuộc Hà Lan, mở đầu thời kỳ Minh Trịnh trị Đài Loan, tức 13 tháng 12 năm Tân Sửu.
+1790 – Phiên họp đầu tiên của Tối cao Pháp viện Hoa Kỳ được tiến hành tại thành phố New York.
+1793 – Chiến tranh Cách mạng Pháp: Pháp tuyên chiến với Anh Quốc và Hà Lan.
+1814 – Núi lửa Mayon tại Philippines phun trào, sát hại khoảng 1.200 người, đây là lần phun trào tàn phá nặng nề nhất của núi lửa này.
+1835 – Chế độ nô lệ bị bãi bỏ tại Mauritius.
+1861 – Nội chiến Hoa Kỳ: Texas ly khai khỏi Hợp chúng quốc.
+1864 – Chiến tranh Schleswig lần thứ hai bùng nổ khi các lực lượng của Phổ và Áo vượt qua biên giới tiến vào xứ Schleswig thuộc Đan Mạch.
+1884 – Quyển đầu tiên (A đến Ant) của Từ điển tiếng Anh Oxford được phát hành.
+1887 – Ngày ra đời của Hollywood. Đến năm 1903, Hollywood được hưởng quy chế của một thành phố và năm 1910 được sát nhập vào Los Angeles.
+1908 – Quốc vương Carlos I của Bồ Đào Nha và con là Vương tử Luís Filipe bị sát hại tại thủ đô Lisboa.
+1942 – Đài Tiếng nói Hoa Kỳ phát sóng lần đầu tiên với các chương trình nhằm vào những khu vực do phe Trục kiểm soát.
+1958 – Cộng hòa Ả Rập Thống nhất được hình thành trên cơ sở liên minh giữa Cộng hòa Ai Cập và Cộng hòa Syria.
+1968 – Chiến tranh Việt Nam: Eddie Adams quay phim và chụp ảnh sự việc Tổng Giám đốc Cảnh sát Quốc gia Việt Nam Cộng hòa Nguyễn Ngọc Loan hành hình sĩ quan Việt Cộng Nguyễn Văn Lém. Bức ảnh góp phần xây dựng Phong trào phản chiến trong Chiến tranh Việt Nam.
+1972 – Kuala Lumpur trở thành một thành phố theo chiếu chỉ của Yang di-Pertuan Agong của Malaysia.
+1974 – Kuala Lumpur trở thành một lãnh thổ liên bang của Malaysia.
+1979 – Giáo chủ Ruhollah Khomeini về đến Tehran, Iran sau gần 15 năm lưu vong.
+1982 – Sénégal và Gambia thành lập một liên minh lỏng lẻo mang tên Liên minh Sénégambia.
+1999 – Mã Morse bị loại bỏ trong ngành thông tin hàng hải để thay vào đó là một hệ thống vệ tinh.
+2003 – Phi thuyền không gian của NASA là Columbia nổ tung trong khi trở về bầu khí quyền của trái đất. 7 phi hành gia trên phi thuyền thiệt mạng.
+2005 – Quốc vương Gyanendra của Nepal tiến hành một cuộc đảo chính nhằm đoạt lấy chính quyền dân chủ, trở thành Chủ tịch của Hội đồng bộ trưởng.
+2009 – Jóhanna Sigurðardóttir bắt đầu nhiệm kỳ thủ tướng của Iceland, bà là người đứng đầu chính phủ đầu tiên công khai mình là người đồng tính luyến ái.
+2013 – Tòa nhà cao nhất Liên minh châu Âu là The Shard tại Luân Đôn được mở cửa cho công chúng.
+
+
+== Sinh ==
+1042 - Đỗ Đô, thiền sư nhà Lý, tức 9 tháng 1 năm Nhâm Ngọ (m. ?)
+1394 – Nhất Hưu Tông Thuần, thiền sư người Nhật Bản, tức 1 tháng 1 năm Giáp Tuất (m. 1481)
+1659 – Jakob Roggeveen, nhà thám hiểm người Hà Lan (m. 1729)
+1864 – Sương Nguyệt Anh, nhà thơ, nhà báo người Việt Nam (m. 1921)
+1871 – Gabriel Veyre, đạo diễn và nhiếp ảnh gia người Pháp (m. 1936)
+1894 – John Ford, đạo diễn và nhà sản xuất người Mỹ (m. 1973)
+1901 – Clark Gable, diễn viên người Mỹ (m. 1960)
+1902 – Langston Hughes, tác gia người Mỹ (m. 1967)
+1902 – Nguyễn Phong Sắc, nhà hoạt động chính trị người Việt Nam (m. 1931)
+1905 – Emilio G. Segrè, nhà vật lý học người Ý, đoạt giải Nobel (m. 1989)
+1915 – Stanley Matthews, cầu thủ bóng đá người Anh Quốc (m. 2000)
+1930 – Hussein Muhammad Ershad, chính trị gia người Ấn Độ-Bangladesh, Tổng thống Bangladesh
+1931 – Boris Yeltsin, chính trị gia người Liên Xô và Nga, Tổng thống Nga (m. 2007)
+1940 – Nguyễn Văn Trỗi, quân nhân đánh bóm tự sát người Việt Nam (m. 1964)
+1945 – Phaolô Nguyễn Thái Hợp, giám mục người Việt Nam
+1946 – Thạch Tịnh, chính trị gia người Việt Nam
+1952 – Roger Y. Tsien, nhà hóa sinh học người Mỹ
+1957 – Jackie Shroff, diễn viên người Ấn Độ
+1958 – Lương Gia Huy, diễn viên người Hồng Kông
+1960 – Urasawa Naoki, mangaka người Nhật Bản
+1965 – Sherilyn Fenn, diễn viên người Mỹ
+1965 – Lý Quốc Hào, diễn viên và võ sĩ người Mỹ (m. 1993)
+1965 – Stéphanie, công chúa của Monaco
+1966 – Michelle Akers, cầu thủ bóng đá người Mỹ
+1967 – Meg Cabot, tác gia người Mỹ
+1969 – Gabriel Batistuta, vầu thủ bóng đá người Argentina
+1969 – Brian Krause, diễn viên và nhà biên kịch người Mỹ
+1972 – Leymah Gbowee, nhà hoạt động hòa bình người Liberia, đoạt giải Nobel
+1972 – Christian Ziege, cầu thủ bóng đá người Đức
+1973 – Óscar Pérez Rojas, cầu thủ bóng đá người Mexico
+1973 – Ye Ji-won, diễn viên người Hàn Quốc
+1978 – K'naan, nhà soạn nhạc và ca sĩ người Somalia-Canada
+1984 – Darren Fletcher, cầu thủ bóng đá người Anh Quốc
+1987 – Sebastian Boenisch, cầu thủ bóng đá người Ba Lan
+1988 – Higashide Masahiro, diễn viên, người mẫu người Nhật Bản
+1992 – Ichimichi Mao, diễn viên người Nhật Bản
+1994 – Harry Styles, ca sĩ người Anh Quốc (One Direction)
+
+
+== Mất ==
+772 – Giáo hoàng Stêphanô III (s. 720)
+1072 – Lý Thánh Tông, tức Lý Thánh Tông, quân chủ triều Lý, tức ngày Canh Dần tháng 1 năm Nhâm Tý (s. 1023)
+1328 – Charles IV, quốc vương của Pháp (s. 1294)
+1590 – Catarina thành Ricci, trinh nữ người Ý được phong thánh (s. 1522)
+1691 – Giáo hoàng Alexanđê VIII (s. 1610)
+1851 – Mary Shelley, tác gia người Anh Quốc (s. 1797)
+1903 – George Gabriel Stokes, nhà vật lý học người Anh Quốc (s. 1819)
+1905 – Gustav Hermann von Alvensleben, tướng lĩnh Phổ (s. 1827)
+1908 – Carlos I, quốc vương của Bồ Đào Nha (s. 1863)
+1908 – Luís Filipe, vương tử của Bồ Đào Nha (s. 1887)
+1922 – Yamagata Aritomo, nguyên soái và chính trị gia người Nhật Bản, thủ tướng của Nhật Bản (s. 1838)
+1944 – Piet Mondrian, họa sĩ người Hà Lan (s. 1872)
+1957 – Friedrich Paulus, tướng lĩnh người Đức (s. 1890)
+1958 – Clinton Davisson, nhà vật lý học người Mỹ, đoạt giải Nobel (s. 1888)
+1966 – Buster Keaton, tác gia người Mỹ (s. 1895)
+1968 – Lê Thị Riêng, nhà hoạt động chính trị người Việt Nam (s. 1925)
+1968 – Nguyễn Minh Hoàng, quân nhân người Việt Nam (s. 1940)
+1976 – Werner Heisenberg, nhà vật lý học người Đức, đoạt giải Nobel (s. 1901)
+1976 – George Whipple, thầy thuốc, nhà bệnh lý học người Mỹ, đoạt giải Nobel (s. 1878)
+1986 – Alva Myrdal, nhà xã hội học và chính trị gia người Thụy Điển, đoạt giải Nobel (s. 1902)
+2012 – Wisława Szymborska, nhà thơ người Ba Lan, đoạt giải Nobel (s. 1923)
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 4 là ngày thứ 91 trong mỗi năm dương lịch thường (ngày thứ 92 trong mỗi năm nhuận). Còn 274 ngày nữa trong năm.
+
+
+== Sự kiện ==
+286 – Hoàng đế Diocletianus thăng tướng Maximianus làm đồng hoàng đế với danh hiệu Augustus và trao cho người này quyền kiểm soát các khu vực phía tây của Đế quốc La Mã.
+457 – Quân đội La Mã tôn Majorianus làm hoàng đế.
+528 – Linh Thái hậu tuyên bố một con gái của Bắc Ngụy Hiếu Minh Đế là trai và lập làm hoàng đế, song bị Nguyên Chiêu thay thế vào hôm sau, tức là ngày Giáp Dần (26) tháng 2 năm Mậu Thân.
+1028 – Sau khi dẹp xong loạn Tam vương, Thái tử Lý Phật Mã lên ngôi trước linh cữu của Lý Thái Tổ, trở thành quân chủ thứ hai của triều Lý, tức Lý Thái Tông, tức ngày Kỉ Hợi (4) tháng 3 năm Mậu Thìn.
+1865 – Nội chiến Hoa Kỳ: Trận Five Forks.
+1867 – Các khu định cư Eo biển gồm Singapore, Penang, Malacca trở thành một thuộc địa vương thất của Anh.
+1919 – Kiến trúc sư Walter Gropius thành lập trường phái Staatliches Bauhaus tại Weimar.
+1924 – Adolf Hitler bị tuyên án 5 năm tù do tham gia vào "Đảo chính nhà hàng bia". Tuy nhiên, ông chỉ phải ngồi tù trong chín tháng, trong thời gian này ông viết tác phẩm Mein Kampf.
+1939 – Nội chiến Tây Ban Nha: Tổng thống lĩnh Francisco Franco tuyên bố Nội chiến kết thúc khi những lực lượng cuối cùng của Đệ nhị Cộng hòa Tây Ban Nha đầu hàng.
+1945 – Quân đội Hoa Kỳ đổ bộ lực lượng lên đảo Okinawa, mở màn cho trận đánh cuối cùng của Hải quân Đế quốc Nhật Bản trong Chiến tranh thế giới thứ hai.
+1946 – Các khu định cư Eo biển giải thể, Penang và Malacca cùng với các quốc gia tại Malaya hình thành Liên hiệp Malaya.
+1947 – Do anh là George chết trẻ, Pavlos trở thành quốc vương của Hy Lạp.
+1948 – Chiến tranh Lạnh: Cuộc phong tỏa Berlin — Lực lượng quân sự dưới quyền Đông Đức, tiến hành phong tỏa trên bộ với Tây Berlin.
+1948 – Quần đảo Faroe giành được quyền tự trị từ Đan Mạch.
+1954 – Tổng thống Hoa Kỳ Dwight D. Eisenhower cho phép hình thành Học viện Không quân Hoa Kỳ tại Colorado.
+1967 – Bộ Giao thông Hoa Kỳ bắt đầu hoạt động.
+1975 – Trong khi lực lượng Khmer Đỏ bao vây Phnom Penh, Lon Nol tuyên bố từ chức Tổng thống nước Cộng hòa Khmer và nhanh chóng đào tẩu ra ngoại quốc.
+1976 – Steve Jobs, Steve Wozniak, và Ronald Wayne thành lập Apple Inc.
+1986 – Nghĩa trang Père-Lachaise trở thành vườn bảo tồn của Paris, Pháp
+2001 – Hà Lan trở thành quốc gia đầu tiên trên thế giới chính thức hợp pháp hoá hôn nhân đồng giới.
+2001 – Một trinh sát cơ EP-3E của Hải quân Hoa Kỳ va chạm với một chiến đấu cơ Shenyang J-8 của Trung Quốc. Máy bay của Hoa Kỳ hạ cánh khẩn cấp xuống đảo Hải Nam và bị bắt giữ.
+2009 – Croatia và Albania gia nhập NATO.
+
+
+== Sinh ==
+1578 – William Harvey, thầy thuốc người Anh (m. 1657)
+1647 – John Wilmot, thi nhân người Anh (m. 1680)
+1809 – Nikolai Gogol, nhà văn, nhà biên kịch người Đế quốc Nga, 20 tháng 3 theo lịch Julius (m. 1852)
+1815 – Otto von Bismarck, chính trị gia người Đức, Thủ tướng Đức (m. 1898)
+1815 – Louis von Weltzien, tướng lĩnh người Đức (m. 1870)
+1824 – Alfred Bonaventura von Rauch, tướng lĩnh người Đức (m. 1900)
+1825 – Auguste Ferdinande, công chúa của Toscana, vương phi của Bayern (m. 1864)
+1861 – Katō Tomosaburō, nguyên soái và thủ tướng của Nhật Bản, tức 22 tháng 2 năm Tân Dậu (m. 1923)
+1865 – Richard Adolf Zsigmondy, nhà hóa học người Áo, đoạt giải Nobel (m. 1929)
+1873 – Sergei Rachmaninoff, nghệ sĩ piano, nhà soạn nhạc người Nga, 20 tháng 3 theo lịch Julius (m. 1943)
+1898 – William James Sidis, nhà toán học người Mỹ (m. 1944)
+1906 – Alexander Yakovlev, kỹ sư người Liên Xô, sáng lập Yakovlev, 19 tháng 3 theo lịch Julius (m. 1989)
+1908 – Abraham Maslow, nhà tâm lý học người Mỹ (m. 1970)
+1911 – Fauja Singh, đấu thủ chạy người Ấn Độ
+1919 – Joseph E. Murray, bác sĩ người Mỹ, đoạt giải Nobel (m. 2012)
+1920 – Mifune Toshiro, diễn viên người Nhật Bản (m. 1997)
+1927 – Ferenc Puskás, cầu thủ bóng đá người Hungary (m. 2006)
+1929 – Milan Kundera, Tác gia người Séc-Pháp
+1932 – Debbie Reynolds, diễn viên, ca sĩ, vũ công người Mỹ
+1933 – Claude Cohen-Tannoudji, nhà vật lý học người Pháp, đoạt giải Nobel
+1938 – Phêrô Nguyễn Văn Nhơn, giám mục Công giáo người Việt Nam, Hồng y - tổng giám mục Tổng giáo phận Hà Nội
+1940 – Wangari Muta Maathai, nhà môi trường học người Kenya, đoạt giải Nobel (m. 2011)
+1943 – Mario Botta, kiến trúc sư người Thụy Sĩ
+1946 – Arrigo Sacchi, huấn luyện viên bóng đá người Ý
+1953 – Alberto Zaccheroni, huấn luyện viên bóng đá người Ý
+1960 – Christopher Stevens, luật gia và nhà ngoại giao người Mỹ (m. 2012)
+1961 – Susan Boyle, ca sĩ người Anh Quốc
+1969 – Thích Nhật Từ, hòa thượng người Việt Nam
+1976 – Clarence Seedorf, cầu thủ bóng đá người Hà Lan-Brasil
+1980 – Randy Orton, đô vật và diễn viên người Mỹ
+1981 – Park Ye-jin, diễn viên người Hàn Quốc
+1989 – David N'Gog, cầu thủ bóng đá người Pháp
+1989 – Sugimoto Yumi, diễn viên, người mẫu người Nhật Bản
+
+
+== Mất ==
+889 – Tần Tông Quyền, quân phiệt thời Đường, tức ngày Kỉ Sửu (27) tháng 2 năm Kỉ Dậu
+1085 – Tống Thần Tông Triệu Húc, tức ngày Mậu Tuất (5) tháng 3 năm Ất Sửu (s. 1048)
+1909 – Otto von Claer, tướng lĩnh người Đức (s. 1827)
+1917 – Scott Joplin, nghệ sĩ piano và nhà soạn nhạc người Mỹ (s. 1868)
+1922 – Karl I, hoàng đế của đế quốc Áo-Hung (s. 1887)
+1922 – Hermann Rorschach, nhà tâm lý học người Thụy Sĩ (s. 1884)
+1967 – Đặng Văn Ngữ, bác sĩ người Việt Nam (s. 1910)
+1968 – Lev Davidovich Landau, nhà vật lý học người Liên Xô, đoạt giải Nobel (s. 1908)
+1976 – Max Ernst, họa sĩ và nhà điêu khắc người Đức (s. 1891)
+1988 – Đào Duy Anh, nhà sử học, địa lý, từ điển học, ngôn ngữ học người Việt Nam (s. 1904)
+1994 – Robert Doisneau, nhiếp ảnh gia người Pháp (s. 1912)
+2001 – Trịnh Công Sơn, nhạc sĩ người Việt Nam (s. 1939)
+2002 – Simo Häyhä, xạ thủ người Phần Lan (s. 1905)
+2003 – Trương Quốc Vinh, ca sĩ, diễn viên người Hồng Kông (s. 1956)
+2006 – In Tam, chính trị gia người Campuchia, Thủ tướng Campuchia (s. 1916)
+2016 – Pratyusha Banerjee, diễn viên truyền hình Ấn Độ (s. 1991)
+
+
+== Ngày lễ và kỷ niệm ==
+Ngày Cá tháng tư
+Ngày Cộng hoà Hồi giáo (Iran, từ 1979)
+Ngày khai trường ở Nhật Bản, cũng chính thức là Ngày Làm việc Đầu tiên, ngày đó các công ty và công sở chào đón nhân viên mới ra trường.
+Bắt đầu năm tài chính ở Ấn Độ
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+BBC: On This Day (tiếng Anh)
+
+Ngày 1 tháng 5 là ngày thứ 121 (122 trong năm nhuận) trong lịch Gregory. Còn 244 ngày trong năm.
+
+
+== Sự kiện ==
+280 - Hoàng đế Tôn Hạo của Ngô tự trói mình, ra khỏi kinh thành Kiến Khang và đến cửa doanh môn quân Tấn để đầu hàng, thời kỳ Tam Quốc kết thúc, tức ngày Nhâm Dần (15) tháng 3 năm Canh Tý.
+305 – Hai đồng hoàng đế Diocletianus và Maximianus trở thành những hoàng đế La Mã đầu tiên tự nguyện thoái vị.
+1786 – Vở Opera Le nozze di Figaro của nhà soạn nhạc Wolfgang Mozart được trình diễn lần đầu tiên tại Wien.
+1852 – Đồng Peso Philippines được đưa vào lưu thông.
+1865 – Brazil, Uruguay và Argentina ký bản hiệp ước tạo liên minh chống lại Paraguay trong Chiến tranh Tam Đồng minh, cuộc đại chiến đẫm máu gây nhiều tử thương nhất trong lịch sử Nam Mỹ.
+1930 – Phong trào Xô Viết Nghệ Tĩnh khởi đầu với cuộc biểu tình của công nhân Bến Thủy và nông dân ven thành phố Vinh.
+1931 – Tòa nhà Empire State được khánh thành tại thành phố New York, Hoa Kỳ.
+1930 – Sao Diêm Vương chính thức được đặt tên.
+1940 – Thế vận hội Mùa hè 1940 bị huỷ bỏ do chiến tranh.
+1941 – Bộ phim Công dân Kane của đạo diễn Orson Welles công chiếu lần đầu.
+1945 – Chiến tranh thế giới thứ hai: Chiến dịch Borneo bắt đầu
+1950 – Guam được tổ chức thành một thịnh vượng chung của Hoa Kỳ.
+1953 – Đài truyền hình Tiệp Khắc được thành lập nhân ngày Quốc tế lao động.
+1960 – Chính phủ Ấn Độ thành lập hai bang Gujarat và Maharashtra.
+1961 – Thủ tướng Cuba Fidel Castro tuyên bố rằng Cuba là một nhà nước xã hội chủ nghĩa.
+2003 – Cuộc tấn công Iraq 2003: Tổng thống Hoa Kỳ George W. Bush tuyên bố kết thúc các chiến dịch chiến đấu chính tại Iraq.
+2004 – Tại Dublin, nơi ở của Thủ tướng Ireland, 10 quốc gia: Síp, Cộng hòa Séc, Estonia, Hungary, Latvia, Litva, Malta, Ba Lan, Slovakia và Slovenia gia nhập Liên minh châu Âu.
+2009 – Hôn nhân đồng giới được hợp pháp hóa tại Thụy Điển.
+2011 – Tổng thống Barack Obama tuyên bố rằng Osama bin Laden bị lực lượng của Hoa Kỳ tiêu diệt tại Abbottabad, Pakistan (tức 2 tháng 5 theo giờ Pakistan).
+
+
+== Sinh ==
+1218 – Rudolf I, Quốc vương La Mã (m. 1291)
+1326 – Ý Lân Chất Ban, hoàng đế của triều Nguyên, đại khả hãn của đế quốc Mông Cổ, tức ngày Quý Dậu (29) tháng 3 năm Bính Dần (m.1332)
+1592 – Johann Adam Schall von Bell, nhà truyền giáo, nhà thiên văn học người Đức (m. 1666)
+1769 – Arthur Wellesley, nguyên soái và chính trị gia người Irelnd-Anh, Thủ tướng Anh Quốc (m. 1852)
+1818 – Hermann von Tresckow, tướng lĩnh Phổ (m. 1900)
+1904 – Trần Phú, nhà hoạt động chính trị người Việt Nam (m. 1931)
+1912 – Đinh Ngọc Liên, chỉ huy dàn nhạc người Việt Nam (m. 1991)
+1924 – Viktor Astafyev, tác gia người Nga (m. 2001)
+1825 – Johann Jakob Balmer, nhà toán học và vật lý học người Thụy Sĩ (m. 1898)
+1916 – Nguyễn Hộ, quân nhân, nhà hoạt động người Việt Nam (m. 2009)
+1926 – Peter Lax, nhà toán học người Hungaria-Mỹ
+1926 – Lê Trọng Nguyễn, nhạc sĩ người Việt Nam (m. 2004)
+1928 – Viễn Phương, nhạc sĩ người Việt Nam (m. 2005)
+1938 – Thanh Sơn, nhạc sĩ người Việt Nam (m. 2012)
+1946 – Ngô Vũ Sâm, đạo diễn, nhà sản xuất, nhà biên kịch người Hồng Kông
+1967 – Tim McGraw, ca sĩ và diễn viên người Mỹ
+1968 – Oliver Bierhoff, cầu thủ bóng đá và nhà quản lý người Đức
+1969 – Wes Anderson, đạo diễn, nhà sản xuất, nhà biên kịch người Mỹ
+1975 – Marc-Vivien Foé, cầu thủ bóng đá người Cameroon (m. 2003)
+1981 – Aliaksandr Hleb, cầu thủ bóng đá người Belarus
+1982 – Tommy Robredo Garcés, vận động viên quần vợt người Tây Ban Nha
+1983 – Park Hae Jin, người mẫu, diễn viên người Hàn Quốc
+1986 – Trương Thanh Hằng, vận động viên điền kinh người Việt Nam
+1987 – Shahar Pe'er, vận động viên quần vợt người Israel
+1988 – Nicholas Braun, diễn viên người Mỹ
+
+
+== Mất ==
+408 – Arcadius, hoàng đế của Đế quốc Đông La Mã (s. 337)
+1308 – Albert I, quốc vương của Đức (s. 1255)
+1555 – Giáo hoàng Marcellô II (s. 1501)
+1572 – Giáo hoàng Piô V (s. 1504)
+1859 – John Walker, nhà hóa học người Anh Quốc (s. 1781)
+1873 – David Livingstone, nhà truyền giáo người Anh Quốc (s. 1813)
+1904 – Antonín Dvořák, nhà soạn nhạc người Séc (s. 1841)
+1920 – Margaret, thái tử phi của Thụy Điển (s. 1882)
+1927 – Oscar Swahn, xạ thủ người Thụy Điển (s. 1847)
+1939 – Phan Thanh, chính trị gia, nhà giáo, nhà báo người Việt Nam (s. 1908)
+1945 – Paul Joseph Göbbels, thủ tướng của Đức (s. 1897)
+1945 – Magda Goebbels, vợ của Paul Joseph Göbbels (s. 1901)
+1964 – Mikhail Velikanov, nhà thủy văn học người Nga và Liên Xô (s. 1879)
+1970 – Lý Ngân, thái tử của Đại Hàn đế quốc (s. 1897)
+1975 – Nguyễn Khoa Nam, tướng lĩnh người Việt Nam (s. 1927)
+1978 – Aram Khachaturian, nhà soạn nhạc người Liên Xô (s. 1903)
+1979 – Vil Lipatov, nhà văn, nhà biên kịch người Liên Xô (s. 1927)
+1994 – Ayrton Senna, vận động viên đua xe ô tô người Brasil (s. 1960)
+2009 – Nguyễn Thị Oanh, nhà hoạt động xã hội người Việt Nam (s. 1931)
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày Quốc tế Lao động (nhiều nước)
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 6 là ngày thứ 152 (153 trong năm nhuận) trong lịch Gregory. Còn 213 ngày trong năm.
+
+
+== Sự kiện ==
+193 – Hoàng đế La Mã Didius Julianus bị sát hại trong cung điện.
+352 - Sau khi chiến bại và bị quân Tiền Yên bắt giữ, Nhiễm Mẫn bị hành quyết, nước Ngụy diệt vong.
+907 – Chu Toàn Trung lên ngôi hoàng đế Hậu Lương, mở ra thời kỳ Ngũ Đại Thập Quốc trong lịch sử Trung Quốc.
+1802 – Nguyễn Ánh lên ngôi hoàng đế nhà Nguyễn tại Phú Xuân với niên hiệu Gia Long, đánh dấu thời kỳ Việt Nam thống nhất sau nhiều thế kỷ nội chiến.
+1939 – Nguyên mẫu loại máy bay tiêm kích Focke-Wulf Fw 190 của Không quân Đức có chuyến bay đầu tiên.
+1946 – Cao ủy Đông Dương d'Argenlieu ra thông cáo thành lập Cộng hòa tự trị Nam Kỳ tại Sài Gòn.
+1967 – Phát hành album Sgt. Pepper's Lonely Hearts Club Band của ban nhạc Anh The Beatles.
+2003 – Công trình thủy lợi đập Tam Hiệp trên Trường Giang tại Trung Quốc bắt đầu tích nước.
+2009 – Chuyến bay 447 của Air France rơi xuống Đại Tây Dương ngoài khơi Brasil, toàn bộ hành khách và phi hành đoàn thiệt mạng.
+
+
+== Sinh ==
+1923 - Eugène Vaulot, quân nhân người Pháp của Đức Quốc xã (m. 1945)
+1907 - Phạm Văn Mùi, nhiếp ảnh gia (m. 1992)
+1982 - Justine Henin, tay vợt nữ người Bỉ
+1926 - Marilyn Monroe, huyền thoại điện ảnh Mỹ
+1971 - Mario Cimarro, diễn viên nổi tiếng người Cuba
+1986 - Dayana Mendoza, hoa hậu Hoàn vũ 2008
+1988 - Javier Hernández Balcázar, Chicharito, Cầu thủ bóng đá người Mexico
+
+
+== Mất ==
+1968 - Tác giả mù Helen Keller mất tại nhà riêng (s. 1880)
+1983 - Nhà tiểu thuyết Anna Seghers (s. 1900)
+1983 - Hoàng tử Charles của Bỉ (s. 1903)
+1985 - Richard Greene, diễn viên Anh (s. 1918)
+
+
+== Ngày lễ và ngày kỷ niệm ==
+Ngày Quốc tế Thiếu nhi
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 7 là ngày thứ 182 (183 trong năm nhuận) trong lịch Gregory. Còn 183 ngày trong năm.
+
+
+== Sự kiện ==
+69 – Tiberius Julius Alexander lệnh cho các đội Lê dương La Mã của mình tại Alexandria tuyên thệ trung thành với Vespasianus trong vai trò hoàng đế.
+1097 – Trận Dorylaeum: Quân đội Thập tự Chinh dưới sự chỉ huy của Tân vương Bohemond của Taranto đánh bại quân Seljuk của Kilij Arslan I.
+1251 – Mông Kha đăng cơ làm đại hãn trên thảo nguyên Mông Cổ.
+1569 – Tại Lublin, Vương quốc Ba Lan và Đại công quốc Litva xác nhận việc hợp nhất thực tế giữa hai quốc gia, tạo nên Thịnh vượng chung Ba Lan và Litva.
+1688 – Cát Nhĩ Đan cử binh tiến về phía đông xâm phạm Khách Nhĩ Khách.
+1703 – Triều đình Thanh bắt giam Sách Ngạch Đồ.
+1863 – Hà Lan bãi bỏ chế độ nô lệ tại Suriname.
+1867 – Đạo luật Bắc Mỹ thuộc Anh có hiệu lực, thành lập Canada liên bang hóa từ ba thuộc địa của Đế quốc Anh tại Bắc Mỹ.
+1870 – Bộ Tư pháp Hoa Kỳ chính thức hiện diện.
+1873 – Đảo Hoàng tử Edward gia nhập Canada.
+1863 – Nội chiến Hoa Kỳ: Bắt đầu Trận Gettysburg, trận chiến đẫm máu nhất của chiến tranh kéo dài trong ba ngày.
+1900 – Quân Thanh và Nghĩa Hòa Đoàn chiến đấu ác liệt với Liên quân tám nước tại Thiên Tân.
+1908 – SOS được chấp thuận là tín hiệu nguy hiểm quốc tế.
+1917 – Trương Huân tiến hành phục tịch cho Phổ Nghi.
+1919 – Lý Đại Chiêu, Vương Quang Kỳ thành lập Thiếu niên Trung Quốc học hội tại Bắc Kinh.
+1916 – Chiến tranh thế giới thứ nhất: Vào ngày đầu tiên của Trận Somme, hơn 57.000 lính Anh bị thương vong trong ngày đẫm máu nhất của lịch sử nước này.
+1921 – Đảng Cộng sản Trung Quốc được thành lập.
+1931 – United Airlines bắt đầu phục vụ, với tên gọi là Boeing Air Transport.
+1931 – Quốc Dân Cách mạng quân phát động tiễu Cộng lần thứ ba.
+1942 – Chiến tranh thế giới thứ hai: Trận El Alamein thứ nhất tại Ai Cập bắt đầu giữa lực lượng Thịnh vượng chung Anh và Đức-Ý.
+1949 – Hai thân vương quốc Cochin và Travancore hợp thành bang Thiru-Kochi (nay là Kerala) của Ấn Độ.
+1954 – Lực lượng Phòng vệ Nhật Bản chính thức tổ thành.
+1957 – Năm Vật lý Địa cầu Quốc tế bắt đầu.
+1960 – Cộng hòa Somalia giành độc lập từ Anh và Ý.
+1960 – Ghana trở thành một nước cộng hòa, tổng thống đầu tiên là Kwame Nkrumah.
+1961 – Ngân hàng Trung ương Trung Hoa Dân Quốc được tái lập tại Đài Loan.
+1962 – Rwanda giành độc lập từ Bỉ.
+1962 – Burundi giành độc lập từ Bỉ.
+1963 – Mã ZIP được sử dụng trong dịch vụ bưu chính Hoa Kỳ.
+1967 – Cộng đồng châu Âu chính thức được thành lập khi hợp nhất các Cộng đồng Than-Thép, Năng lượng Nguyên tử, và Kinh tế châu Âu.
+1968 – Chiến tranh Việt Nam: Tổng thống Việt Nam Cộng hòa Nguyễn Văn Thiệu ra sắc lệnh phê chuẩn tiến hành chiến dịch tình báo mang tên Phụng Hoàng.
+1968 – Hiệp ước không phổ biến vũ khí hạt nhân được 62 quốc gia ký kết tại Washington, D.C., London và Moskva.
+1972 – Diễu hành Niềm tự hào đồng tính tại Anh diễn ra lần đầu tiên.
+1976 – Bồ Đào Nha trao quyền tự trị cho Madeira.
+1978 – Lãnh thổ Bắc Úc được cấp chế độ tự quản.
+1979 – Sony phát hành máy nghe nhạc cầm tay Walkman, cho phép chọn nhạc để nghe trên đường.
+1980 – "O Canada" chính thức trở thành quốc ca của Canada.
+1980 – Trung Quốc thi hành chế độ "mã bưu chính"
+1990 – Tái thống nhất nước Đức: Cộng hòa Dân chủ Đức chấp thuận Mác Đức là tiền tệ của mình.
+1991 – Khối Warszawa chính thức giải thể trong một hội nghị diễn ra tại Praha, Tiệp Khắc.
+1997 – Anh Quốc chuyển giao chủ quyền Hồng Kông cho Trung Quốc, kết thúc 150 năm thống trị của Anh tại lãnh thổ này.
+2002 – Tòa án Hình sự Quốc tế được thành lập nhằm khởi tố các cá nhân về các tội diệt chủng, chống nhân loại, tội ác chiến tranh, tội xâm lược.
+2013 – Croatia trở thành thành viên thứ 28 của Liên minh châu Âu.
+2013 – Kính Viễn vọng Không gian Hubble phát hiện vệ tinh S/2004 N 1 của Sao Hải Vương.
+
+
+== Sinh ==
+1311 – Lưu Bá Ôn, nhà quân sự và chính trị người Trung Quốc, tức 15 tháng 6 năm Tân Hợi (m. 1375)
+1646 – Gottfried Leibniz, nhà toán học và triết gia người Đức (m. 1716)
+1750 – Hòa Thân, chính trị gia, thi nhân người Trung Quốc, tức 28 tháng 5 năm Canh Ngọ (m. 1799)
+1771 – Ferdinando Paer, nhà soạn nhạc người Ý (m. 1839)
+1788 – Jean-Victor Poncelet, nhà toán học và kỹ sư người Pháp (m. 1867)
+1804 – George Sand, tác gia và nhf biên kịch người Pháp (m. 1876)
+1818 – Ignaz Semmelweis, bác sĩ người Áo-Hung (m. 1865)
+1822 – Nguyễn Đình Chiểu, nhà thơ người Việt Nam (m. 1888)
+1879 – Léon Jouhaux, lãnh đạo công đoàn người Pháp (m. 1954)
+1899 – Thomas A. Dorsey, nghệ sĩ piano và nhà soạn nhạc người Mỹ (m. 1993)
+1902 – William Wyler, đạo diễn, nhà sản xuất phim người Pháp-Mỹ (m. 1981)
+1906 – Estée Lauder, doanh nhân người Mỹ (m. 2004)
+1915 – Nguyễn Văn Linh, chính trị gia người Việt Nam (m. 1998)
+1916 – Olivia de Havilland, diễn viên người Mỹ
+1926 – Robert Fogel, nhà kinh tế học người Mỹ (m. 2013)
+1931 – Leslie Caron, diễn viên và vũ công người Pháp
+1941 – Alfred G. Gilman, nhà dược lý học và hóa sinh học người Mỹ
+1941 – Myron Scholes, nhà kinh tế học người Canada-Mỹ
+1942 – Izzat Ibrahim al-Douri, nguyên soái và chính trị gia người Iraq (m. 2015)
+1955 – Lý Khắc Cường, nhà kinh tế học và chính trị người Trung Quốc
+1961 – Carl Lewis, vận động viên người Mỹ
+1961 – Diana, Vương phi xứ Wales (m. 1997)
+1965 – Harald Zwart, đạo diễn và nhà sản xuất người Thụy Điển
+1967 – Pamela Anderson, người mẫu, diễn viên người Canada-Mỹ
+1975 – Sufjan Stevens, ca sĩ, nghệ sĩ guitar người Mỹ (Danielson and Marzuki)
+1976 – Patrick Kluivert, cầu thủ và huấn luyện viên bóng đá người Hà Lan
+1976 – Ruud van Nistelrooy, cầu thủ bóng đá người Hà Lan
+1977 – Liv Tyler, diễn viên và người mẫu Mỹ
+1983 – Leeteuk, ca sĩ người Hàn Quốc (Super Junior)
+1983 – Marit Larsen, ca sĩ và người chơi keyboard (M2M)
+1985 – Léa Seydoux, diễn viên người Pháp
+1987 – An Jae-hyeon, diễn viên và người mẫu Hàn Quốc
+1995 – Hoài Lâm, ca sĩ, diễn viên Việt Nam
+1999 – Lâm Diệu Khả, ca sĩ người Trung Quốc
+
+
+== Mất ==
+1277 – Baybars I, sultan của Ai Cập (s. 1223)
+1784 – Wilhelm Friedemann Bach, nhà soạn nhạc người Đức (s. 1710)
+1839 – Mahmud II, sultan của đế quốc Ottoman (s. 1785)
+1868 - Lâm Quang Ky, thủ lĩnh khởi nghĩa người Việt Nam (s. 1839)
+1896 – Harriet Beecher Stowe, tác gia và nhà hoạt động người Mỹ (s. 1811)
+1912 – Harriet Quimby, American aviatrix and screenwriter (s. 1875)
+1925 – Erik Satie, nghệ sĩ piano và nhà soạn nhạc người Pháp (s. 1866)
+1950 – Émile Jacques-Dalcroze, nhà soạn nhạc và nhà giáo dục người Thụy Sĩ (s. 1865)
+1967 – Gerhard Ritter, sử gia người Đức (s. 1888)
+1971 – William Lawrence Bragg, nhà vật lý học người Úc-Anh (s. 1890)
+1974 – Juan Perón, tướng quân và chính trị người Argentina (s. 1895)
+1976 – Trương Văn Thiên, chính trị gia người Trung Quốc (s. 1900)
+1983 – Buckminster Fuller, kiến trúc sư người Mỹ (s. 1895)
+1991 – Michael Landon, diễn viên, đạo diễn người Mỹ (s. 1936)
+2001 – Nikolay Gennadiyevich Basov, nhà vật lý học và nhà giáo dục người Nga (s. 1922)
+2004 – Marlon Brando, diễn viên người Mỹ (s. 1924)
+2005 – Luther Vandross, ca sĩ người Mỹ (Change (band)) (s. 1951)
+2006 – Hashimoto Ryūtarō, chính trị gia người Nhật Bản (s. 1937)
+
+
+== Những ngày lễ và kỷ niệm ==
+Quốc khánh Canada
+
+
+== Tham khảo ==
+
+Ngày 1 tháng 8 là ngày thứ 213 (214 trong năm nhuận) trong lịch Gregory. Còn 152 ngày trong năm.
+
+
+== Sự kiện ==
+30 TCN – Octavian (sau này gọi là Augustus) tiến vào Alexandria, Ai Cập, giành lấy quyền cai trị vùng đất này cho La Mã.
+527 – Justinian I trở thành hoàng đế Đế quốc Byzantine.
+902 – Taormina, pháo đài vững chắc cuối cùng của Byzantine tại Sicilia, bị chiếm bởi quân Aghlabid.
+1203 – Isaac II Angelus, trở lại làm hoàng đế của Byzantine, tuyên bố cùng con trai Alexius IV Angelus nắm quyền sau Cuộc Thập tự chinh lần thứ tư.
+1291 – Quốc gia Thụy Sĩ ra đời
+1461 – Edward IV trở thành vua nước Anh.
+1492 – Ferdinand II của Aragon và Isabella I của Castile trục xuất người Do Thái ra khỏi Tây Ban Nha.
+1498 – Christopher Columbus trở thành người châu Âu đầu tiên đến Venezuela.
+1619 – Những người nô lệ da đen đầu tiên đến Châu Mỹ tại Jamestown, Virginia.
+1664 – Quân đội Đế quốc Ottoman bị đánh bại trong Trận Saint Gotthard bởi quân Áo của Raimondo Montecuccoli, dẫn đến Hòa ước Vasvár.
+1774 – Nguyên tố oxygen được tìm ra lần thứ ba (và cũng là lần cuối cùng).
+1798 – Chiến tranh Cách mạng Pháp: Trận Nile – Hạm đội Hải quân Hoàng gia Anh do Horatio Nelson chỉ huy bất ngờ đánh bại hạm đội Pháp của François-Paul Brueys D'Aigalliers.
+1800 – Đạo luật Hợp nhất 1800 được thông qua với việc thống nhất Vương quốc Anh và Vương quốc Ireland thành Vương quốc Liên hiệp Anh và Ireland.
+1831 – Cầu London mới được khánh thành.
+1832 – Chiến tranh Black Hawk chấm dứt.
+1876 – Colorado trở thành bang thứ 38 của Hoa Kỳ.
+1894 – Chiến tranh Thanh-Nhật chính thức bùng nổ giữa Nhà Thanh và Đế quốc Nhật Bản vì những mâu thuẫn tại Triều Tiên.
+1901 - Báo Nông cổ mín đàm ra số đầu tiên ở Nam Kỳ
+1902 – Hoa Kỳ mua quyền làm chủ kênh đào Panama từ Pháp.
+1914 – Chiến tranh thế giới thứ nhất: Đế quốc Đức tuyên chiến với đế quốc Nga.
+1927 – Nổ ra Khởi nghĩa Nam Xương, được xem là cuộc chạm trán đầu tiên của Nội chiến Trung Quốc giữa Quốc dân Đảng và Đảng Cộng sản Trung Quốc. Đây cũng là cuộc đấu tranh vũ trang đầu tiên của Đảng Cộng sản Trung Quốc lãnh đạo nên ngày này cũng được coi là ngày thành lập Quân giải phóng nhân dân Trung Quốc.
+1930 - Ngày truyền thống ngành Tuyên giáo
+1936 – Bắt đầu Thế vận hội Berlin 1936 kéo dài đến ngày 16 tháng 8.
+1941 – Chiếc xe Jeep đầu tiên được sản xuất.
+1944 – Anne Frank ghi những dòng nhật ký cuối cùng của mình.
+1944 – Bắt đầu Khởi nghĩa Warsaw tại Warsaw, Ba Lan chống lại Đức Quốc xã.
+1960 – Dahomey (sau đổi tên là Bénin) tuyên bố độc lập từ tay Pháp.
+1960 – Islamabad trở thành thủ đô Pakistan.
+1964 – Congo thuộc Bỉ đổi tên thành Cộng hòa Dân chủ Congo.
+1966 – Charles Whitman bắn chết 15 người tại đại học Texas ở Austin trước khi bị cảnh sát giết chết.
+1967 – Israel sáp nhập Đông Jerusalem.
+1975 – Định ước Helsinki bàn về vấn đề an ninh và hợp tác châu Âu
+1980 – Tai nạn đường sắt giết chết 18 người và làm 12 người bị thương tại Ireland.
+1981 – Hệ thống truyền hình cáp âm nhạc MTV bắt đầu phát sóng, ca khúc đầu tiên là "Video Killed the Radio Star" của The Buggles.
+1996 – Michael Johnson phá kỷ lục thế giới cự ly chạy 200m với thành tích 19 giây 32 tại Thế vận hội Mùa hè 1996 ở Atlanta, Georgia.
+2001 – Bulgaria, Đảo Síp, Latvia, Malta, Slovenia vàSlovakia gia nhập Cơ quan môi trường châu Âu.
+2004 – Cháy lớn tại một siêu thị ở Asunción, Paraguay làm chết 396 người và 500 người khác bị thương
+2007 – Cầu sông Mississippi I-35W bắc qua sông Mississippi tại Minneapolis, Minnesota, đổ sập vào lúc 6:05 tối.
+2008 – Toàn bộ tỉnh Hà Tây, 4 xã thuộc huyện Lương Sơn (Hòa Bình), và huyện Mê Linh (tỉnh Vĩnh Phúc) được sát nhập vào thủ đô Hà Nội
+
+
+== Sinh ==
+1989: Tiffany (ca sĩ Hàn Quốc) của ban nhạc Girls' Generation
+
+
+== Mất ==
+1995 – Dương Thiệu Tước, nhạc sĩ tiền chiến Việt Nam (s. 1915).
+2009 – Corazon Aquino, tổng thống Philippines (s. 1933).
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày thành lập Quân Giải phóng Nhân dân Trung Quốc
+
+
+== Tham khảo ==
+
+Ngày 10 tháng 12 là ngày thứ 344 (345 trong năm nhuận) trong lịch Gregory. Còn 21 ngày trong năm.
+
+
+== Sự kiện ==
+1427 – Hội thề Đông Quan được tổ chức giữa quân Lam Sơn và quân Minh, kết thúc cuộc khởi nghĩa Lam Sơn, nước Đại Việt được tái lập.
+1799 – Pháp lựa chọn mét làm đơn vị đo chiều dài chính thức.
+1817 – Mississippi trở thành tiểu bang thứ 20 của Hoa Kỳ.
+1868 – Cột đèn giao thông đầu tiên được dựng lên ngoài Tòa nhà Quốc hội ở Luân Đôn, phỏng theo đèn tín hiệu đường sắt với các cánh semaphore ban ngày và các đèn dầu màu xanh màu đỏ ban đêm.
+1884 – Tiểu thuyết Những cuộc phiêu lưu của Huckleberry Finn của tác gia người Mỹ Mark Twain được phát hành lần đầu tiên.
+1898 – Chiến tranh Tây Ban Nha–Mỹ chính thức kết thúc với việc ký kết Hiệp ước Paris, theo đó Tây Ban Nha giao nộp quyền kiểm soát Cuba, nhượng Guam, Philippines, và Puerto Rico cho Hoa Kỳ.
+1898 – Nghĩa quân Nguyễn Trung Trực tập kích đốt cháy chiến thuyền Pháp L’Esperance tại vàm Nhựt Tảo, Việt Nam.
+1901 – Các Giải Nobel được trao lần đầu tiên đúng 5 năm sau cái chết của nhà sáng lập giải thưởng này, nhà hóa học Thụy Điển Alfred Nobel.
+1902 – Phụ nữ lần đầu tiên được trao quyền bỏ phiếu tại Tasmania.
+1906 – Tổng thống Hoa Kỳ Theodore Roosevelt thắng giải Nobel Hòa bình, trở thành người Mỹ đầu tiên đoạt được một giải Nobel.
+1909 – Nhà văn Thụy Điển Selma Lagerlöf trở thành nhà văn nữ đầu tiên chiến thắng trong Giải Nobel Văn học.
+1932 – Thái Lan thông qua một bản hiến pháp và trở thành một nước quân chủ lập hiến.
+1939 – Thành lập Đại Việt Quốc dân Đảng.
+1941 – Chiến tranh thế giới thứ hai: Hải quân Nhật Bản đánh chìm hai tàu chiến Anh Quốc HMS Prince of Wales và HMS Repulse gần bờ biển Mã Lai thuộc Anh.
+1948 – Đại hội đồng Liên Hiệp Quốc thông qua Tuyên ngôn Quốc tế Nhân quyền, văn kiện quốc tế đầu tiên đưa ra tiêu chuẩn nhân quyền.
+1949 – Nội chiến Trung Quốc: Quân Giải phóng Nhân dân Trung Quốc bắt đầu bao vây Thành Đô, buộc Tổng thống Tưởng Giới Thạch và chính phủ Quốc Dân phải triệt thoái đến Đài Loan.
+1967 – Chiến tranh Việt Nam: Kết thúc chiến dịch Lộc Ninh với thắng lợi của Quân giải phóng miền Nam
+1978 – Xung đột Ả Rập-Israel: Thủ tướng Israel Menachem Begin và Tổng thống Ai Cập Anwar Al-Sadad cùng nhận được Giải Nobel Hòa bình.
+1982 – Công ước Liên Hiệp Quốc về Luật biển được ký kết tại Jamaica sau mười năm thương thảo.
+1989 – Cách mạng Mông Cổ: Trong cuộc tuần hành công cộng mở ủng hộ dân chủ đầu tiên trong nước, Tsakhiagiin Elbegdorj tuyên bố thành lập Liên hiệp Dân chủ Mông Cổ.
+2009 – Avatar, bộ phim khoa học viễn tưởng phá vỡ kỷ lục phòng chiếu Titanic đã giữ trong 12 năm, được công chiếu tại Luân Đôn.
+
+
+== Sinh ==
+1804 – Carl Gustav Jakob Jacobi, nhà toán học người Đức (m. 1851)
+1815 – Ada Lovelace, nhà toán học, lập trình viên người Anh (m. 1852)
+1816 – August Karl von Goeben, tướng lĩnh người Đức (m. 1880)
+1821 – Nikolay Alexeyevich Nekrasov, nhà thơ người Nga, tức 28 tháng 11 theo lịch Julius (m. 1877)
+1830 – Emily Dickinson, nhà thơ người Mỹ (m. 1886)
+1852 – Felix Graf von Bothmer, tướng lĩnh người Đức (m. 1937)
+1870 – Adolf Loos, kiến trúc sư người Áo (m. 1933)
+1891 – Nelly Sachs, nhà văn người Đức, đoạt giải Nobel (m. 1970)
+1904 – Antonín Novotný, chính trị gia người Tiệp Khắc, Tổng bí thư Đảng Cộng sản Tiệp Khắc (m. 1975)
+1908 – Olivier Messiaen, nhà soạn nhạc, nhà điểu học người Pháp (m. 1992)
+1917 – Nguyễn Thị Kim, nhà điêu khắc và họa sĩ người Việt Nam (m. 2011)
+1921 – Đỗ Tiến Tài, chính trị gia người Singapore (m. 2012)
+1922 – Đỗ Thế Chấp, nhà hoạt động chính trị người Việt Nam (m. 1992)
+1934 – Howard Martin Temin, nhà di truyền học người Mỹ, đoạt giải Nobel (m. 1994)
+1939 – Phạm Khắc, nhà quay phim, nhà nhiếp ảnh người Việt Nam (m. 2007)
+1958 – Phạm Minh Chính, tướng công an Việt Nam
+1958 – Cornelia Funke, tác gia người Đức
+1958 – Fukumoto Nobuyuki, mangaka người Nhật Bản
+1981 – Nguyễn Huy Hoàng, cầu thủ bóng đá người Việt Nam
+1985 – Charlie Adam, cầu thủ bóng đá người Anh Quốc
+1985 – Raven-Symoné, nữ diễn viên, ca sĩ người Mỹ
+1985 – Lê Công Vinh, cầu thủ bóng đá người Việt Nam
+1987 – Gonzalo Higuaín, cầu thủ bóng đá người Argentina gốc Pháp
+1988 – Neven Subotić, cầu thủ bóng đá người Serbia-Mỹ sinh tại Bosnia và Herzegovina
+
+
+== Mất ==
+1198 – Ibn-Rushd, nhà bác học Hồi giáo sinh tại lãnh thổ nay thuộc Tây Ban Nha (s. 1126)
+1603 – William Gilbert, nhà thiên văn học, nhà vật lý học, thầy thuốc Anh (s. 1544)
+1867 – Sakamoto Ryōma, samurai và chính trị gia người Nhật Bản, tức 15 tháng 11 nông lịch (s. 1836)
+1886 – Eduard Moritz von Flies, sĩ quan người Đức (s. 1802)
+1896 – Alfred Nobel, nhà phát minh người Thuỵ Điển, người sáng lập giải Nobel (s. 1833)
+1916 – Ōyama Iwao, tướng lĩnh quân đội người Nhật Bản (s. 1842)
+1929 – Ngô Đức Kế, nhà thơ và nhà báo người Việt Nam (s. 1878)
+1936 – Luigi Pirandello, tác gia và nhà soạn kịch người Ý, đoạt giải Nobel Văn chương (s. 1867)
+1947 – Đạm Phương, nhà thơ, nhà hoạt động văn hóa, xã hội, nhà báo người Việt Nam (s. 1881).
+1948 – Na Hye-sok, nhà báo, nhà thơ và hoại sĩ người Triều Tiên (s. 1896)
+1968 – Điền Hán, nhà hí kịch, nhà thơ, dịch giả người Trung Quốc (s. 1898)
+1973 – Wolf V. Vishniac, nhà vi trùng học người Mỹ (s. 1922)
+1987 – Jascha Heifetz, nghệ sĩ vĩ cầm người Mỹ gốc Litva (s. 1901)
+2000 – Nguyễn Đình Hòa, nhà ngôn ngữ học người Việt Nam (s. 1924)
+2006 – Augusto Pinochet, tổng thống Chile (s. 1915)
+2007 – Cao Đăng Chiếm, chính trị gia và sĩ quan công an người Việt Nam (s. 1921)
+2010 – John Fenn, nhà hóa học người Mỹ, đoạt giải Nobel hóa học (s. 1917)
+2010 – Nguyễn Thị Thứ, "Bà mẹ Việt Nam anh hùng" (s. 1904)
+
+
+== Những ngày lễ và kỷ niệm ==
+Liên hiệp quốc - Ngày Nhân quyền
+
+
+== Tham khảo ==
+
+Ngày 10 tháng 3 là ngày thứ 69 (70 trong năm nhuận) trong lịch Gregory. Còn 296 ngày trong năm.
+
+
+== Sự kiện ==
+1814 – Napoléon Bonaparte bị quân đội Liên minh thứ sáu đánh bại tại trận Laon.
+1905­ – Chelsea F.C. được thành lập tại Luân Đôn, nay là một trong các câu lạc bộ hàng đầu của bóng đá Anh.
+1870 – Chính phủ Phổ cấp phép hoạt động cho Deutsche Bank, nay nằm trong các ngân hàng có ảnh hưởng nhất trên thế giới.
+1909 – Hiệp ước Anh-Xiêm được ký kết, theo đó Xiêm từ bỏ chủ quyền đối với các quốc gia Mã Lai Kedah, Kelantan, Perlis và Terengganu, các khu vực này trở thành lãnh thổ bảo hộ của Anh.
+1912 – Trung Quốc trở thành nước Cộng hoà sau khi nhà Thanh bị lật đổ.
+1945 – Chiến tranh thế giới thứ hai: Các máy bay B-29 của Hoa Kỳ oanh tạc thủ đô Tokyo của Nhật Bản khiến hơn 100.000 dân thường thiệt mạng.
+1975 – Chiến tranh Việt Nam: Quân Giải phóng bắt đầu tiến đánh Buôn Ma Thuột trong Chiến dịch Tây Nguyên, và chiếm lĩnh thị xã vào hôm sau.
+1978 – Nguyên mẫu oanh tạc cơ Mirage 2000, do hãng Dassault Aviation của Pháp thiết kế và chế tạo, thực hiện chuyến bay đầu tiên.
+
+
+== Sinh ==
+1503 - Ferdinand I, hoàng đế Đế quốc La Mã Thần thánh (m. 1564)
+1628 - Marcello Malpighi, thầy thuốc người Ý (m. 1694)
+1709 - Georg Steller, nhà tự nhiên học người Đức (m. 1746)
+1749 - Lorenzo da Ponte, Librettist người Ý (m. 1838)
+1772 - Friedrich von Schlegel, nhà thẩm mĩ học người Đức (m. 1829)
+1787 - William Etty, họa sĩ người Anh (m. 1849)
+1788 - Joseph von Eichendorff, nhà văn người Đức (m. 1857)
+1810 - Samuel Ferguson, nhà thơ người Ireland (m. 1886)
+1842 - Mykola Lysenko, nhà soạn nhạc người Ukraina (m. 1912)
+1844 - Pablo de Sarasate, nghệ sĩ vĩ cầm người Tây Ban Nha (m. 1908)
+1850 - Spencer Gore, vận động viên quần vợt, cầu thủ cricket người Anh (m. 1906)
+1880 - Broncho Billy Anderson, diễn viên người Mỹ (m. 1971)
+1888 - Barry Fitzgerald, diễn viên người Ireland (m. 1961)
+1892 - Arthur Honegger, Thụy Sĩ nhà soạn nhạc người Pháp (m. 1955)
+1892 - Gregory La Cava, người đạo diễn người Mỹ (m. 1952)
+1903 - Bix Beiderbecke, nhạc sĩ người Mỹ (m. 1931)
+1905 - Richard Haydn, diễn viên người Anh (m. 1985)
+1915 - Harry Bertoia, nghệ sĩ người Ý (m. 1978)
+1919 - Marion Hutton, ca sĩ người Mỹ (m. 1987)
+1920 - Boris Vian, nhà văn, nhạc sĩ người Pháp (m. 1959)
+1925 - Manolis Anagnostakis, nhà thơ người Hy Lạp (m. 2005)
+1928 - James Earl Ray, kẻ ám sát người Mỹ (m. 1998)
+1928 - Sara Montiel, nữ diễn viên, ca sĩ người Tây Ban Nha
+1931 - Georges Dor, tác gia, nhà soạn kịch, ca sĩ, người sáng tác bài hát Quebec (m. 2001)
+1937 - Joe Viterelli, diễn viên người Mỹ (m. 2004)
+1938 - Marina Vlady, nữ diễn viên người Pháp
+1945 - Birgitta Sellén, chính khách người Thụy Điển
+1946 - Jim Valvano, bóng rổ huấn luyện viên người Mỹ (m. 1993)
+1946 - Mike Hollands, họa sĩ phim hoạt hình người Úc
+1946 - Hiroshi Fushida, người đua xe người Nhật Bản
+1947 - Kim Campbell, thủ tướng Canada thứ 19
+1947 - Bob Greene, nhà báo người Mỹ
+1952 - Morgan Tsvangirai, chính khách người Zimbabwe
+1953 - Paul Haggis, đạo diễn phim người Canada
+1955 - Youssra, nữ diễn viên, ca sĩ Ai Cập
+1955 - Toshio Suzuki, người đua xe người Nhật Bản
+1957 - Matt Knudsen, diễn viên người Mỹ
+1957 - Shannon Tweed, nữ diễn viên, người mẫu, người Canada
+1957 - Osama bin Laden: Trùm khủng bố thế giới
+1958 - Steve Howe, vận động viên bóng chày người Mỹ (m. 2006)
+1958 - Sharon Stone, nữ diễn viên người Mỹ
+1960 - Anne MacKenzie, phát thanh viên truyền thanh nhà báo
+1961 - Laurel Clark, nhà du hành vũ trụ thầy thuốc (m. 2003)
+1961 - Mitch Gaylord, vận động viên thể dục người Mỹ
+1961 - Bobby Petrino, bóng đá huấn luyện viên người Mỹ
+1962 - Seiko Matsuda, nhạc pop ca sĩ người Nhật Bản
+1964 - Neneh Cherry, nhạc sĩ người Thụy Điển
+1964 - Jasmine Guy, nữ diễn viên người Mỹ
+1965 - Rod Woodson, cầu thủ bóng đá người Mỹ
+1966 - Edie Brickell, ca sĩ người Mỹ
+1966 - Gráinne Mulvey, nhà soạn nhạc người Ireland
+1966 - Mike Timlin, vận động viên bóng chày người Mỹ
+1968 - Felice Arena, tác gia trẻ em người Úc
+1968 - Shoichi Funaki, đô vật Wrestling chuyên nghiệp người Nhật Bản
+1969 - Paget Brewster, nữ diễn viên người Mỹ
+1971 - Steve Arnold, người đua xe người Anh
+1971 - Jon Hamm, diễn viên người Mỹ
+1971 - Timbaland, ca sĩ nhạc Rapp người Mỹ
+1972 - Matt Kenseth, người lái xe đua người Mỹ
+1973 - Eva Herzigova, người mẫu, người Séc
+1973 - Chris Sutton, cầu thủ bóng đá người Anh
+1973 - Mauricio Taricco, cầu thủ bóng đá người Argentina
+1973 - John LeCompt, nghệ sĩ đàn ghita người Mỹ
+1976 - Haifa Wehbe, nữ diễn viên, người mẫu, ca sĩ người Liban
+1976 - Kisaki, nhạc sĩ người Nhật Bản
+1977 - Peter Enckelman, cầu thủ bóng đá người Phần Lan
+1977 - Bree Turner, diễn viên múa, nữ diễn viên người Mỹ
+1977 - Robin Thicke, ca sĩ người Mỹ
+1981 - Samuel Eto'o, cầu thủ bóng đá người Cameroon
+1981 - Efthimios Kouloucheris, cầu thủ bóng đá người Hy Lạp
+1981 - Steven Reid, cầu thủ bóng đá người Anh
+1982 - Timo Glock, người lái xe đua người Đức
+1982 - Katharine Isabelle, nữ diễn viên người Canada
+1983 - Carrie Underwood, nhạc country ca sĩ người Mỹ
+1983 - Rafe Spall, diễn viên người Anh
+1984 - Ben May, cầu thủ bóng đá người Anh
+1984 - Olivia Wilde, nữ diễn viên người Mỹ
+1985 - Lassana Diarra, cầu thủ bóng đá người Pháp
+1985 - Kim Leclerc, chính khách người Canada
+1988 - Ivan Rakitić, cầu thủ bóng đá người Croatia
+1992 - Emily Osment, nữ diễn viên, ca sĩ người Mỹ
+
+
+== Mất ==
+1510 - Johann Geiler von Kaisersberg, người thuyết giáo Thụy Sĩ (s. 1445)
+1584 - Thomas Norton, chính khách, nhà văn người Anh (s. 1532)
+1588 - Theodor Zwinger, học giả Thụy Sĩ (s. 1533)
+1669 - John Denham, nhà thơ người Anh (s. 1615)
+1670 - Johann Rudolf Glauber, nhà hóa học người Đức (s. 1604)
+1776 - Élie Catherine Fréron, nhà phê bình người Pháp (s. 1719)
+1776 - Niclas Sahlgren, lái buôn, người làm việc thiện người Thụy Điển (s. 1701)
+1832 - Muzio Clementi, nhà soạn nhạc người Ý (s. 1752)
+1861 - Taras Shevchenko, nhà thơ người Ukraina (s. 1814)
+1872 - Giuseppe Mazzini, chính khách người Ý (s. 1805)
+1895 - Charles Frederick Worth, người may y phục nữ người Anh (s. 1826)
+1910 - Carl Reinecke, nghệ sĩ dương cầm, người chỉ huy dàn nhạc, nhà soạn nhạc người Đức (s. 1824)
+1937 - Yevgeny Zamyatin, nhà văn người Nga (s. 1884)
+1940 - Mikhaïl Boulgakov, nhà văn người Nga (s. 1891)
+1942 - William Henry Bragg, nhà vật lý, giải thưởng Nobel người Anh (s. 1862)
+1949 - James Rector, vận động viên người Mỹ (s. 1884)
+1950 - Marguerite De La Motte, nữ diễn viên người Mỹ (s. 1902)
+1951 - Kijūrō Shidehara, thủ tướng người Nhật Bản (s. 1872)
+1966 - Frits Zernike, nhà vật lý, giải thưởng Nobel người Đức (s. 1888)
+1967 - Yiorgos Batis, nhà soạn nhạc, nhạc sĩ người Hy Lạp (s. 1885)
+1970 - Vasilis Avlonitis, diễn viên người Hy Lạp (s. 1904)
+1977 - E. Power Biggs, Mỹ người chơi đàn organ người Anh (s. 1906)
+1984 - June Marlowe, nữ diễn viên người Mỹ (s. 1903)
+1985 - Konstantin Chernenko, người Liên Xô tổng thư ký đảng cộng sản (s. 1911)
+1985 - Bob Nieman, vận động viên bóng chày người Mỹ (s. 1927)
+1986 - Ray Milland, diễn viên người Anh (s. 1905)
+1988 - Andy Gibb, ca sĩ người Anh (s. 1958)
+1988 – Phạm Hùng, Thủ tướng Việt Nam (1987-1988) (s. 1912)
+1992 - Giorgos Zampetas, nhà soạn nhạc, nhạc sĩ người Hy Lạp (s. 1925)
+1996 - Ross Hunter, nhà sản xuất phim người Mỹ (s. 1920)
+1996 – Hoàng Xuân Hãn, giáo sư, kĩ sư, nhà Việt Nam học Việt Nam (s. 1908)
+1997 - La Vern Baker, ca sĩ người Mỹ (s. 1929)
+1998 - Lloyd Bridges, diễn viên người Mỹ (s. 1913)
+2005 - Dave Allen, diễn viên hài người Ireland (s. 1936)
+2006 - Anna Moffo, ca sĩ soprano người Mỹ (s. 1932)
+2007 - Richard Jeni, diễn viên hài người Mỹ (s. 1957)
+2007 - Ernie Ladd, cầu thủ bóng đá, đô vật Wrestling chuyên nghiệp người Mỹ (s. 1938)
+
+
+== Ngày lễ và kỷ niệm ==
+
+
+=== Dương lịch ===
+
+
+=== Âm lịch ===
+Giỗ tổ Hùng Vương - Một ngày lễ trong văn hóa của người Việt Nam.
+
+
+== Tham khảo ==
+
+Ngày 10 tháng 9 là ngày thứ 253 (254 trong năm nhuận) trong lịch Gregory. Còn 112 ngày trong năm.
+
+
+== Sự kiện ==
+494 – Sau khi sát hại Hoàng đế Tiêu Chiêu Nghiệp, Tiêu Loan lập một cháu họ khác là Tiêu Chiêu Văn làm hoàng đế mới của Nam Tề.
+934 – Hoàng thái tử Mạnh Sưởng lên ngôi hoàng đế nước Hậu Thục ở tuổi 15, tức ngày Đinh Mão (29) tháng 7 năm Giáp Ngọ.
+1368 – Trước tình thế quân Minh bắc phạt, Nguyên Huệ Tông cùng quan lại chạy khỏi kinh thành Đại Đô chạy về phía bắc.
+1509 – Một trận động đất ảnh hưởng đến Constantinopolis.
+1561 – Thời kỳ Chiến Quốc: Takeda Shingen đánh bại Uesugi Kenshin tại bình nguyên Kawanakajima.
+1721 – Đại chiến Bắc Âu kết thúc bằng Hòa ước Nystad, Pyotr Đại đế chiến thắng chung cuộc trước Đế quốc Thụy Điển.
+1813 – Mỹ đánh bại hạm đội Đế quốc Anh trong Trận hồ Erie trong cuộc Chiến tranh 1812
+1823 – Simón Bolívar trở thành tổng thống Peru
+1898 – Hoàng hậu Elizabeth của Áo bị ám sát bởi Luigi Lucheni
+1919 – Áo và các nước phe Entente ký Hòa ước Saint-Germain
+1939 – Canada tuyên chiến với Đức Quốc xã
+1943 – Hồ Chí Minh viết bài thơ cuối cùng trong cuốn Nhật ký trong tù tại Trung Quốc
+1943 – Đức Quốc xã bắt đầu chiếm đóng Roma
+1955 – Thành lập Mặt trận Tổ quốc Việt Nam
+1960 – Lê Duẩn được bầu làm Bí thư thứ nhất Ban Chấp hành Trung ương của Đảng Lao động Việt Nam, ông giữ chức lãnh đạo đảng này đến năm 1986.
+1974 – Guinea-Bissau giành độc lập từ tay Bồ Đào Nha.
+1996 – Mỹ, Nga, Anh và 90 quốc gia khác cùng ký Hiệp ước Toàn diện về cấm thử vũ khí hạt nhân, không cho phép tiến hành các cuộc thử nghiệm trên và dưới mặt đất
+2002 – Thụy Sĩ gia nhập Liên Hiệp Quốc
+2008 – Large Hadron Collider đặt tại CERN bắt đầu đi vào hoạt động, thực hiện thí nghiệm khoa học được xem là lớn nhất từ trước đến nay tại Genève, Thụy Sĩ
+
+
+== Sinh ==
+1169 – Alexius II Comnenus, Hoàng đế Byzantine
+1385 – Lê Lợi, vua khai sáng nhà Hậu Lê, lãnh tụ khởi nghĩa chống quân Minh
+1638 – Maria Theresa của Tây Ban Nha, hoàng hậu vua Louis XIV của Pháp
+1890 – Franz Werfel, nhà văn, nhà thơ, tiểu thuyết gia người Áo
+1933 – Yevgeni Vassilyevich Khrunov, nhà du hành vũ trụ Liên Xô
+
+
+== Mất ==
+210 TCN – Tần Thủy Hoàng, hoàng đế đầu tiên của Trung Quốc
+602 – Độc Cô Già La, hoàng hậu của triều Tùy, tức ngày Giáp Tý (19) tháng 8 năm Nhâm Tuất (s. 544)
+954 – Vua Louis IV của Pháp
+1308 – Nhật hoàng Go-Nijō
+1669 – Henrietta Maria, hoàng hậu vua Charles I của Anh
+1898 – Elisabeth của Áo
+1931 – Dmitri Egorov, nhà toán học người Nga
+1948 – Vua Ferdinand của Bulgaria
+
+
+== Ngày lễ và kỷ niệm ==
+Gibraltar - Ngày quốc khánh
+Ngày nhà giáo ở Trung Quốc và Hồng Kông
+
+
+== Tham khảo ==
+
+100 Greatest Britons (100 người Anh vĩ đại nhất) là một chương trình bầu chọn do đài BBC tổ chức năm 2002 để tìm ra 100 công dân Vương quốc Liên hiệp Anh và Bắc Ireland được coi là vĩ đại nhất trong lịch sử.
+
+
+== Danh sách ==
+*: Người cũng có mặt trong danh sách 100 Worst Britons (100 công dân Vương quốc Liên hiệp Anh và Bắc Ireland tồi nhất).
+
+
+== Xem thêm ==
+100 Worst Britons
+
+
+== Tham khảo ==
+
+
+== Liên kết ngoài ==
+Danh sách 100 người Anh vĩ đại trên trang BBC
+Danh sách 10 người Anh vĩ đại nhất trên trang BBC
+
+Năm 1010 là năm thường bắt đầu vào Chủ Nhật (theo lịch Julius)
+
+
+== Sự kiện ==
+Nhà Lý dời đô về Hà Nội.
+
+
+==== Văn học ====
+Murasaki viết tiểu thuyết Nhật Bản Truyện kể Genji (thời gian ước lượng).
+
+
+== Sinh ==
+30 tháng 5-Tống Nhân Tông của Trung Quốc (mất 1063)
+2 tháng 6 Benno, Giám mục của Meissen (mất 1106)
+Bermudo III của León (mất 1037)
+Ali Ahmad Nasawi, (mất 1075)
+Michael IV của Paphlagonian, hoàng đế Byzantine (mất 1041)
+Đức Tổng Giám mục Gebhard của Salzburg (mất 1088)
+Otto của Savoy (mất 1060)
+Adalbero của Würzburg, Đức Giám mục của Würzburg và Bá tước của Lambach-Wels (mất 1090)
+
+
+== Tham khảo ==
+
+Năm 1066 trong lịch Julius. 
+
+
+== Sự kiện ==
+Trận Hastings
+
+
+== Sinh ==
+
+
+== Mất ==
+Harold Godwinson
+
+
+== Tham khảo ==
+
+1080p (còn được gọi là Full HD hay FHD và BT.709) là một tập hợp các màn hình HDTV độ nét cao chế độ đặc trưng của 1080 dòng ngang theo chiều dọc phân giải  và quét liên tục, như là trường hợp của chuẩn hiển thị 1080i. Thuật ngữ này thường cho một màn hình rộng tỉ lệ của 16: 9, tương ứng với độ phân giải 1920x1080 (2.1 megapixel) thường được quảng cáo là Full HD.
+
+
+== Tiêu chuẩn phát sóng ==
+
+Bất kỳ thiết bị hiển thị mà quảng cáo 1080p thường đề cập đến khả năng chấp nhận tín hiệu 1080p ở định dạng độ phân giải gốc, có nghĩa là màn hình sẽ hiển thị đúng 1920 điểm ảnh chiều rộng và 1.080 pixel chiều cao, màn hình hiển thị không phải là quá trình quét, dưới quét, hoặc reinterpreting tín hiệu đến một độ phân giải thấp hơn. Các 1080p HD sẵn sàng chương trình logo, bởi DIGITALEUROPE, đòi hỏi các bộ truyền hình được chứng nhận hỗ trợ độ phân giải 1080p 24 fps, 50 fps 1080p, 1080p và 60 định dạng fps, trong số các yêu cầu khác, với fps nghĩa khung hình mỗi giây.
+Đối với các ứng dụng truyền hình trực tiếp, một độ nét cao định dạng quét liên tục hoạt động ở độ phân giải 1080p ở 50 hoặc 60 khung hình mỗi giây hiện đang được đánh giá là một tiêu chuẩn tương lai cho việc di chuyển mua lại bức tranh. EBU đã được ủng hộ 1080p50 như một tương lai- chứng minh định dạng sản xuất vì nó cải thiện độ phân giải và không yêu cầu phải deinterlacing, cho phép phát sóng của 1080i25 tiêu chuẩn và tín hiệu 1080p50 720p50 cùng ngay cả trong các cơ sở hạ tầng hiện tại và tương thích với DCI dạng phân phối.
+1080p50 / P60 dạng sản xuất sẽ yêu cầu một phạm vi hoàn toàn mới của thiết bị phòng thu bao gồm máy ảnh, lưu trữ và hệ thống biên tập, và liên kết đóng góp (như Dual-link HD-SDI và 3G-SDI) vì nó đã tăng gấp đôi tốc độ dữ liệu của hiện tại 50 hoặc 60 khung interlaced 1920x1080 từ 1,485 Gbit / s với danh nghĩa 3 Gbit / s sử dụng mã hóa RGB không nén. Hầu hết các phiên bản hiện tại của SMPTE 372M, 424M SMPTE và EBU Tech 3299 đòi hỏi YCbCr không gian màu sắc và 4: 2: 2 chroma mẫu phụ để truyền 1080p50 (trên danh nghĩa 2,08 Gbit / s) và tín hiệu 1080p60.
+Các nghiên cứu gần đây cho thấy rằng đối với chương trình phát sóng kỹ thuật số nén với H.264 / AVC, tiết kiệm băng thông truyền tải video interlaced trên video đầy đủ tiến bộ là tối thiểu, ngay cả khi sử dụng gấp đôi tỷ lệ khung hình, tức là, tín hiệu 1080p50 (50 khung hình tiên tiến trong một giây) thực sự sản xuất giống tốc độ bit như tín hiệu 1080i50 (25 khung hình interlaced hay 50 tiểu lĩnh vực trong một giây)
+
+
+=== ATSC ===
+Tại Hoa Kỳ, các ban tiêu chuẩn ATSC HDTV hỗ trợ video 1080p, nhưng chỉ ở tốc độ khung hình của 23,976, 24, 25, 29,97 và 30 khung hình mỗi giây (thông tục gọi là 1080p24, 1080p25 và 1080p30).
+Trong tháng 7 năm 2008, các tiêu chuẩn ATSC đã được sửa đổi để bao gồm H.264 / MPEG-4 AVC nén và 1080p với tốc độ 50, 59,94 và 60 khung hình mỗi giây (1080p50 và 1080p60). Như vậy tỷ lệ khung hình đòi hỏi H.264 / AVC cao Level 4.2, trong khi tỷ lệ khung hình HDTV chuẩn chỉ cần cấp 4.0.
+Bản cập nhật này có thể sẽ không dẫn đến sự phổ biến của trình 1080p60, vì hầu hết các máy thu kỹ thuật số hiện tại sử dụng sẽ chỉ có thể giải mã cũ, kém hiệu quả hơn MPEG-2 codec, và bởi vì có một số lượng hạn chế băng thông cho subchannels.
+
+
+=== DVB ===
+Tại châu Âu, các tín hiệu 1080p25 đã được hỗ trợ bởi các bộ phần mềm DVB các tiêu chuẩn phát sóng. Các 1080p50 được coi là một định dạng tương lai chứng minh sản xuất và, cuối cùng, một phát sóng định dạng trong tương lai 1080p50 phát sóng nên yêu cầu băng thông tương tự như tín hiệu 1080i50 và chỉ 15-20% nhiều hơn so với tín hiệu 720p50 do quá trình nén tăng hiệu quả, mặc dù sản xuất 1080p50 đòi hỏi nhiều băng thông và / hoặc hiệu quả hơn các codec như JPEG 2000, cao-bitrate MPEG-2, hay H.264 / AVC và HEVC.
+Từ tháng 9 năm 2009, ETSI và EBU, các nhà bảo trì của bộ phần mềm DVB, thêm hỗ trợ cho tín hiệu 1080p50 mã hoá với MPEG-4 AVC cao Level 4.2 với Scalable Video Coding mở rộng hoặc VC-1 chi tiết hồ sơ nén; DVB cũng hỗ trợ độ phân giải 1080p mã hoá ở tốc độ khung hình của ATSC 23,976, 24, 29,97, 30, 59,94 và 60.
+EBU đòi hỏi rằng di sản của MPEG-4 AVC giải mã nên tránh rơi vào sự hiện diện của các gói SVC và / hoặc 1080p50 (và độ phân giải cao hơn). SVC cho phép khả năng tương thích với 1080p50 và 1080p60 phát sóng cũ thu MPEG-4 AVC, để họ sẽ chỉ nhận ra dòng SVC cơ bản được mã hóa với độ phân giải hoặc khung tỷ lệ thấp hơn (chẳng hạn như 720p60 hoặc 1080i60) và duyên dáng sẽ bỏ qua gói tin bổ sung, trong khi phần cứng mới hơn sẽ có khả năng giải mã tín hiệu đầy đủ độ phân giải (như 1080p60).
+
+
+== Các ứng dụng sản phẩm ==
+
+
+=== Chương trình phát sóng ===
+Tại Hoa Kỳ, 1080p over-the-air chương trình phát sóng vẫn không tồn tại như trong tháng 3 năm 2015; tất cả các mạng lớn hoặc sử dụng hoặc 720p60 1080i60 mã hóa với MPEG-2. Tuy nhiên, các dịch vụ truyền hình vệ tinh (ví dụ, DirecTV, XstreamHD và Dish Network) sử dụng các 1080p / 24-30 với định dạng MPEG-4 AVC / H.264 mã hóa cho pay-per-view phim được tải về trước qua vệ tinh hoặc theo yêu cầu qua băng thông rộng. Tại thời điểm này, không có kênh dịch vụ trả tiền như Mỹ, HDNET, vv cũng không kênh phim phải trả tiền như HBO, vv, dòng dịch vụ của họ sống để các nhà phân phối của họ (MVPD) ở định dạng này bởi vì nhiều MVPDs, đặc biệt là DBS và cáp điện, làm không có đủ băng thông để cung cấp những định dạng trực tiếp đến các thuê bao của họ mà không ảnh hưởng tiêu cực đến các dịch vụ hiện tại của họ. Ngoài ra là cao "chi phí" của việc sử dụng băng thông cao hơn cho một 1080p / 24 kênh hơn là cần thiết cho một 1080i hoặc thậm chí là một kênh 720p và cho những chỉ tương đối ít các thuê bao có các thiết bị có thể hiển thị HDTV 1080p / 24 được sử dụng hiệu quả băng thông hạn chế của họ.
+Đối với vật liệu có nguồn gốc từ một nguồn tiến bộ quét 24 khung hình / s (như phim), MPEG-2 cho phép các đoạn video được mã hoá là 1080p24, bất kể định dạng đầu ra cuối cùng. Các khung hình dần dần được mã hóa được gắn thẻ với siêu dữ liệu (theo nghĩa đen, các lĩnh vực của tiêu đề PICTURE) hướng dẫn một bộ giải mã như thế nào để thực hiện một 3: 2 pulldown để interlace họ. Trong khi sản lượng chính thức của quá trình giải mã MPEG-2 từ trạm như là 1080i60, nội dung thực tế này mang mã 1080p24 và có thể được xem như vậy (sử dụng một quá trình gọi là nghịch đảo telecine) vì không có thông tin bị mất ngay cả khi các đài truyền hình thực hiện 3: 2 pulldown.
+
+
+=== Đĩa Blu-ray ===
+Đĩa Blu-ray có thể chứa nội dung HD 1080p, và hầu hết các phim phát hành trên đĩa Blu-ray tạo ra một bức tranh đầy đủ 1080p HD khi người chơi được kết nối với một 1080p HDTV thông qua cổng HDMI cáp. Các đặc điểm kỹ thuật đĩa video Blu-ray cho phép mã hóa của 1080p23.976, 1080p24, 1080i50 và 1080i59.94. Nói chung loại này của video chạy ở 30-40 megabits mỗi giây, so với 3,5 megabit mỗi giây cho chương trình phát sóng độ nét tiêu chuẩn thông thường
+
+
+=== Điện thoại thông minh ===
+Điện thoại thông minh với màn hình 1080p FullHD đã có sẵn trên thị trường từ năm 2012. Tính đến cuối năm 2014 là tiêu chuẩn cho giữa điện thoại thông minh cao cấp và rất nhiều các thiết bị hàng đầu của năm 2014 sử dụng độ phân giải cao hơn.
+
+
+=== Nội dung Internet ===
+Một số trang web, bao gồm YouTube, cho phép các video được tải lên trong các định dạng 1080p. YouTube suối nội dung 1080p với tốc độ khoảng 4 megabit mỗi giây so với Blu-ray của 30-40 megabits mỗi giây. phân phối kỹ thuật số dịch vụ cũng cung cấp nội dung 1080p, chẳng hạn như phim có sẵn trên đĩa Blu-ray và / hoặc từ các nguồn phát sóng. Điều này có thể bao gồm các dịch vụ phân phối như các trang web peer-to-peer và mạng lưới theo dõi công cộng hay tư nhân.
+Netflix là cung cấp SuperHD nội dung ở Mỹ và các nước khác thông qua các nhà cung cấp Internet chọn kể từ năm 2013
+
+
+=== TV tiêu dùng và máy chiếu ===
+Tính đến năm 2012, hầu hết các TV tiêu dùng được bán cung cấp đầu vào 1080p, chủ yếu thông qua HDMI và hỗ trợ độ phân giải full HD. Độ phân giải 1080p có sẵn trong tất cả các loại truyền hình, như plasma, LCD, DLP trước và chiếu phía sau và chiếu LCD.
+Để hiển thị các tín hiệu 1080i60 phim dựa trên một chương trình gọi là 3: 2 pulldown đảo ngược (reverse telecine) đang bắt đầu xuất hiện trong một số màn hình 1080p mới hơn, có thể tạo ra hình ảnh chất lượng 1080p thực sự từ chương trình 1080i60 dựa trên phim. Tương tự như vậy, 25fps phát sóng nội dung tại 1080i50 chưa deinterlaced đến nội dung 1080p mà không làm giảm chất lượng hay độ phân giải.
+Các nhà sản xuất thiết bị AV đã thông qua các hạn Full HD để có nghĩa là một tập hợp có thể hiển thị tất cả các độ phân giải HD có sẵn lên đến 1080p. Thuật ngữ này là sai lầm, tuy nhiên, bởi vì nó không đảm bảo các bộ có khả năng dựng hình video kỹ thuật số tại tất cả các tốc độ khung hình được mã hóa trong các tập tin nguồn với độ phân giải dọc 1.080 pixel. Đáng chú ý nhất, một "Full HD" tập hợp không được bảo đảm để hỗ trợ các định dạng 1080p24, dẫn đến sự nhầm lẫn của người tiêu dùng.
+DigitalEurope (trước đây là EICTA) duy trì sự sẵn sàng 1080p HD chương trình logo mà yêu cầu truyền hình được chứng nhận thiết để hỗ trợ 1080p24, 1080p50 và 1080p60, mà không overscan / underscan và hình ảnh méo.
+
+
+=== Màn hình máy tính ===
+Hầu hết các màn hình rộng ống cathode ray (CRT) và màn hình tinh thể lỏng (LCD) màn hình có thể hiển thị nguyên bản nội dung 1080p. Ví dụ, màn hình rộng WUXGA màn hình hỗ trợ độ phân giải 1920x1200, có thể hiển thị một điểm ảnh cho điểm ảnh sinh sản của 1080p (1920x1080) định dạng. Ngoài ra, nhiều người 23, 24, và 27-inch (690 mm) màn hình rộng LCD sử dụng 1920x1200 như độ phân giải gốc của họ; 30 inch màn hình có thể hiển thị ngoài 1080p với tốc độ lên đến 2560x1600 (1600p). Nhiều 27 "màn hình có độ phân giải gốc của 2560x1440 và do đó hoạt động ở 1440p.
+
+
+=== Video game consoles ===
+Video game console như Sony 's PlayStation 3, Microsoft 's Xbox 360 và Nintendo của Wii U, cũng như microconsoles như Ouya, GameStick và Nvidia khiên trò chơi có thể hiển thị các upscaled và nội dung video 1080p, mặc dù phần lớn các trò chơi được kết xuất ở độ phân giải thấp hơn. Đối với tất cả các bàn giao tiếp, điều này được thực hiện thông qua kết nối HDMI (trong trường hợp của Xbox 360, HDMI chỉ có trên console sản xuất sau tháng 6 năm 2007). Ngoài ra, các video 1080p upscaled có sẵn trên PlayStation 3 và Xbox 360 thông qua một thành phần tương tự / D-Terminal(YPBPR) connection,†cũng như các kết nối VGA trên Xbox 360. Trên PlayStation 3, các nhà phát triển phải cung cấp hỗ trợ độ phân giải cụ thể ở cấp phần mềm như không có phần cứng hỗ trợ upscaling, trong khi trên Xbox 360 trò chơi có thể được sử dụng upscaled tích hợp sẵn trong chip scaler phần cứng. Tuy nhiên, hầu hết các trò chơi trên cả hai bàn giao tiếp không chạy ở độ phân giải 1080p bản địa.
+Wii U, PlayStation 3, Xbox 360 và cung cấp dịch vụ video 1080p. Sony cung cấp cho cả PlayStation Store VOD dịch vụ và đĩa Blu-ray phát lại. Microsoft cung cấp các video Zune Marketplace cho "ngay lập tức về" 1080p † nội dung video nhưng không có khả năng phát đĩa Blu-ray. Tuy nhiên nó không hỗ trợ các doanh nghiệp không còn tồn tại HD DVD tiêu chuẩn đĩa thông qua Xbox 360 HD DVD Player add-on. Cả hai bàn giao tiếp cũng cung cấp hỗ trợ cho các tuyến 1080p † nội dung trong các định dạng khác nhau qua mạng gia đình từ các máy tính khác, và cũng thông qua kết nối USB với các thiết bị lưu trữ bên ngoài.
+^† Do vấn đề bản quyền tiềm năng, khi một kết nối thành phần tương tự được sử dụng, chỉ có các menu hệ thống và lối chơi có sẵn trong 1080p; nội dung video được hiển thị ở độ phân giải thấp hơn hoặc 1080i.^‡ Trong khi sản lượng 1080p thành phần tương tự được hỗ trợ bởi các bàn giao tiếp, một số phần cứng hiển thị sẽ chỉ chấp nhận kết nối thành phần lên đến 1080i.
+
+
+=== Máy quay phim và máy ảnh ===
+Nhiều người tiêu dùng máy quay phim, video và chuyên nghiệp DSLR máy ảnh và điện thoại thông minh có thể chụp 1080p24, 1080p25, 1080p30 hay video, thường mã hóa nó trong khung phân đoạn tiến bộ dạng.
+
+
+== Xem thêm ==
+Danh sách các độ phân giải phổ biến
+4320p, 2160p, 1080i, 720p, 576p, 576i, 480p, 480i, 360p, 240p
+Truyền hình độ nét cao
+Độ phân giải màn hình
+
+
+== Chú thích ==
+
+
+== Liên kết ngoài ==
+1080p and the Acuity of Human Vision Audioholics Home Theater Magazine. ngày 2 tháng 4 năm 2007.
+High Definition 1080p TV: Why You Should Be Concerned. Secrets of Home Theater and High Fidelity. ngày 28 tháng 2 năm 2007.
+The Facts and Fiction of 1080p. ngày 17 tháng 4 năm 2006.
+High Definition (HD) Image Formats for Television Production (EBU technical publication). December 2004.
+
+Ngày 11 tháng 1 là ngày thứ 11 trong lịch Gregory. Còn 354 ngày trong năm (355 ngày trong năm nhuận).
+
+
+== Sự kiện ==
+937 – Cho rằng không thể chống lại nổi liên quân Khiết Đan-Thạch Kính Đường, Hoàng đế Lý Tòng Kha của triều Hậu Đường cùng hoàng hậu, thái hậu lên lầu Huyền Vũ tại kinh thành tự thiêu, tức ngày Tân Tị (26) tháng 11 nhuận năm Bính Thân.
+947 – Quân Khiết Đan đánh chiếm kinh thành của triều Hậu Tấn, Hoàng đế Thạch Trọng Quý bị bắt giữ, Hoàng đế Khiết Đan Da Luật Đức Quang lệnh Thạch Trọng Quý cởi bỏ hoàng bào, tức ngày Quý Dậu (17) tháng 12 năm Bính Ngọ.
+1551 – Bayinnaung trở thành vị quân chủ thứ ba của triều đại Taungoo tại Miến Điện.
+1787 – William Herschel phát hiện ra hai vệ tinh của sao Thiên Vương là Titania và Oberon.
+1805 – Lãnh thổ Michigan của Hoa Kỳ được hình thành.
+1851 – Vào dịp kỷ niệm sinh nhật theo âm lịch của mình, Hồng Tú Toàn bái Thượng đế hội chúng tại Kim Điền thôn, Quế Bình, Quảng Tây, tiến hành khởi nghĩa, đặt hiệu là Thái Bình Thiên Quốc, tức 10 tháng 12 năm Canh Tuất.
+1861 – Alabama thoát ly khỏi Hoa Kỳ.
+1908 – Vườn quốc gia Grand Canyon tại Hoa Kỳ được hình thành.
+1913 – Mông Cổ và Tây Tạng ký kết việc thừa nhận độc lập chủ quyền lẫn nhau tại Ulan Bator, tức Điều ước Mông-Tạng.
+1919 – România tái sáp nhập Transilvania.
+1922 – Insulin lần đầu tiên được sử dụng để điều trị bệnh đái tháo đường trên người.
+1923 – Quân đội Pháp và Bỉ xâm lược vùng Ruhr nhằm buộc Cộng hòa Weimar bồi thường hậu quả sau Chiến tranh thế giới thứ nhất.
+1927 – Người đứng đầu hãng Metro-Goldwyn-Mayer (MGM) là Louis B. Mayer tuyên bố thành lập Viện Hàn lâm Khoa học và Nghệ thuật Điện ảnh tại Los Angeles, Hoa Kỳ.
+1935 – Amelia Earhart trở thành người đầu tiên trên thế giới một mình bay từ Hawaii tới California.
+1940 – Chiến tranh Trung-Nhật: Trận chiến đèo Côn Lôn ở Quảng Tây kết thúc.
+1946 – Tổng Bí thư Đảng Lao động Albania Enver Hoxha tuyên bố thành lập Cộng hòa Nhân dân Xã hội chủ nghĩa Albania, bản thân ông trở thành nguyên thủ quốc gia.
+1972 – Đông Pakistan đổi tên thành Bangladesh.
+2007 - Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO)
+
+
+== Ngày sinh ==
+347 – Theodosius I, hoàng đế của Đế quốc La Mã (m. 395)
+889 – Abd-al-Rahman III, Emir và Khalip của Córdoba (m. 961)
+1757 – Alexander Hamilton, nhà kinh tế học, chính trị gia, triết gia người Mỹ (m. 1804)
+1842 – William James, triết gia, nhà tâm lý học người Mỹ (m. 1910)
+1868 – Thái Nguyên Bồi, nhà giáo dục người Trung Quốc, tức 17 tháng 12 năm Đinh Mão (m. 1940)
+1924 – Roger Guillemin, nhà thần kinh học người Pháp, đoạt giải Nobel
+1934 – Jean Chrétien, chính trị gia người Canada, thủ tướng của Canada
+1934 – Charles Antony Richard Hoare, nhà khoa học máy tính người Sri Lanka-Anh
+1941 – Gérson, cầu thủ bóng đá người Brasil
+1951 – Nguyễn Thị Doan, nhà giáo dục, chính trị gia người Việt Nam
+1957 – Bryan Robson, cầu thủ và huấn luyện viên bóng đá người Anh
+1961 – Karl von Habsburg, chính trị gia người Đức-Áo
+1971 – Mary J. Blige, ca sĩ-người viết ca khúc, diễn viên người Mỹ
+1972 – Amanda Peet, diễn viên người Mỹ
+1972 – Marc Blucas, diễn viên người Mỹ
+1972 – Konstantin Yuryevich Khabensky, diễn viên người Nga
+1977 – Jérôme Kerviel, giao dịch viên chứng khoán người Pháp
+1982 – Son Ye Jin, diễn viên người Hàn Quốc
+1982 – Denis Alexeyevich Kolodin, cầu thủ bóng đá người Nga
+1983 – Hàn Tuyết, diễn viên, ca sĩ người Trung Quốc
+1985 – Trương Lỗi, cầu thủ bóng chuyền người Trung Quốc
+1993 – Will Keane, cầu thủ bóng đá người Anh
+1997 – Cody Simpson, ca sĩ-người viết ca khúc, nhạc công guitar người Úc
+
+
+== Ngày mất ==
+314 – Giáo hoàng Miltiadê
+705 – Giáo hoàng Gioan VI (m. 655)
+1753 – Hans Sloane, thầy thuốc người Ireland (m. 1660)
+1882 – Theodor Schwann, nhà sinh lý học người Đức (m. 1810)
+1891 – Georges Eugène Haussmann, chính trị gia và quy hoạch sư người Pháp (s. 1809)
+1952 – Jean de Lattre de Tassigny, tướng lĩnh người Pháp (s. 1889)
+1966 – Alberto Giacometti, nhà điêu khắc người Thụy Sĩ (s. 1901)
+1988 – Isidor Isaac Rabi, nhà vật lý học người Ba Lan-Mỹ, đoạt giải Nobel (s. 1898)
+1991 – Carl David Anderson, nhà vật lý học người Mỹ, đoạt giải Nobel (s. 1905)
+2008 – Edmund Hillary, nhà thám hiểm người New Zealand (s. 1919)
+2013 – Nguyễn Khánh, tướng lĩnh và chính trị gia người Việt Nam, nguyên thủ của Việt Nam Cộng hòa (s. 1927)
+2013 – Aaron Swartz, lập trình viên máy tính và nhà hoạt động Internet người Mỹ (s. 1986)
+2014 – Ariel Sharon, chính trị gia và tướng lĩnh người Israel, thủ tướng của Israel (s. 1928)
+
+
+== Những ngày lễ và kỷ niệm ==
+Albania – Ngày Cộng hòa (1946)
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 11 là ngày thứ 315 (316 trong năm nhuận) trong lịch Gregory. Còn 50 ngày trong năm.
+
+
+== Sự kiện ==
+1861 – Đồng Trị Đế lên ngôi hoàng đế triều Thanh khi mới 5 tuổi, Túc Thuận cùng Tái Viên và Đoan Hóa là đồng nhiếp chính.
+1918 – Đức ký kết thỏa thuận đình chiến với các nước Đồng Minh, Chiến tranh thế giới thứ nhất kết thúc giao tranh.
+1926 – Hệ thống quốc lộ được đánh số tại Hoa Kỳ được thành lập.
+1942 - Chiến tranh thế giới thứ hai: Kết thúc Trận El Alamein thứ hai tại Ai Cập với thắng lợi thuộc về phe Đồng Minh.
+1945 - Đảng Cộng sản Đông Dương tuyên bố tự giải tán.
+1949 - Không quân Quân Giải phóng Nhân dân Trung Quốc được thành lập.
+1960 – Cuộc đảo chính quân sự do tướng Nguyễn Chánh Thi cầm đầu nhằm chống lại Tổng thống Việt Nam Cộng hòa Ngô Đình Diệm bị dập tắt.
+2004 – Tổng thống Chính quyền Quốc gia Palestine Yasser Arafat qua đời, nguyên nhân tử vong gây tranh cãi.
+
+
+== Sinh ==
+1796 - Phan Thanh Giản, danh thần nhà Nguyễn (m. 1867)
+1821 - Fyodor Mikhailovich Dostoevsky
+1864 – Alfred Hermann Fried, ký giả Áo, giải Nobel Hoà bình năm 1911 (m. 1921)
+1944 - Phaolô Bùi Văn Đọc - giám mục Công giáo, Tổng giám mục Tổng giáo phận Thành phố Hồ Chí Minh
+1962 - Demi Moore, nữ diễn viên điện ảnh Mỹ
+
+
+== Mất ==
+642 - Vũ Văn Sĩ Cập, quan viên triều Tùy và triều Đường, tức ngày Bính Thân (14) tháng 10 năm Nhâm Dần.
+1940 - Hàn Mặc Tử, nhà thơ nổi tiếng, khởi đầu cho dòng thơ lãng mạn hiện đại Việt Nam
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày cựu chiến binh
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 3 là ngày thứ 70 (71 trong năm nhuận) trong lịch Gregory. Còn 295 ngày trong năm.
+
+
+== Sự kiện ==
+222 – Hoàng đế La Mã Elagabalus và mẹ bị Cấm vệ quân Praetoriani sát hại, sau đó thi thể của họ bị cắt xẻo và kéo lê.
+1851 – Vở opera Rigoletto của nhà soạn nhạc người Ý Giuseppe Verdi có buổi trình diễn ra mắt thành công tại nhà hát La Fenice tại Venezia, Vương quốc Lombardia-Veneto.
+1879 – Quốc vương Shō Tai của Lưu Cầu chính thức thoái vị theo lệnh từ chính quyền Tokyo, phiên Lưu Cầu chấm dứt tồn tại và nay là tỉnh Okinawa của Nhật Bản.
+1916 – USS Nevada (BB-36) được ủy quyền là "Dreadnought" đầu tiên của Hải quân Hoa Kỳ.
+1945 - vua Bảo Đại tuyên bố nước Việt Nam khôi phục nền độc lập và hủy bỏ Hiệp ước Bảo hộ, thành lập Đế quốc Việt Nam.
+1945 - Khởi nghĩa Ba Tơ diễn ra tại Ba Tơ, Quảng Ngãi
+1955 - Thủ tướng Ngô Đình Diệm cho giải tán Hoàng triều Cương thổ
+1975 – Chiến tranh Việt Nam: Lực lượng miền Bắc và du kích chiếm được thị xã Buôn Ma Thuột từ Lực lượng Việt Nam Cộng hòa trong Chiến dịch Tây Nguyên
+2004 - Những vụ nổ bom hàng loạt trong hệ thống tàu điện ngầm tại Madrid, Tây Ban Nha khiến 192 người thiệt mạng.
+2011 – Động đất và sóng thần Nhật Bản diễn ra làm thiệt mạng hơn 15.000 người, gây sự cố hạt nhân trầm trọng, thiệt hại hàng trăm tỷ đô la Mỹ.
+
+
+== Sinh ==
+1544 - Torquato Tasso, nhà thơ người Ý (m. 1595)
+1787 - Ivan Nabokov, tướng người Nga (m. 1852)
+1811 - Urbain Le Verrier, nhà toán học người Pháp (m. 1877)
+1822 - Joseph Louis François Bertrand, nhà toán học người Pháp (m. 1900)
+1863 - Andrew Stoddart, cầu thủ cricket người Anh (m. 1915)
+1876 - Carl Ruggles, nhà soạn nhạc người Mỹ (m. 1971)
+1870 - Louis Bachelier, nhà toán học người Pháp (m. 1946)
+1884 - Lewi Pethrus, chính khách người Thụy Điển (m. 1974)
+1885 - Malcolm Campbell, người lái xe đua người Anh (m. 1948)
+1887 - Raoul Walsh, đạo diễn phim người Mỹ (m. 1980)
+1890 - Vannevar Bush, kĩ sư, chính khách người Mỹ (m. 1974)
+1898 - Dorothy Gish, nữ diễn viên người Mỹ (m. 1968)
+1899 - Frederick IX of Denmark, vua người Đan Mạch (m. 1972)
+1903 - Lawrence Welk, nhạc sĩ người Mỹ (m. 1992)
+1907 - Jessie Matthews, nữ diễn viên người Anh (m. 1981)
+1910 - Robert Havemann, nhà hóa học người Đức (m. 1982)
+1915 - Vijay Hazare, cầu thủ cricket Ấn Độ (m. 2004)
+1915 - Hans Peter Keller, nhà văn người Đức (m. 1988)
+1916 - Harold Wilson, thủ tướng Anh (m. 1995)
+1920 - Nicolaas Bloembergen, nhà vật lý, giải thưởng Nobel người Đức
+1921 - Frank Harary, nhà toán học người Mỹ (m. 2005)
+1921 - Ástor Piazzolla, nhà soạn nhạc người Argentina (m. 1992)
+1922 - Cornelius Castoriadis, nhà triết học, nhà kinh tế học người Hy Lạp (m. 1997)
+1922 - José Luis López Vázquez, diễn viên người Tây Ban Nha
+1926 - İlhan Mimaroğlu, nhạc sĩ, nhà soạn nhạc Thổ Nhĩ Kỳ
+1928 - Albert Salmi, diễn viên người Mỹ (m. 1990)
+1929 - Timothy Carey, diễn viên người Mỹ (m. 1994)
+1930 - Claude Jutra, diễn viên, người đạo diễn Quebec (m. 1986)
+1931 - Rupert Murdoch, chủ doanh nghiệp người Úc
+1932 - Leroy Jenkins, nhà soạn nhạc, nghệ sĩ vĩ cầm người Mỹ (m. 2007)
+1934 - Sam Donaldson, phóng viên người Mỹ
+1935 - Sandra Milo, nữ diễn viên người Ý
+1937 - Carlos Larrañaga, diễn viên người Tây Ban Nha
+1939 - Flaco Jiménez, nhạc sĩ người Mỹ
+1940 - Alberto Cortez, ca sĩ người Argentina
+1942 - Charles Swan, diễn viên người Mỹ
+1945 - Dock Ellis, vận động viên bóng chày người Mỹ
+1945 - Harvey Mandel, nhạc sĩ người Mỹ
+1947 - Tristan Murail, nhà soạn nhạc người Pháp
+1948 - Roy Barnes, thống đốc Gruzia thứ 80
+1948 - César Gerónimo, vận động viên bóng chày người Dominica
+1948 - Dominique Sanda, nữ diễn viên người Pháp
+1950 - Bobby McFerrin, ca sĩ người Mỹ
+1950 - Jerry Zucker, người đạo diễn người Mỹ
+1952 - Douglas Adams, nhà văn người Anh (m. 2001)
+1953 - Bernie LaBarge, nhạc sĩ người Canada
+1955 - Nina Hagen, ca sĩ người Đức
+1956 - Rob Paulsen, diễn viên lồng tiếng người Mỹ
+1956 - Helen Rollason, nhà báo thể thao, người dẫn chương trình truyền hình người Anh (m. 1999)
+1957 - Lady Chablis, người dẫn chuyện giải trí người Mỹ
+1957 - Cheryl Lynn, ca sĩ người Mỹ
+1958 - Anissa Jones, nữ diễn viên người Mỹ (m. 1976)
+1958 - Flemming Rose, nhà báo người Đan Mạch
+1960 - Christophe Gans, đạo diễn phim người Pháp
+1961 - Elias Koteas, diễn viên người Canada
+1962 - Jeffrey Nordling, diễn viên người Mỹ
+1963 - Alex Kingston, nữ diễn viên người Anh
+1964 - Peter Berg, diễn viên, người đạo diễn, nhà sản xuất người Mỹ
+1964 - Shane Richie, diễn viên người Anh
+1965 - Nigel Adkins, ông bầu bóng đá người Anh
+1965 - Wallace Langham, diễn viên người Mỹ
+1965 - Laurence Llewelyn-Bowen, người dẫn chương trình truyền hình người Anh
+1967 - John Barrowman, diễn viên người Scotland
+1967 - Brad Carson, chính khách người Mỹ
+1969 - Terrence Howard, diễn viên người Mỹ
+1969 - Soraya, ca sĩ người Colombia (m. 2006)
+1970 - Delia Gallagher, nhà báo người Mỹ
+1971 - Martin Ručinský, vận động viên khúc côn cầu trên băng người Séc
+1973 - Martin Hiden, cầu thủ bóng đá người Áo
+1974 - Bobby Abreu, vận động viên bóng chày người Venezuela
+1975 - Eric the Midget, nhân vật truyền thanh nổi tiếng người Mỹ
+1976 - Thomas Gravesen, cầu thủ bóng đá người Đan Mạch
+1978 - Albert Luque, cầu thủ bóng đá người Tây Ban Nha
+1978 - Christopher Rice, tác gia người Mỹ
+1979 - Nguyễn Thúy Hiền, vận động viên Wushu
+1979 - Elton Brand, cầu thủ bóng rổ người Mỹ
+1979 - Fred Jones, cầu thủ bóng rổ người Mỹ
+1980 - Paul Scharner, cầu thủ bóng đá người Áo
+1980 - Dan Uggla, vận động viên bóng chày người Mỹ
+1981 - David Anders, diễn viên người Mỹ
+1981 - Lee Evans, cầu thủ bóng đá người Mỹ
+1981 - Paul Wall, ca sĩ nhạc Rapp người Mỹ
+1982 - Thora Birch, nữ diễn viên người Mỹ
+1982 - Lindsey McKeon, nữ diễn viên người Mỹ
+1984 - Marc-André Grondin, diễn viên người Canada
+1984 - Anna Tsuchiya, người mẫu, nữ diễn viên, ca sĩ người Nhật Bản
+1985 - Derek Schouman, cầu thủ bóng đá người Mỹ
+1985 - Nikolai Topor-Stanley, cầu thủ bóng đá người Úc
+1987 - Marc-Andre Gragnani, vận động viên khúc côn cầu trên băng người Canada
+1989 - Anton Yelchin, diễn viên người Nga
+1989 - Đặng Thị Ngọc Hân, Hoa hậu Việt Nam 2010
+
+
+== Mất ==
+222 - Elagabalus, hoàng đế người România
+1514 - Donato Bramante, kiến trúc sư người Ý (s. 1444)
+1602 - Emilio de' Cavalieri, nhà soạn nhạc người Ý
+1607 - Giovanni Maria Nanino, nhà soạn nhạc người Ý
+1722 - John Toland, nhà triết học người Ireland (s. 1670)
+1759 - John Forbes, tướng người Anh (s. 1710)
+1801 - Pavel I của Nga, Sa hoàng người Nga (s. 1754)
+1820 - Benjamin West, họa sĩ người Anh (s. 1738)
+1847 - Johnny Appleseed, người đi đầu trong lĩnh vực nhà nông học người Mỹ (s. 1774)
+1854 - Willard Richards, lãnh đạo tôn giáo người Mỹ (s. 1804)
+1863 - Sir James Outram, tòng nam tước, Anh tướng thứ 1 (s. 1803)
+1869 - Vladimir Odoevsky, nhà triết học người Nga (s. 1803)
+1874 - Charles Sumner, chính khách người Mỹ (s. 1811)
+1907 - Jean Casimir-Perier, chính khách người Pháp (s. 1847)
+1908 - Revd Benjamin Waugh, nhà hoạt động người Mỹ (s. 1839)
+1908 - Edmondo De Amicis, nhà văn, nhà báo, nhà thơ ngươig Ý (s. 1846)
+1920 - Julio Garavito Armero, nhà thiên văn người Colombia (s. 1865)
+1931 - F.W. Murnau, đạo diễn phim người Đức (s. 1888)
+1944 - Hendrik Willem van Loon, Mỹ sử gia người Đức (s. 1882)
+1955 - Alexander Fleming, nhà khoa học, giải thưởng Nobel người Scotland (s. 1881)
+1957 - Admiral Richard E. Byrd, nhà thám hiểm người Mỹ (s. 1888)
+1960 - Roy Chapman Andrews, nhà thám hiểm, người phiêu lưu người Mỹ (s. 1884)
+1967 - Geraldine Farrar, ca sĩ soprano người Mỹ (s. 1882)
+1969 - John Wyndham, tác gia người Anh (s. 1903)
+1970 - Erle Stanley Gardner, tiểu thuyết gia người Mỹ (s. 1889)
+1977 - Ulysses S. Grant IV, nhà địa chất người Mỹ (s. 1893)
+1977 - Alberto Rodriguez Larreta, người đua xe người Argentina (s. 1934)
+1978 - Claude François, ca sĩ người Pháp (s. 1939)
+1982 - Edmund Cooper, tác gia người Anh (s. 1926)
+1982 - Horace Gregory, nhà thơ người Mỹ (s. 1898)
+1986 - Sonny Terry, nhạc blues nhạc sĩ người Mỹ (s. 1911)
+1987 - Joe Gladwin, diễn viên người Anh (s. 1906)
+1989 - James Kee, chính khách người Mỹ (s. 1917)
+1989 - John J. McCloy, thư ký, bí thư chiến tranh Mỹ (s. 1895)
+1990 - Dean Horrix, cầu thủ bóng đá người Anh (s. 1961)
+1992 - Richard Brooks, đạo diễn phim người Mỹ (s. 1912)
+1993 - Dino Bravo, đô vật Wrestling chuyên nghiệp người Ý (s. 1949)
+1996 - Vince Edwards, diễn viên, người đạo diễn người Mỹ (s. 1928)
+1999 - Camille Laurin, nhà tâm thần học, chính khách Quebec (s. 1922)
+2002 - James Tobin, nhà kinh tế học, giải thưởng Nobel người Mỹ (s. 1918)
+2003 - Brian Cleeve, tác gia người Ireland (s. 1921)
+2005 - Nguyễn Hùng Trương, chủ nhân nhà sách Khai Trí và người bảo trợ Tập san Sử Địa (s. 1925)
+2006 - Bernie "Boom Boom" Geoffrion, vận động viên khúc côn cầu trên băng người Canada (s. 1931)
+2006 - Cựu Tổng thống Nam Tư Slobodan Milošević
+2007 - Betty Hutton, nữ diễn viên, ca sĩ người Mỹ (s. 1921)
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 4 là ngày thứ 101 trong mỗi năm thường (ngày thứ 102 trong mỗi năm nhuận). Còn 264 ngày nữa trong năm.
+
+
+== Sự kiện ==
+618 – Vũ Văn Hóa Cập lãnh đạo binh sĩ Kiêu Quả quân tiến hành binh biến, sát hại Tùy Dạng Đế tại Giang Đô.
+1803 – Ngoại trưởng Pháp Charles Talleyrand đề nghị bán toàn bộ lãnh thổ hạt Louisiana cho Hoa Kỳ.
+1814 – Napoléon Bonaparte từ bỏ ngôi và bị đày ải qua đảo Elba.
+1868 – Chế độ tướng quân bị thủ tiêu ở Nhật.
+1898 – Hiệp định Paris giữa Tây Ban Nha và Hoa Kỳ có hiệu lực, Hoa Kỳ giành lấy quyền kiểm soát Cuba, Puerto Rico, một phần Tây Ấn, Guam, Philippines.
+1908 – Tàu tuần dương SMS Blücher được hạ thủy, đây là tàu tuần dương bọc thép cuối cùng được Hải quân Đế quốc Đức chế tạo.
+1921 – Vương quốc Transjordan được thành lập.
+1951 – Chiến tranh Triều Tiên: Tổng thống Harry S. Truman cách chức tướng Douglas MacArthur khỏi Hàn Quốc.
+1970 – Tàu Apollo 13 được phóng lên.
+1979 – Nhà độc tài Uganda Idi Amin bị lật đổ.
+1980 – Công ước Liên Hiệp Quốc về Hợp đồng mua bán hàng hóa quốc tế được ký kết tại Wien, Áo.
+2001 – Phi hành đoàn bị cầm giữ thuộc máy bay EP-3E của Mỹ hạ cánh xuống đảo Hải Nam, Trung Quốc sau khi đụng độ với máy bay chiến đấu F-8 đã được thả ra.
+
+
+== Sinh ==
+1357 – Vua João I của Bồ Đào Nha (m. 1433)
+
+
+== Mất ==
+1887 - Phạm Bành, danh thần nhà Nguyễn, một trong những thủ lĩnh phong trào Cần Vương chống Pháp cuối thế kỷ 19 (s. 1827).
+
+
+== Ngày lễ và ngày kỷ niệm ==
+… 1993, 2004, 2015 … – Lễ Phục Sinh
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 5 là ngày thứ 131 (132 trong năm nhuận) trong lịch Gregory. Còn 234 ngày trong năm.
+
+
+== Sự kiện ==
+330 – Constantinus Đại đế quyết định đổi tên thành Byzantium thành Tân La Mã (Nova Roma), chính thức dời đô về thành phố này.
+1792 – Thuyền trưởng Robert Gray trở thành người da trắng đầu tiên được ghi chép là đi thuyền trên sông Columbia tại Bắc Mỹ.
+1924 – Hãng Mercedes-Benz thành lập khi Gottlieb Daimler và Karl Benz sáp nhập hai công ty riêng lại.
+1939 – Chiến tranh biên giới Xô-Nhật: Một đơn vị kị binh Mông cổ đi vào khu vực tranh chấp với Mãn Châu Quốc, khởi nguồn Chiến dịch Khalkhyn Gol.
+1946 – Tổ chức Dân tộc Mã Lai Thống nhất chính thức được thành lập tại Johor Bahru, với mục tiêu ban đầu là phản đối thành lập Liên hiệp Malaya.
+1949 – Israel gia nhập Liên Hiệp Quốc.
+1949 – Xiêm chính thức đổi quốc hiệu sang Thái Lan lần thứ nhì, quốc hiệu này được sử dụng liên tục cho đến nay.
+1994 – Nelson Mandela tuyên thệ nhậm chức tổng thống, trở thành tổng thống da đen đầu tiên của Nam Phi.
+1995 – Tại Thành phố New York, hơn 170 quốc gia quyết định mở rộng Hiệp ước không phổ biến vũ khí hạt nhân vô thời hạn và vô điều kiện.
+1997 – Trong trận đấu 6 ván, đại kiện tướng cờ vua Garry Kasparov bị máy tính Deep Blue đánh bại.
+1998 – Một sở đúc tiền Pháp sản xuất ra những đồng tiền chung châu Âu đầu tiên mà ngày nay chính là đồng euro.
+
+
+== Sinh ==
+1930 – Edsger Dijkstra, nhà khoa học máy tính Hà Lan (m. 2002)
+
+
+== Mất ==
+1812 - Spencer Perceval, thủ tướng Anh, Bô trưởng Bộ tài chính Anh (s. 1762)
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày của Mẹ tại nhiều quốc gia
+Ngày Kỹ thuật (Ấn Độ)
+Ngày Nhân quyền Cho Việt Nam (được Quốc hội Hoa Kỳ thông qua Nghị quyết của tổng thống Bill Clinton từ năm 1994 [1])
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 6 là ngày thứ 162 (163 trong năm nhuận) trong lịch Gregory. Còn 203 ngày trong năm.
+
+
+== Sự kiện ==
+884 – Tuyên Vũ tiết độ sứ Chu Toàn Trung ám sát bất thành Hà Đông tiết độ sứ Lý Khắc Dụng, khởi đầu xung đột 40 năm giữa hai bên.
+1776 – Quốc hội Lục địa lập Ủy ban gồm: Thomas Jefferson (tác giả Tuyên ngôn), John Adams, Benjamin Franklin, Roger Sherman, và Robert R. Livingston, để soạn bản Tuyên ngôn độc lập Hoa Kỳ.
+1775 – Sau hơn một năm bắt đầu trị vì, Louis XVI tiến hành nghi lễ đăng quang quốc vương Pháp tại Reims.
+1937 – Nguyên soái Mikhail Tukhachevsky cùng nhiều sĩ quan quân đội cấp cao khác của Liên Xô bị buộc tội âm mưu đảo chính và bị hành hình vào tối cùng ngày và ngày sau đó.
+1938 – Trận Vũ Hán bắt đầu và kết thúc vào 4 tháng sau với chiến thắng về phía lục quân đế quốc Nhật Bản. Đây là một trong những trận lớn nhất, lâu nhất và dữ dội nhất trong Chiến tranh Trung-Nhật.
+1944 – Thiết giáp hạm USS Missouri (BB-63) được đưa vào hoạt động, là thiết giáp hạm cuối cùng mà Hoa Kỳ chế tạo, và là nơi Nhật Bản ký vào văn kiện đầu hàng vô điều kiện.
+1940 – Chiến tranh thế giới thứ hai: Quân Anh tại Ai Cập vượt biên giới tấn công Libya thuộc Ý, khởi đầu Chiến dịch Sa mạc Tây.
+1963 – Tu sĩ Phật giáo Thích Quảng Đức tự thiêu bằng xăng tại Sài Gòn để phản đối tình trạng tôn giáo tại Việt Nam Cộng hòa.
+2009 – Manchester United chấp nhận một "đề nghị vô điều kiện với giá 80 triệu bảng" từ Real Madrid để được mua Cristiano Ronaldo.
+
+
+== Sinh ==
+1912 – Phạm Hùng, Thủ tướng Việt Nam (m. 1988)
+1984 - Vagner Love, cầu thủ bóng đá Brasil
+1985 - Anja Rubik, siêu mẫu Ba Lan
+
+
+== Mất ==
+1784 - Lê Quý Đôn, Bảng nhãn, nhà bác học thời Hậu Lê, Việt Nam (s. 1726).
+1903 - Alexander Obrenovich, vua của Serbia (s. 1876)
+1963 – Hòa thượng Thích Quảng Đức, tự thiêu tại Sài Gòn (s. 1897)
+2008 - Võ Văn Kiệt, Thủ tướng Việt Nam (s. 1922).
+2016 - Christina Grimmie, nữ ca sĩ người Mỹ (s. 1994)
+
+
+== Ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 7 là ngày thứ 192 (193 trong năm nhuận) trong lịch Gregory. Còn 173 ngày trong năm.
+
+
+== Sự kiện ==
+1405 – Trịnh Hòa lần đầu suất lĩnh thuyền đội xuất phát đi sứ các quốc gia ven bờ Thái Bình Dương và Ấn Độ Dương, sử xưng "Trịnh Hòa hạ Tây Dương".
+1914 – Chiến hạm USS Nevada (BB-36) của Hoa Kỳ được hạ thủy, đây là một cú nhảy vọt trong kỹ thuật chiến hạm hạng nặng.
+1921 – Cách mạng Ngoại Mông: Ngoại Mông Cổ một lần nữa tuyên bố độc lập khỏi Trung Quốc, thành lập chính phủ quân chủ lập hiến.
+1960 – Tiểu thuyết Giết con chim nhại của Harper Lee được phát hành, đây cũng là tiểu thuyết đầu taycủa bà.
+1977 – Martin Luther King được truy tặng Huân chương Tự do Tổng thống.
+1982 – Ý giành danh hiệu vô địch lần thứ ba tại World Cup 1982.
+1995 – Tổng thống Hoa Kỳ Bill Clinton và Thủ tướng Việt Nam Võ Văn Kiệt thông báo quyết định bình thường hóa quan hệ ngoại giao giữa hai quốc gia.
+1995 – Hơn 8.000 nam giới và trẻ em Bosnia (đa số là người Bosniak) bị giết chết trong vụ thảm sát Srebrenica dưới tay quân lính Serbia theo lệnh của Ratko Mladić tại Potočari gần tỉnh Srebrenica thuộc Bosna và Hercegovina vào gần cuối chiến tranh Bosnia.
+2010 – Đội tuyển Tây Ban Nha đánh bại đội tuyển Hà Lan trong trận chung kết, lần đầu tiên giành chức vô địch bóng đá thế giới.
+
+
+== Sinh ==
+Alfred Buchi (kỹ sư người Thuỵ Sĩ) phát minh Công nghệ tăng áp turbin
+1990 - David Henrie diễn viên nam người Mỹ.
+1990 - Caroline Wozniacki, vận động viên tennis người Đan Mạch.
+
+
+== Mất ==
+1949 - Giám mục Công giáo tiên khởi người Việt Gioan Baotixita Nguyễn Bá Tòng (sinh 1868)
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày dân số thế giới
+Ngày truyền thống Ngành Thú y Việt Nam
+Ngày Kính Thánh Biển Đức (Bênêđictô)
+
+
+== Tham khảo ==
+
+Ngày 11 tháng 9 là ngày thứ 254 (255 trong năm nhuận) trong lịch Gregory. Còn 111 ngày trong năm.
+
+
+== Sự kiện ==
+1708 – Karl XII của Thụy Điển dừng cuộc hành quân đi chinh phục Moskva bên ngoài Smolensk, đánh dấu điểm bước ngoặt trong Đại chiến Bắc Âu.
+1709 – Chiến tranh Kế vị Tây Ban Nha: Liên quân Anh-Áo-Hà Lan-Phổ giành thắng lợi trước quân Pháp trong trận Malplaquet.
+1792 – Cách mạng Pháp: Viên kim cương Hope cùng những châu báu vương thất Pháp khác bị đánh cắp trong tình hình hỗn loạn.
+1941 – Động thổ xây dựng Lầu Năm Góc, là trụ sở của Bộ Quốc phòng Hoa Kỳ.
+1961 – Văn phòng đầu tiên của Quỹ Quốc tế Bảo vệ Thiên nhiên được mở cửa tại Thụy Sĩ.
+1973 – Augusto Pinochet lãnh đạo một cuộc đảo chính tại Chile nhằm lật đổ tổng thống dân chủ Salvador Allende do nhân dân bầu ra.
+2001 – Các phần tử Al-Qaeda thực hiện các vụ tiến công tự sát nhằm vào các mục tiêu tại khu vực thành phố New York và Washington, D.C. tại Hoa Kỳ.
+2007 – Nga thử nghiệm Cha của các loại bom, loại vũ khí thông thường mạnh nhất tính đến thời điểm đó.
+
+
+== Sinh ==
+1940 – Nông Đức Mạnh, Nguyên Tổng Bí thư Đảng Cộng sản Việt Nam
+1973 – Tô Hữu Bằng, Diễn viên - Ca sĩ Đài Loan
+
+
+== Mất ==
+1973 – Salvador Allende, tổng thống Chile, bị giết trong cuộc đảo chính do Augusto Pinochet cầm đầu
+2003 – Anna Lindh, Bộ trưởng Ngoại giao Thụy Điển, bị ám sát tại một khu phố ở Stockholm; bà Lindh nằm trong nhóm chính quyền chống chuyện đem đồng Euro vào Thụy Điển
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+1114 Lorraine là một tiểu hành tinh vành đai chính bay quanh Mặt Trời. Nó được phát hiện bởi Alexandre Schaumasse ngày 17 tháng 11 năm 1928 ở Nice, Pháp. It was independently discovered a day later bởi L. Volta ở Pino Torinese, Ý. Tên ban đầu của nó là 1928 WA. Nó được đặt theo tên the region và former duchy in northeastern France, a remnant of the medieval kingdom Lotharingia.
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 1 là ngày thứ 12 trong lịch Gregory. Còn 353 ngày trong năm (354 ngày trong năm nhuận).
+
+
+== Sự kiện ==
+1369 – Trần Nhật Lễ đầu độc giết chết Hiến Từ Thái hậu của nhà Trần, tức ngày 14 tháng 12 năm Kỷ Dậu.
+1528 – Gustav I của Thụy Điển lên ngôi vua Thụy Điển.
+1554 – Bayinnaung đăng quang quốc vương tại Bago.
+1871 – Chiến tranh Pháp-Phổ: Trận Le Mans kết thúc với thắng lợi của quân Phổ.
+1872 – Yohannes IV đăng quang hoàng đế của Ethiopia.
+1893 – Tổng thống Pháp Sadi Carnot ra sắc lệnh xây dựng một cây cầu mới bắc qua sông Seine tại Paris, tức cầu Mirabeau.
+1898 – Itō Hirobumi bắt đầu nhiệm kỳ thứ ba làm Thủ tướng Nhật Bản.
+1945 – Chiến tranh thế giới thứ hai: Quân đội Liên Xô bắt đầu tiến hành Chiến dịch Tây Carpath chống quân đội Đức Quốc xã tại lãnh thổ nay thuộc Slovakia và Ba Lan.
+1964 – Quân nổi dậy đứng đầu bởi John Okello đã lật đổ quốc vương Jamshid bin Abdullah, kết thúc 200 năm thống trị của người Ả Rập tại Zanzibar.
+2005 – Tàu vũ trụ Deep Impact được phóng từ mũi Canaveral, Florida, Hoa Kỳ trên một tên lửa Delta II.
+2010 – Động đất ở Haiti với độ lớn 7,0 Mw khiến hơn hai trăm nghìn người thiệt mạng.
+
+
+== Sinh ==
+1580 – Johan Baptista van Helmont, nhà hóa học và thầy thuốc người Bỉ (m. 1644)
+1721 – Công tước Ferdinand xứ Braunschweig, nguyên soái Phổ (m. 1792)
+1729 – Edmund Burke, chính trị gia và triết gia dân tộc Ireland tại Anh Quốc (m. 1797)
+1783 – Erik Gustaf Geijer, nhà văn người Thụy Điển (m. 1847)
+1817 – Karl von Schmidt, tướng lĩnh người Phổ (m. 1875)
+1833 – Karl Eugen Dühring, triết gia, nhà kinh tế học người Đức (m. 1921)
+1852 – Joseph Joffre, Thống chế Pháp (m. 1931)
+1863 – Svāmī Vivekānanda, triết gia người Ấn Độ (m. 1902)
+1876 – Jack London, tác gia người Mỹ (m. 1916)
+1893 – Mikhail Iosifovich Gurevich, nhà thiết kế máy bay người Liên Xô, tức 31 tháng 12 năm 1892 theo lịch Julius (m. 1976)
+1893 – Hermann Göring, chính trị gia người Đức (m. 1946)
+1899 – Paul Hermann Müller, nhà hóa học Thụy Sĩ, nhận Giải thưởng Nobel
+1903 – Igor Vasilyevich Kurchatov, nhà vật lý học người Liên Xô, tức 30 tháng 12 năm 1902 theo lịch Julius (m. 1960)
+1907 – Sergey Pavlovich Korolyov, kỹ sư người Liên Xô, tức 30 tháng 12 năm 1906 theo lịch Julius (m. 1966)
+1915 – Vadim Sergeevich Shefner, thi nhân người Liên Xô, tức ngày 30 tháng 12 năm 1914 theo lịch Julius (m. 2002)
+1915 – Ruth Hurmence Green, nhà văn, nhà báo người Mỹ (m. 1980)
+1929 – Alasdair MacIntyre, triết gia người Anh Quốc
+1930 – Phạm Tuyên, nhạc sĩ người Việt Nam
+1932 – Nguyễn Quang Sáng, nhà văn người Việt Nam
+1942 – Michel Mayor, nhà vật lý học thiên thể người Thụy Sĩ
+1944 – Joe Frazier, võ sĩ quyền Anh người Mỹ (m. 2011)
+1949 – Murakami Haruki, tác gia người Nhật Bản
+1949 – Ottmar Hitzfeld, cầu thủ, huấn luyện viên bóng đá người Đức
+1956 – Marie Colvin, nhà báo người Mỹ (m. 2012)
+1956 – Nikolai Ivanovich Noskov, một ca sĩ người Nga
+1958 – Hồ Trọng Ngũ, sĩ quan công an người Việt Nam
+1963 – Shin Kyung-sook, nhà văn người Hàn Quốc
+1967 – Inoue Takehiko, mangaka người Nhật Bản
+1972 – Lê Thị Diễm Thúy, nhà văn người Việt-Mỹ
+1973 – Hande Yener, ca sĩ người Thổ Nhĩ Kỳ
+1974 – Thủy Tiên, ca sĩ người Việt-Mỹ
+1978 – Kim Sa Rang, diễn viên người Hàn Quốc
+1979 – Ngô Lan Hương, kỳ thủ cờ tướng người Việt Nam
+1983 – Thanh Bùi, ca sĩ người Úc-Việt
+1985 – Yohana Cobo, diễn viên người Tây Ban Nha
+1986 – Pablo Daniel Osvaldo, cầu thủ bóng đá người Argentina-Ý
+1987 – Naya Rivera, diễn viên và ca sĩ người Mỹ
+1989 – Trương Quỳnh Anh, ca sĩ, diễn viên người Việt Nam
+1991 – Pixie Lott, Ca sĩ, vũ công, diễn viên người Anh
+1992 – Ishak Belfodil, cầu thủ bóng đá người Algeria
+1993 – Zayn Malik, ca sĩ người Anh-Pakistan
+1993 – D.O., thành viên nhóm nhạc EXO người Hàn Quốc
+
+
+== Mất ==
+1370 – Hiến Từ Thái hậu, Thái hậu nhà Trần Việt Nam
+1519 – Maximilian I, hoàng đế của Thánh chế La Mã (s. 1459)
+1519? – Vasco Núñez de Balboa, nhà thám hiểm, tướng lĩnh người Tây Ban Nha (s. 1475)
+1665 – Pierre de Fermat, nhà toán học và luật gia người Pháp (s. 1601)
+1759 – Anne, công chúa Hà Lan (s. 1709)
+1875 – Ái Tân Giác La Tái Thuần, tức Đồng Trị Đế, hoàng đế của triều Thanh, tức 5 tháng 12 năm Giáp Tuất
+1885 – August, thành viên vương thất Württemberg, tướng lĩnh Württemberg-Phổ (s. 1813)
+1909 – Hermann Minkowski, nhà toán học, vật lý học ngời Ba Lan-Đức (s. 1864)
+1942 – Vladimir Mikhailovich Petlyakov, kỹ sư hàng không người Liên Xô (s. 1891)
+1976 – Agatha Christie, tác gia người Anh (s. 1890)
+1995 – Hoàng Minh Giám, chính trị gia người Việt Nam (s. 1904)
+1997 – Charles Brenton Huggins, thầy thuốc và nhà sinh lý học người Canada-Mỹ, đoạt giải Nobel (s. 1901)
+2002 – Cyrus Vance, luật sư và chính trị gia người Mỹ (s. 1917)
+2003 – Leopoldo Galtieri, tướng lĩnh và chính trị gia người Argentina, tổng thống của Argentina (s. 1926)
+2003 – Maurice Gibb, ca sĩ-người viết ca khúc người Anh (Bee Gees) (s. 1949)
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 10 là ngày thứ 285 (286 trong năm nhuận) trong lịch Gregory. Còn 80 ngày trong năm.
+
+
+== Sự kiện ==
+1492 – Cristoforo Colombo cùng đoàn thám hiểm của mình cập bờ Bahamas, nhưng nhà thám hiểm tưởng lầm rằng mình đến được Ấn Độ.
+1810 – Lễ hội tháng Mười, hay Oktoberfest, được tổ chức lần đầu tiên khi vương thất Bayern mời thị dân München tham dự hôn lễ của Thái tử Ludwig và Thái tử phi Therese.
+1822 – Pedro I được tuyên bố là hoàng đế đầu tiên của đế quốc Brasil mới độc lập từ Bồ Đào Nha.
+1901 – Tổng thống Theodore Roosevelt chính thức đổi tên "Đại lâu hành chính" thành Nhà Trắng.
+1929 – Công ước Warszawa được ký kết, quy định về trách nhiệm bồi thường trong vận tải quốc tế của hãng hàng không.
+1931 – Tượng Chúa Kitô Cứu Thế tại thành phố Rio de Janeiro, Brasil được khánh thành sau chín năm xây dựng.
+1979 – Ghi nhận được áp suất khí quyển thấp kỷ lục trên toàn cầu là 87,0 kPa, xuất hiện tại Tây Thái Bình Dương trong Bão Tip khi nó nằm cách Guam khoảng 840 km về phía tây-tây bắc.
+1999 – Pervez Musharraf đoạt lấy quyền lực tại Pakistan từ Nawaz Sharif thông qua một cuộc đảo chính không đổ máu.
+
+
+== Sinh ==
+1240 – Trần Thánh Tông, Hoàng đế thứ hai của nhà Trần, Việt Nam (m. 1290)
+1687 – Sylvius Leopold Weiss, nghệ sĩ đàn luýt và nhà soạn nhạc người Đức (m. 1750)
+1865 – Arthur Harden, nhà hoá sinh người Anh từng đoạt giải Nobel (m. 1940)
+1872 – Ralph Vaughan Williams, nhà soạn nhạc người Anh (m. 1958)
+1875 – Aleister Crowley, nhà tiên tri (tự phong), nhà thơ người Anh (m. 1947)
+1891 – Edith Stein, triết gia, nữ tu sĩ Công giáo người Đức (m. 1942)
+1896 – Eugenio Montale, nhà thơ, dịch giả người Ý từng đoạt giải Nobel (m. 1981)
+1921 – Art Clokey, nhà sản xuất, nhà viết kịch, diễn viên lồng tiếng, người tạo ra Gumby (m. 2010)
+1934 – Richard Meier, kiến trúc sư người Mỹ
+1935 – Luciano Pavarotti, ca sĩ opera giọng nam cao, diễn viên người Ý (m. 2007)
+1947 – Lâm Tử Tường, ca sĩ kiêm sáng tác, diễn viên người Hong Kong
+1951 – Ed Royce, doanh nhân, chính khách người Mỹ
+1956 - Trần Đại Quang, Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam
+1963 – Kon Satoshi, đạo diễn hoạt họa, viết kịch người Nhật (m. 2010)
+1968 – Hugh Jackman, diễn viên, ca sĩ, nhà sản xuất người Úc
+1969 – Željko Milinovič, cầu thủ bóng đá người Slovenia
+1983 – Alex Brosque, cầu thủ bóng đá người Úc
+1992 – Josh Hutcherson, diễn viên, nhà sản xuất người Mỹ
+
+
+== Mất ==
+1870 – Robert E. Lee, sĩ quan quân đội Mỹ (s. 1807)
+1924 – Anatole France, nhà báo, nhà văn, nhà thơ người Pháp từng nhận giải Nobel (s. 1844)
+1965 – Paul Hermann Müller, nhà hoá học người Thuỵ Sĩ từng nhận giải Nobel (s. 1899)
+1971 – Dean Acheson, luật gia, chính khách Mỹ, Bộ trưởng Ngoại giao Hoa Kỳ thứ 51 (s. 1893)
+1997 – John Denver, ca sĩ kiêm sáng tác, diễn viên người Mỹ (s. 1943)
+1998 – Matthew Shepard, sinh viên Mỹ, nạn nhân của một vụ giết người (s. 1976).
+2007 – Kisho Kurokawa, kiến trúc sư Nhật Bản, người thiết kế Tháp Nakagin Capsule (s. 1934)
+2011 – Hồ Thị Bi, "Bà Năm chính sách", nữ chỉ huy quân sự của Việt Nam trong Kháng chiến chống Pháp (s. 1916)
+2011 – Dennis Ritchie, nhà khoa học máy tính người Mỹ, người tạo ra ngôn ngữ lập trình C (s. 1941)
+
+
+== Những ngày lễ và kỷ niệm ==
+Lễ thánh, lễ bổn mạng của Kitô giáo:
+Chân Phước Louis Brisson
+Đức Mẹ Cột Trụ
+Đức Mẹ Aprecida
+Edith Cavell và Elizabeth Fry (Anh giáo)
+Thánh Heribert thành Cologne
+Thánh Wilfrid thành Ripon
+Các lễ Chính Thống giáo phương Đông.
+
+Các sự kiện kỷ niệm ngày Columbo tìm ra Châu Mỹ:
+Ngày Các nền văn hóa (Costa Rica).
+Ngày châu Mỹ (Belize).
+Ngày Columbo (Honduras).
+Ngày Dân tộc (El Salvador và Uruguay).
+Ngày Khám phá châu Mỹ (México).
+Ngày Phản kháng của người bản địa (Venezuela).
+Ngày Sắc tộc Hispanic hay Ngày Lễ Quốc gia Tây Ban Nha, và Ngày Không lực (Tây Ban Nha).
+Ngày Tôn trọng Đa dạng Văn hóa (Argentina).
+
+Ngày Độc lập ở Guinea Xích Đạo, khi nước này giành độc lập từ Tây Ban Nha năm 1968.
+Ngày Khám phá châu Mỹ và Ngày Thanh niên Quốc gia (Bahamas).
+Ngày Ngôn ngữ Tây Ban Nha (Liên Hiệp Quốc).
+Ngày quốc gia công khai thiên hướng tình dục (Vương Quốc Liên Hiệp Anh và Bắc Ireland).
+Ngày Trẻ em (Brasil).
+Ngày Tự do tư tưởng (Hoa Kỳ).
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 11 là ngày thứ 316 (317 trong năm nhuận) trong lịch Gregory. Còn 49 ngày trong năm.
+
+
+== Sự kiện ==
+969 – Hoàng đế Đông La Mã Nikephoros II Phokas bị ám sát bởi vợ là Theophano và người tình của bà là Ioannes I Tzimiskes.
+1028 – Nữ hoàng Đông La Mã tương lai Zoë được phong làm hoàng hậu của Romanos III Argyros.
+1893 - Hiệp ước Đường Durand được ký giữa hai quốc gia ngày nay là Pakistan và Afghanistan - Đường Durand đã được quốc tế công nhận là đường biên giới giữa hai quốc gia chị em này.
+1912 – Xác của nhà thám hiểm người Anh Robert Falcon Scott và những đồng đội của ông được tìm thấy tại Nam Cực, 8 tháng sau thất bại của cuộc thám hiểm Terra Nova dẫn đến cái chết của họ trên đường về.
+1918 - Áo trở thành một nước cộng hòa.
+1923 - Phiên bản đầu tiên của Quốc kỳ Liên Xô được thông qua.
+1927 – Lev Trotsky bị trục xuất khỏi Đảng Cộng sản Liên Xô, dọn đường cho những cuộc trục xuất hàng loạt những người đối lập tại Liên Xô vào đầu năm sau.
+1936 - Ngày 12-11-1936, hơn 10 nghìn công nhân mỏ than Cẩm Phả đã giành được thắng lợi sau một tuần bãi công, đấu tranh buộc chủ mỏ phải tǎng lương giảm giờ làm.
+1936 – Cầu qua vịnh Oakland-San Francisco bắc qua Vịnh San Francisco nối hai thành phố San Francisco và Oakland của Hoa Kỳ bắt đầu được đưa vào sử dụng.
+1942 – Chiến tranh thế giới thứ hai: Bắt đầu Hải chiến Guadalcanal tại quần đảo Solomon giữa quân Đồng Minh và quân Nhật Bản.
+1948 - Tại Tokyo, một tòa án quốc tế về tội ác chiến tranh tuyên án bảy sĩ quan và viên chức Nhật Bản tử hình, bao gồm tướng Hideki Tojo, vì vai trò của họ trong Chiến tranh Thế giới thứ Hai.
+1970 – Xoáy thuận Bhola đổ bộ tại bờ biển của Đông Pakistan, trở thành xoáy thuận nhiệt đới gây thiệt hại nhân mạng cao nhất trong lịch sử.
+1971 - Chiến tranh Việt Nam: Như một phần của Việt Nam hóa Chiến tranh, Tổng thống Hoa Kỳ Richard M. Nixon đặt 1 tháng 2 năm 1972 là thời hạn chót để rút 45.000 quân Hoa Kỳ troops khỏi Việt Nam.
+1979 - Khủng hoảng Con tin Iran: Đáp lại tình hình bắt cóc con tin tại Tehran, Tổng thống Hoa Kỳ Jimmy Carter ra lệnh dừng nhập khẩu dầu mỏ từ Iran vào Hoa Kỳ.
+1980 – Tàu thăm dò không gian Voyager 1 của NASA tiếp cận gần nhất với Sao Thổ và có được những bức ảnh đầu tiên về vành đai của hành tinh này.
+1982 - Tại Liên Xô, Yuri Andropov trở thành tổng bí thư của Đảng Cộng sản Liên Xô, kế nhiệm Leonid I. Brezhnev.
+1998 - Phó Tổng thống Hoa Kỳ Al Gore ký tượng trưng vào Nghị định thư Kyoto.
+1990 – Hoàng thái tử Akihito tiến hành lễ tức vị tại Hoàng Cư ở Tokyo, chính thức trở thành Thiên hoàng thứ 125 của Nhật Bản.
+2014 – Phi thuyền Rosetta lần đầu tiên đổ bộ lên sao chổi 67P/Churyumov-Gerasimenko. Lần đầu tiên đổ bộ thành công lên một sao chổi.
+
+
+== Sinh ==
+1840 - Auguste Rodin, họa sĩ người Pháp
+Tôn Dật Tiên
+1948 - Trần Thu Hà, Nhà giáo Nhân dân, Nghệ sĩ Nhân dân, nghệ sĩ dương cầm Việt Nam
+1980 - Ryan Gosling, diễn viên người Canada
+
+
+== Mất ==
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 6 là ngày thứ 163 (164 trong năm nhuận) trong lịch Gregory. Còn 202 ngày trong năm.
+
+
+== Sự kiện ==
+618 – Lý Uyên buộc Tùy Cung Đế Dương Hựu phải thiện vị
+1117 – Khang vương Triệu Cấu đăng cơ làm hoàng đế tại Ứng Thiên phủ, kiến lập chính quyền Nam Tống
+1560 – Thời kỳ Chiến Quốc: Oda Nobunaga đánh bại Imagawa Yoshimoto trong trận Okehazama tại địa phận tỉnh Aichi ngày nay.
+1864 - Kết thúc Trận Cold Harbor trong thời Nội chiến Hoa Kỳ
+1898 - Tướng Emilio Aguinaldo tuyên bố Philippines độc lập sau 300 năm bị Tây Ban Nha cai trị
+1942 – Anne Frank được cha tặng cho một tập vở nhân kỷ niệm sinh nhật thứ 13 của cô, cô quyết định dùng nó để viết nhật ký.
+1945 - Khâm sai Bắc Bộ Phan Kế Toại ra nghị định đổi tên Trường Trung học Bảo hộ ở Hà Nội thành Trường Quốc lập Trung học Chu Văn An
+1965 - Máy bay của không quân Mỹ ném bom Trại điều dưỡng bệnh phong Quỳnh Lập (Nghệ An)
+1968 - Đại hội đồng Liên hiệp quốc đã thông qua hiệp ước cấm phổ biến vũ khí hạt nhân và kêu gọi các nước phê chuẩn hiệp ước này
+1969 - Quốc hội và Chính phủ Việt Nam Dân chủ Cộng hoà ra tuyên bố về việc thành lập Chính phủ Cách mạng lâm thời Cộng hoà miền Nam Việt Nam
+1978 - Nhật Bản xảy ra động đất ngoài khơi Miyagi
+1979 - Thượng viện Hoa Kỳ bỏ phiếu chấm dứt cấm vận kinh tế đối với Zimbabwe Rhodesia
+1987 – Chiến tranh Lạnh: Trước Cổng Brandenburg, Tổng thống Hoa Kỳ Ronald Reagan công khai thách thức Tổng Bí thư Đảng Cộng sản Liên Xô Mikhail Gorbachyov phá đổ Bức tường Berlin.
+1991 - Liên bang Nga tuyên bố chủ quyền quốc gia của mình. Sau đó, ngày 19/08, Liên Xô tan rã
+1994 - Khởi hành chuyến bay đầu tiên của chiếc Boeing 777 do hãng Boeing của Hoa Kỳ chế tạo
+1996 - Bangladesh tổ chức bầu cử quốc hội tự do
+2005 - Tại Iran bắt đầu xảy ra Vụ đánh bom Ahvaz
+2014 - Khai mạc World Cup 2014 tại thành phố Sao Paulo, Brasil
+2016 - Xả súng tại hộp đêm Pulse dành cho người đồng tính ở Orlando,Florida, khiến 50 người chết và 53 người bị thương
+
+
+== Sinh ==
+1107 - Tống Cao Tông, hoàng đế nhà Tống
+1854 - George Eastman, người sáng lập công ty Eastman Kodak
+1892 - Djuna Barnes, nữ nhà văn Mỹ
+1908 - Otto Skorzeny, Trung tá Đức Quốc xã
+1921 - Phạm Thế Ngũ, nhà giáo, nhà nghiên cứu Văn học Việt Nam
+1924 - George Herbert Walker Bush, tổng thống thứ 41 của Hoa Kỳ
+1927 - Johanna Spyri, nữ nhà văn Thuỵ Sĩ
+1927 - Đỗ Quang Thắng, nguyên Uỷ viên Bộ Chính trị, bí thư Trung ương Đảng, chủ nhiệm Uỷ ban kiểm tra Trung ương Đảng Cộng sản Việt Nam
+1929 - Anne Frank, nạn nhân Phát-xít Đức, tác giả Nhật ký Anne Frank
+1937 - Vladimir Igorevich Arnold, nhà toán học Liên Xô
+1942 - Trần Thiện Thanh, cố nhạc sĩ, ca sĩ, hạ sĩ quan Việt Nam Cộng hòa
+1953 - Nguyễn Thiện Nhân, phó thủ tướng Việt Nam
+1957 - Hà Huy Thông, phó chủ nhiệm Uỷ ban Đối ngoại của Quốc hội Việt Nam
+1960 - Dannavan Morrison, cựu vận động viên cricket người Bahamas
+1972 - Hồ Thị Cẩm Đào, một nữ chính khách Việt Nam
+1972 - Inger Miller, nữ vận động viên điền kinh Mỹ
+1973 - Christian Vieri, cầu thủ Ý
+1973 - Daron Rahlves, vận động viên chạy ski Mỹ
+1979 - Diego Milito, cầu thủ bóng đá Argentina
+1980 - Jerri Ariel Farias Hahn, cầu thủ Brazil
+1981 - Nora Tschirner, nữ diễn viên Đức
+1981 - Klemen Lavric, cầu thủ Slovenia
+1982 - Andrea Wolf, cầu thủ bóng đá Đức
+1983 - Anja Rubik, người mẫu Ba Lan
+1983 - Christine Sinclair, cầu thủ Canada
+1985 - Dave Franco, diễn viên Mỹ
+1985 - Tasha-Ray Evin, nhạc sĩ Canada
+1987 - Abbey Lee Kershaw, người mẫu Australia
+1987 - Paul Janes, cầu thủ Đức
+1993 - Kim Kwang Yeon, nam ca sĩ Hàn Quốc, thành viên nhóm nhạc Led Apple
+
+
+== Mất ==
+1972 - Ludwig von Bertalanffy, nhà sinh vật học Áo
+1981 - Mahmoud Fawzi, thủ tướng Ai Cập
+1981 - Anton Freiherr von Aretin, chính trị gia Đức
+1981 - Harry Harlow, nhà tâm lý học Mỹ
+1982 - Otto Brunner, nhà sử học Áo
+1982 - Karl von Frisch, nhà sinh vật học, nhà động vật học từng nhận giải Nobel.
+1985 - Dominique Laffin, nữ diễn viên Pháp
+1985 - Helmuth Plessner, triết gia Đức
+1988 - Marcel Poot, nhà soạn nhạc Bỉ
+1990 - George Meistermann, hoạ sĩ Đức
+1995 - Arturo Benedetti Michelangeli, nghệ sĩ dương cầm Ý
+1997 - Bulat Shalvovich Okudzhava, thi sĩ, nhà soạn nhạc Nga
+2002 - Bill Blass, nhà thiết kế thời trang Mỹ
+2012 - Elinor Ostrom, nhà khoa học chính trị người Mỹ, phụ nữ đầu tiên đoạt giải Nobel Kinh tế
+2013 - Kimura Jiroemon, cụ ông thọ nhất từ trước đến nay trong lịch sử thế giới
+
+
+== Ngày lễ và kỷ niệm ==
+Ngày quốc khánh Liên bang Nga.
+Ngày quốc khánh Philippines.
+Ngày Valentine của Brasil, (ngày lễ tình nhân Dia dos Namorados).
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 8 là ngày thứ 224 (225 trong năm nhuận) trong lịch Gregory. Còn 141 ngày trong năm.
+
+
+== Sự kiện ==
+30 TCN – Quân chủ cuối cùng của triều đại Ptolemaios là Cleopatra VII Philopator tự tử, được cho là bằng cách để rắn độc cắn.
+1099 – Thập tự quân giành được chiến thắng trước quân của vương triều Fatima trong trận Ascalon, đây thường được xem là trận chiến cuối cùng của Cuộc thập tự chinh thứ nhất.
+1211 - Tây Hạ Tương Tông Lý An Toàn bị cháu là Lý Tuân Húc lật đổ, Lý Tuân Húc trở thành hoàng đế thứ 8 của Tây Hạ, tức Tây Hạ Thần Tông
+1759 - Chiến tranh Bảy năm: Nhà vua nước Phổ Friedrich II Đại Đế bị đại bại trước quân Nga trong trận đánh tại Kunersdorf.
+1877 – Nhà thiên văn học người Mỹ Asaph Hall khám phá ra Deimos, vệ tinh nhỏ hơn trong số hai vệ tinh của Sao Hỏa.
+1898 – Hoa Kỳ và Tây Ban Nha ký kết một hiệp định đình chiến tại Washington D.C, kết thúc Chiến tranh Tây Ban Nha-Mỹ.
+1985 – Chuyến bay 123 của Japan Airlines đâm vào sườn núi ở tỉnh Gunma, Nhật Bản, khiến 520 người thiệt mạng, trở thành thảm họa hàng không đơn lẻ tồi tệ nhất.
+2000 – Tàu ngầm K-141 Kursk của Hải quân Nga phát nổ và chìm xuống biển Barents trong một cuộc tập trận, khiến 118 thủy thủ thiệt mạng.
+2004 – Lý Hiển Long tuyên thệ nhậm chức thủ tướng thứ ba của Singapore.
+
+
+== Sinh ==
+
+
+== Mất ==
+30 TCN - Cleopatra VII Philopator, Nữ hoàng Ai Cập, thường được gọi ngắn gọn là Cleopatra tự sát.
+545 - Phạm Tu, danh tướng, công thần khai quốc nhà Tiền Lý Việt Nam (s. 476)
+2014 - Lauren Bacall, diễn viên Mỹ gốc Do Thái (sinh 1924)
+
+
+== Những ngày lễ và kỷ niệm ==
+Ngày Sân khấu dân gian Việt Nam (âm lịch)
+Ngày Quốc tế Thanh Thiếu niên (International Youth Day) của LHQ
+
+
+== Tham khảo ==
+
+Ngày 12 tháng 9 là ngày thứ 255 (256 trong năm nhuận) trong lịch Gregory. Còn 110 ngày trong năm.
+
+
+== Sự kiện ==
+1683 – Liên quân Thần thánh gồm Ba Lan-La Mã Thần thánh và đồng minh giành thắng lợi quyết định trước đế quốc Ottoman trong trận Viên.
+1784 – Thuyền buôn trà Scarborough của Công ty Đông Ấn Anh bị đắm tại một bãi đá trên biển Đông, bãi đá sau đó được đặt theo tên thuyền.
+1890 – Harare được những người định cư thành lập, nay là thủ đô của Zimbabwe.
+1942 – Chiến tranh thế giới thứ hai: Mở màn trận chiến đồi Edson trên đảo Guadalcanal giữa quân Đồng Minh và quân Nhật Bản.
+1959 – Liên Xô phóng tàu vũ trụ Luna 2 lên Mặt Trăng từ sân bay vũ trụ Baykonur, Kazakhstan.
+1982 – Một tuần trước kỷ niệm sinh nhật thứ 65 của mình, võ sĩ người Mexico El Santo thi đấu trận cuối cùng trong sự nghiệp.
+1990 – Hai nước Đức và bốn cường quốc ký kết Hiệp ước 2 + 4 tại Moskva, mở đường cho tái thống nhất nước Đức.
+2005 – Hong Kong Disneyland được mở cửa tại đảo Đại Nhĩ Sơn, Hồng Kông.
+2013 – Tàu không gian Voyager 1 chính thức ra khỏi Hệ Mặt Trời sau 35 năm kể từ ngày phóng lên vũ trụ.
+
+
+== Sinh ==
+1921 – Lưu Hữu Phước, một trong những nhạc sĩ tiên phong của tân nhạc Việt Nam (m. 1989)
+1986 - Emmy Rossum, ca sĩ và nhạc sĩ người Mỹ
+1994 - Rap Monster, thành viên nhóm nhạc BTS
+
+
+== Mất ==
+984 – Phạm Cự Lạng, Đại tướng đời Đinh Tiên Hoàng (s. 944)
+1989 - Vũ Khắc Khoan, nhà viết kịch Việt Nam, sinh năm 1917
+
+
+== Những ngày lễ và kỷ niệm ==
+
+
+== Tham khảo ==
+
+Năm 1271 là một năm trong lịch Julius.
+
+
+== Sự kiện ==
+
+
+== Sinh ==
+
+
+== Mất ==
+
+
+== Tham khảo ==
+
+Năm 1281 là một năm trong lịch Julius.
+
+
+== Sự kiện ==
+
+
+== Sinh ==
+
+
+== Mất ==
+
+
+== Tham khảo ==
+
+Ngày 13 tháng 1 là ngày thứ 13 trong lịch Gregory. Còn 352 ngày trong năm (353 ngày trong năm nhuận).
+
+
+== Sự kiện ==
+827 – Lý Ngang tức hoàng đế vị, tức Đường Văn Tông, ngày Ất Tị (12) tháng 12 năm Bính Ngọ.
+888 – Eudes, Bá tước xứ Paris trở thành Quốc vương của Người Frank.
+1822 – Quốc hội khóa đầu của Hy Lạp thông qua thiết kế Quốc kỳ Hy Lạp.
+1898 – Nhà văn Émile Zola đăng thư ngỏ J'accuse trên báo L'Aurore, phanh phui vụ bê bối Dreyfus, gây ra một cuộc xung đột chính trị-xã hội nghiêm trọng trong nền Đệ tam cộng hòa Pháp.
+1934 – Cấp bậc phó tiến sĩ được thiết lập tại Liên Xô.
+1940 – Chiến tranh thế giới thứ hai: Chiến đấu cơ Yakovlev Yak-1 của Liên Xô tiến hành chuyến bay đầu tiên
+1942 – Chiến tranh thế giới thứ hai: Một phi công người Đức trở thành người đầu tiên thử nghiệm ghế phóng trên một chiếc máy bay tiêm kích phản lực Heinkel He 280.
+1942 – Henry Ford được cấp bằng sáng chế một chiếc ô tô được làm bằng nhựa, nhẹ hơn 30% so với ô tô thông thường.
+1945 – Chiến tranh thế giới thứ hai: Quân đội Liên Xô mở màn Chiến dịch Đông Phổ chống quân đội Đức.
+1951 – Chiến tranh Đông Dương: Quân đội Nhân dân Việt Nam bắt đầu tiến công quân Liên hiệp Pháp tại khu vực Vĩnh Yên, song buộc triệt thoái vài ngày sau đó.
+1992 – Vườn quốc gia Cát Tiên nằm trên địa bàn ba tỉnh Đồng Nai, Bình Phước và Lâm Đồng do Chủ tịch Hội đồng Bộ trưởng Việt Nam Võ Văn Kiệt ra nghị quyết thành lập
+2012 – Tàu du lịch Costa Concordia gặp nạn ngoài khơi bờ biển Ý, khiến 31 người thiệt mạng và 1 người mất tích.
+
+
+== Người sinh ==
+1777 – Élisa Bonaparte, em của Napoléon Bonaparte (m. 1820)
+1832 – Horatio Alger, tác gia người Mỹ (m. 1899
+1833 – Alfred von Keßler, tướng lĩnh Phổ (m. 1907)
+1864 – Wilhelm Wien, nhà vật lý học người Đức, đoạt giải Nobel (m. 1928)
+1878 – Trần Quýnh Minh, quân phiệt người Trung Quốc, tức 11 tháng 12 năm Đinh Sửu (m. 1933)
+1889 – Lev Zakharovich Mekhlis, chính trị gia Liên Xô, tức 1 tháng 1 theo lịch Julius (m. 1953)
+1927 – Sydney Brenner, nhà sinh vật học người Nam Phi, đoạt giải Nobel
+1932 – Lý Hương Cầm, diễn viên người Trung Quốc
+1934 – Robin Milner, nhà khoa học máy tính người Anh Quốc (m. 2010)
+1955 – Huh Jung-Moo, cầu thủ và huấn luyện viên bóng đá người Hàn Quốc
+1957 – Thôi Thế An, chính trị gia người Ma Cao
+1961 – Julia Louis, diễn viên người Mỹ
+1969 – Suzumoto Yūichi, tiểu thuyết gia người Nhật Bản
+1977 – Orlando Bloom, diễn viên người Anh Quốc
+1982 – Barri Griffiths, đô vật người Anh Quốc
+1984 – Hirayama Aya, diễn viên người Nhật Bản
+1987 – Lee Seung Gi, ca sĩ và diễn viên người Hàn Quốc
+1988 – Tomás Rincón, cầu thủ bóng đá người Venezuela
+1991 – Gu Ha-ra, ca sĩ, vũ công, diễn viên người Hàn Quốc (Kara)
+2003 – Phương Mỹ Chi, ca sĩ người Việt Nam
+
+
+== Người chết ==
+888 – Charles Béo, hoàng đế của Carolingi, quốc vương của Ý (s. 839)
+1599 – Edmund Spenser, thi sĩ người Anh (s. 1552)
+1717 – Maria Sibylla Merian, nhà côn trùng học, họa sĩ tranh minh họa người Đức (s. 1647)
+1936 – Gabriel Veyre, đạo diễn,, nhiếp ảnh gia người Pháp (s. 1871)
+1941 – James Joyce, tác gia người Ireland (s. 1882)
+1979 – Trần Trinh Huy, doanh nhân người Việt Nam (s. 1900)
+1988 – Tưởng Kinh Quốc, chính trị gia người Trung Quốc, Tổng thống Trung Hoa Dân Quốc (s. 1910)
+
+
+== Những ngày lễ và kỷ niệm ==
+Thụy Điển - Tjugondedag jul (Mùa Giáng sinh) chấm dứt
+
+
+== Tham khảo ==

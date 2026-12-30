@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vietnamese Pinyin IME — Local Prototype</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo">VN</div>
+          <div>
+            <h1>Vietnamese Pinyin IME</h1>
+            <p class="subtitle">Sentence-level N-gram + Viterbi beam search prototype</p>
+          </div>
+        </div>
+        <div class="telemetry">
+          <div class="pill" title="Backend Viterbi inference latency">
+            <span class="label">Decode</span>
+            <strong id="stat-latency">0.00 ms</strong>
+          </div>
+          <div class="pill" title="Total IPC roundtrip latency">
+            <span class="label">IPC</span>
+            <strong id="stat-ipc">0.00 ms</strong>
+          </div>
+          <div class="pill" title="Syllable keys and N-gram entries loaded">
+            <span class="label">LM</span>
+            <strong id="stat-lm">...</strong>
+          </div>
+          <div class="pill" title="Session LRU personalized entries">
+            <span class="label">LRU</span>
+            <strong id="stat-lru">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid">
+        <!-- Left: Live Desktop IME Simulator -->
+        <section class="card ime-card">
+          <div class="card-header">
+            <h2>Live IME Composition</h2>
+            <div class="mode-controls">
+              <label class="toggle" title="Wait for Space before decoding current word (TSF/IMK style)">
+                <input type="checkbox" id="toggle-space-mode" checked />
+                <span>Decode on Space</span>
+              </label>
+              <label class="toggle" title="Type Telex keys (e.g. banj, dduowcj, vieets) to force a specific word">
+                <input type="checkbox" id="toggle-telex-force" checked />
+                <span>Telex Force</span>
+              </label>
+              <button id="btn-accent-style" class="btn btn-ghost" title="Toggle Vietnamese tone placement (Modern: hoà/uỷ vs Traditional: hòa/ủy)">
+                Tone: <span id="accent-style-badge" class="badge off">Modern (hoà)</span>
+              </button>
+              <button id="btn-raw-mode" class="btn btn-ghost" title="Toggle raw ASCII passthrough (Esc)">
+                Esc: Raw ASCII <span id="raw-badge" class="badge off">OFF</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="hint">
+            Click inside the editor and type unaccented Vietnamese (<em>khong dau</em>) or use Telex
+            (e.g. <code>banj</code>, <code>dduowcj</code>, <code>vieets</code>) to force a word.
+            Press <code>Space</code> to decode in context, <code>Tab</code> to cycle words,
+            <code>Alt+1..7</code> (or click) to disambiguate, <code>Enter</code> or <code>. ! ?</code> to commit,
+            and <code>Esc</code> for raw ASCII.
+          </p>
+
+          <div id="editor-surface" class="editor-surface" tabindex="0" role="textbox" aria-multiline="true">
+            <span id="committed-text" class="committed-text"></span><span id="composition-buffer" class="composition-buffer"></span><span class="caret"></span>
+            <span id="editor-placeholder" class="placeholder">Start typing: hom nay toi co viec ban...</span>
+          </div>
+
+          <!-- Hidden input for mobile / fallback composition -->
+          <div class="raw-strip">
+            <span class="raw-label">Pre-edit ASCII buffer:</span>
+            <code id="raw-buffer-display" class="raw-code">(empty)</code>
+          </div>
+
+          <!-- Floating Candidate Bar -->
+          <div class="candidate-bar" id="candidate-bar">
+            <div class="candidate-header">
+              <span id="candidate-focus-label">Candidates</span>
+              <span class="candidate-shortcut">Click or Alt+1..7</span>
+            </div>
+            <div id="candidate-list" class="candidate-list">
+              <span class="empty-candidates">Type a sentence to inspect disambiguation candidates.</span>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <div class="action-buttons">
+              <button id="btn-commit" class="btn btn-primary">Commit (Enter)</button>
+              <button id="btn-clear" class="btn btn-secondary">Clear Editor</button>
+              <button id="btn-reset-lru" class="btn btn-ghost">Reset LRU Dict</button>
+            </div>
+          </div>
+
+          <div class="presets">
+            <span class="presets-label">Try presets (simulated typing):</span>
+            <div class="preset-chips">
+              <button class="chip" data-text="hom nay toi co viec ban">hom nay toi co viec ban</button>
+              <button class="chip" data-text="uong ca phe voi banj dduowcj">uong ca phe voi banj dduowcj</button>
+              <button class="chip" data-text="toa an va uy ban hoa binh">toa an va uy ban hoa binh</button>
+              <button class="chip" data-text="co ay rat dam dang">co ay rat dam dang</button>
+              <button class="chip" data-text="toi muon uong ca phe sua da">toi muon uong ca phe sua da</button>
+              <button class="chip" data-text="tieng viet rat giau va dep">tieng viet rat giau va dep</button>
+              <button class="chip" data-text="hom nay toi test code tren server">hom nay toi test code tren server</button>
+              <button class="chip" data-text="hoc lap trinh voi tri tue nhan tao">hoc lap trinh voi tri tue nhan tao</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Batch Decoder & Token Inspector -->
+        <section class="card inspector-card">
+          <div class="card-header">
+            <h2>Batch Decoder &amp; Token Inspector</h2>
+            <span id="batch-latency" class="mini-stat">0.00 ms</span>
+          </div>
+
+          <textarea
+            id="batch-input"
+            class="batch-textarea"
+            rows="4"
+            placeholder="Paste or type any unaccented Vietnamese paragraph here..."
+          >Hom nay toi co viec ban, nen toi khong the di uong ca phe voi ban duoc. Co ay rat dam dang va noi tieng viet rat hay.</textarea>
+
+          <div class="batch-output-wrap">
+            <div class="batch-label">Decoded Output</div>
+            <div id="batch-output" class="batch-output"></div>
+          </div>
+
+          <div class="inspector-wrap">
+            <div class="batch-label">Viterbi Word Breakdown &amp; Scores</div>
+            <div id="token-table" class="token-table"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

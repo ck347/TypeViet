@@ -1,0 +1,2 @@
+Ngân hàng số trước bài toán bảo mật ứng dụng
+(Dân trí) - Khi ngân hàng số và ví điện tử dần trở thành phương tiện giao dịch quen thuộc, tội phạm mạng cũng tìm cách khai thác chính những ứng dụng mà người dùng tin tưởng để thực hiện các giao dịch tài chính.

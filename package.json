@@ -1,0 +1,16 @@
+{
+  "name": "vn-pinyin-ime",
+  "version": "0.1.0",
+  "description": "Local prototype for a Pinyin-style Vietnamese Input Method Editor using statistical N-gram + Viterbi beam search decoding",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "bench": "node src/cli.js --bench",
+    "train": "node --max-old-space-size=4096 scripts/train-lm.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
